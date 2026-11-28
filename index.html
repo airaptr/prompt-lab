@@ -41,7 +41,8 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
 .card b{display:block;font-size:16px;margin:2px 0 6px}
 .card small{color:var(--dim)}
 .card.cur{border-color:var(--hot)}
-@media(max-width:640px){.hidephone{display:none}.btn{padding:8px 12px;font-size:13px}.models button{padding:5px 8px;font-size:12px}}
+.phoneonly{display:none}
+@media(max-width:640px){.phoneonly{display:inline-block}.extra{display:none}.showmore .extra{display:inline-block}.hidephone{display:none}.btn{padding:8px 12px;font-size:13px}.models button{padding:5px 8px;font-size:12px}}
 </style>
 </head>
 <body>
@@ -59,12 +60,14 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
   <button class="btn icon" id="right" title="Next AI (→)" aria-label="Next AI">▶</button>
   <a class="btn primary" id="short" target="_blank" rel="noopener">Watch the Short</a>
   <a class="btn" id="vote" target="_blank" rel="noopener" title="Give it a thumbs-up on GitHub">👍 Upvote</a>
-  <button class="btn" id="copy">Copy the prompt</button>
-  <a class="btn" id="guide" target="_blank" rel="noopener">Step-by-step guide</a>
+  <button class="btn phoneonly" id="more">More</button>
+  <button class="btn extra" id="copy">Copy the prompt</button>
+  <a class="btn extra" id="guide" target="_blank" rel="noopener">Step-by-step guide</a>
   <div class="meta" id="meta"></div>
 </div>
 <div id="toast"></div>
 <div id="browse"><header><h2>Every prompt</h2><select class="btn" id="sort" aria-label="Sort"><option value="new">Newest</option><option value="up">Most upvoted</option><option value="views">Most viewed</option><option value="fast">Fastest build</option></select><button class="btn" id="closeBrowse">Back to the build</button></header><div id="grid"></div></div>
+<script data-goatcounter="https://airaptr.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="//gc.zgo.at/count.js"></script>
 <script src="sdk.js"></script>
 <script>
 (async function () {
@@ -77,10 +80,15 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
   function counts(e) {
     const s = stats.episodes[e.id] || {};
     $('vote').textContent = `👍 ${s.upvotes ? fmt(s.upvotes) + ' · ' : ''}Upvote`;
-    $('views').textContent = s.views != null ? ` · ${fmt(s.views)} views` : '';
+    $('views').textContent = s.views != null ? ` · ${fmt(s.views)} view${s.views === 1 ? '' : 's'}` : '';
   }
   window.__flips = [];   // flip timings, for the test harness
 
+  // GoatCounter: each flip = a virtual pageview /ep<NN>/<model>; buttons = events. Queue until the script loads.
+  const gcq = [];
+  function gc(o) { if (window.goatcounter && window.goatcounter.count) { while (gcq.length) window.goatcounter.count(gcq.shift()); window.goatcounter.count(o); } else { gcq.push(o); setTimeout(() => gc.flush(), 1500); } }
+  gc.flush = () => { if (window.goatcounter && window.goatcounter.count) while (gcq.length) window.goatcounter.count(gcq.shift()); else if (gcq.length) setTimeout(gc.flush, 1500); };
+  const ev = name => gc({ path: name + (ep ? '/' + ep.id : ''), title: name, event: true });
   function toast(t) { const el = $('toast'); el.textContent = t; el.style.opacity = 1; clearTimeout(toast.h); toast.h = setTimeout(() => el.style.opacity = 0, 1400); }
   function prefetch(e) {   // the other AIs of this prompt + the first build of each neighbouring prompt
     if (!e) return;
@@ -108,7 +116,9 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
     const url = await lab.buildUrl(b);
     if (ep !== e || mi !== i) return;   // a newer flip won
     stage.onload = () => { const ms = Math.round(performance.now() - flipStart); window.__flips.push({ id: e.id, model: b.model, ms }); hookFrame(); };
+    $('msg').textContent = '';
     stage.src = url;
+    gc({ path: `/${e.id}/${b.model}`, title: `${e.title} · ${b.name}` });
     prefetch(e);
   }
   function esc(s) { return String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
@@ -137,7 +147,11 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
   $('left').onclick = () => flipModel(-1); $('right').onclick = () => flipModel(1);
   $('up').onclick = () => flipPrompt(-1); $('down').onclick = () => flipPrompt(1);
   $('models').onclick = e => { const k = e.target.dataset.k; if (k != null) show(ep.id, ep.builds[+k].model, true); };
-  $('copy').onclick = async () => {
+  $('more').onclick = () => document.body.classList.toggle('showmore');
+  $('short').addEventListener('click', () => ev('watch-short'));
+  $('guide').addEventListener('click', () => ev('guide'));
+  $('vote').addEventListener('click', () => ev('upvote'));
+  $('copy').onclick = async () => { ev('copy-prompt');
     try { await navigator.clipboard.writeText(ep.prompt); toast('Prompt copied'); }
     catch (_) { const t = document.createElement('textarea'); t.value = ep.prompt; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); toast('Prompt copied'); }
   };
