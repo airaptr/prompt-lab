@@ -1,7 +1,7 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-28T00:00:00Z",
- "count": 22,
+ "count": 23,
  "episodes": [
   {
    "fastest_s": 330,
@@ -20,6 +20,24 @@
    "doc": "api/v1/episodes/ep49.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep49",
    "short_url": "https://youtube.com/shorts/km7oTs5B55M"
+  },
+  {
+   "fastest_s": 313,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/23",
+   "added": "2026-11-28T00:00:00Z",
+   "id": "ep45",
+   "ep": 45,
+   "title": "A whiskey glass with ice",
+   "author": "@diegocabezas01",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep45.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep45",
+   "short_url": "https://youtube.com/shorts/tbk9r3ug9gM"
   },
   {
    "fastest_s": 398,
