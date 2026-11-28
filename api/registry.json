@@ -21,9 +21,9 @@
   {
    "name": "index",
    "path": "api/v1/index.json",
-   "sha256": "3b1b115844850830c90cbe6b43f1d7390e01ff58b4e121ebd882cae5da1d6797",
-   "sha8": "3b1b11584485",
-   "version": "api/versions/index/3b1b11584485.json"
+   "sha256": "fb94a472a11f65aa317db65573777ee40ae0aab6cc2c4933e0f6df45a3921d18",
+   "sha8": "fb94a472a11f",
+   "version": "api/versions/index/fb94a472a11f.json"
   },
   {
    "name": "search",

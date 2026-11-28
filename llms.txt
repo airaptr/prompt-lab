@@ -13,6 +13,7 @@ fetch it, check its sha256, then open or inject it (iframe srcdoc/blob), never i
 - https://airaptr.github.io/prompt-lab/api/v1/episodes/<id>.json: everything about one prompt: text, credit, source post, the Short, the step-by-step guide, prev/next, and its builds (model, time, credits, sha256, raw url).
 - https://airaptr.github.io/prompt-lab/api/v1/builds/index.json: every build file with sha256 and its commit-pinned raw URL.
 - https://airaptr.github.io/prompt-lab/api/v1/stats.json: per prompt: upvotes (thumbs-up on its GitHub Discussion, vote_url) and YouTube views, harvested hourly.
+- https://airaptr.github.io/prompt-lab/api/v1/episodes.atom: Atom feed of every episode, newest first (subscribe for new prompts).
 - https://airaptr.github.io/prompt-lab/sdk.js: one script for pages (PromptLab.index/search/episode/fetchBuild).
 - https://airaptr.github.io/prompt-lab/api/registry.json: every endpoint with its SHA-256 and a permanent copy under api/versions/.
 - People: https://airaptr.github.io/prompt-lab/#<id>/<model> opens the player on that build.

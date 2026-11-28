@@ -63,6 +63,16 @@
    "badge": "https://airaptr.github.io/prompt-lab/api/v1/badge.json"
   },
   {
+   "name": "feed",
+   "description": "Atom feed of every episode, newest first.",
+   "url": "api/v1/episodes.atom",
+   "raw_base": "https://raw.githubusercontent.com/airaptr/prompt-lab/main",
+   "pages_base": "https://airaptr.github.io/prompt-lab/",
+   "registry": "https://airaptr.github.io/prompt-lab/api/v1/episodes.atom",
+   "status": "https://airaptr.github.io/prompt-lab/api/v1/status.json",
+   "badge": "https://airaptr.github.io/prompt-lab/api/v1/badge.json"
+  },
+  {
    "name": "stats",
    "description": "Upvotes and YouTube views per prompt, harvested hourly in CI.",
    "url": "api/v1/stats.json",

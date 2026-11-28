@@ -4,7 +4,7 @@
 Input (the only hand-authored file): manifest.json - one record per episode; each build names its
 content-addressed file in the DATA repo (airaptr/prompt-lab-data, no Pages, raw only) by sha256.
 Output: registry.json, api/registry.json (+ api/versions/), api/v1/{index,search,status,badge}.json,
-api/v1/episodes/<id>.json, api/v1/builds/index.json, llms.txt, sitemap.xml. search.json shards past 500. This Pages site stays tiny; the build bytes never live here.
+api/v1/episodes/<id>.json, api/v1/builds/index.json, api/v1/episodes.atom, llms.txt, sitemap.xml. search.json shards past 500. This Pages site stays tiny; the build bytes never live here.
 Scale: the player reads index.json + one episode record at a time, never the whole list.
 Spec: https://github.com/kody-w/rapp-static-apis (SPEC.md)
 """
@@ -104,7 +104,7 @@ def main():
                   "Fetch a builds[].url (raw, pinned to a commit), check its sha256, open the HTML.",
                   "People: send them to <pages>/#<id>/<model>; the player does the same steps."],
         "endpoints": {"search": "api/v1/search.json", "episode": "api/v1/episodes/{id}.json",
-                      "builds": "api/v1/builds/index.json",
+                      "builds": "api/v1/builds/index.json", "feed": "api/v1/episodes.atom",
                       "stats": "api/v1/stats.json (upvotes + YouTube views per episode, harvested hourly in CI)", "status": "api/v1/status.json",
                       "badge": "api/v1/badge.json", "registry": "api/registry.json", "sdk": "sdk.js"},
         "data_repo": m["data_repo"]})
@@ -114,11 +114,30 @@ def main():
                  {"schemaVersion": 1, "label": "prompt lab", "message": f"{len(recs)} prompts · {builds} builds",
                   "color": "blueviolet"}, ts_keys=())
 
+    # api/v1/episodes.atom: the same episodes as an Atom feed, newest first (feed readers, git-scrapers)
+    from xml.sax.saxutils import escape as X
+    def ent(r):
+        upd = r.get("added") or gen
+        alt = f'<link rel="related" href="{X(r["short_url"])}"/>' if r.get("short_url") else ""
+        return (f'<entry><id>{X(r["link"])}</id><title>{X(r["title"])}</title><updated>{X(upd)}</updated>'
+                f'<author><name>{X(r.get("author") or "Prompt Lab")}</name></author>'
+                f'<link rel="alternate" type="text/html" href="{X(r["link"])}"/>{alt}'
+                f'<link rel="describedby" type="application/json" href="{pages}/api/v1/episodes/{X(r["id"])}.json"/>'
+                f'<summary>{X((r.get("verdict") or r.get("hook_title") or r["title"]) + " (" + ", ".join(b["model"] for b in r["builds"]) + ")")}</summary></entry>')
+    write_text(os.path.join(V1, "episodes.atom"),
+               '<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">'
+               f'<id>{pages}/api/v1/episodes.atom</id><title>Prompt Lab</title><subtitle>{X(m["description"])}</subtitle>'
+               f'<updated>{X(gen)}</updated><link rel="self" type="application/atom+xml" href="{pages}/api/v1/episodes.atom"/>'
+               f'<link rel="alternate" type="text/html" href="{pages}/"/>'
+               + "".join(ent(r) for r in reversed(recs)) + "</feed>\n")
+
     # api/registry.json: every endpoint with sha256 + a permanent copy under api/versions/ (append-only)
     import hashlib
     ents = []
     for dp, _, fs in sorted(os.walk(V1)):
         for f in sorted(fs):
+            if not f.endswith(".json"):
+                continue
             fp = os.path.join(dp, f); rel = os.path.relpath(fp, ROOT); name = os.path.relpath(fp, V1)[:-5]
             h = hashlib.sha256(open(fp, "rb").read()).hexdigest(); ver = f"api/versions/{name}/{h[:12]}.json"
             vp = os.path.join(ROOT, ver)
@@ -142,6 +161,7 @@ def main():
                     entry("episodes", "Everything about one prompt (api/v1/episodes/<id>.json).",
                           f"api/v1/episodes/{last}.json"),
                     entry("builds", "Every build file with sha256 and a commit-pinned raw URL.", "api/v1/builds/index.json"),
+                    entry("feed", "Atom feed of every episode, newest first.", "api/v1/episodes.atom"),
                     entry("stats", "Upvotes and YouTube views per prompt, harvested hourly in CI.", "api/v1/stats.json"),
                     entry("api", "Every endpoint with sha256 and a permanent copy.", "api/registry.json")]})
 
@@ -156,6 +176,7 @@ def main():
             f"- {pages}/api/v1/episodes/<id>.json: everything about one prompt: text, credit, source post, the Short, the step-by-step guide, prev/next, and its builds (model, time, credits, sha256, raw url).",
             f"- {pages}/api/v1/builds/index.json: every build file with sha256 and its commit-pinned raw URL.",
             f"- {pages}/api/v1/stats.json: per prompt: upvotes (thumbs-up on its GitHub Discussion, vote_url) and YouTube views, harvested hourly.",
+            f"- {pages}/api/v1/episodes.atom: Atom feed of every episode, newest first (subscribe for new prompts).",
             f"- {pages}/sdk.js: one script for pages (PromptLab.index/search/episode/fetchBuild).",
             f"- {pages}/api/registry.json: every endpoint with its SHA-256 and a permanent copy under api/versions/.",
             f"- People: {pages}/#<id>/<model> opens the player on that build.", "",
