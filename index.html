@@ -113,7 +113,7 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
   }
   function esc(s) { return String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
   const flipModel = d => ep && show(ep.id, ep.builds[(mi + d + ep.builds.length) % ep.builds.length].model, true);
-  const flipPrompt = d => { const id = ep && (d < 0 ? ep.next : ep.prev);   // feed order: newest on top, down = older if (id) show(id, null, true); };
+  const flipPrompt = d => { const id = ep && (d < 0 ? ep.next : ep.prev); if (id) show(id, null, true); };   // feed order: newest on top, down = older
   function key(e) {
     if ($('browse').classList.contains('open')) { if (e.key === 'Escape') closeBrowse(); return; }
     const map = { ArrowLeft: () => flipModel(-1), ArrowRight: () => flipModel(1), ArrowUp: () => flipPrompt(-1), ArrowDown: () => flipPrompt(1) };
