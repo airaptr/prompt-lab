@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run it yourself · EP 42</title>
+<meta name="description" content="Step by step: run the Prompt Lab EP 42 prompt (A 2D mining and building game) on three AI models yourself.">
+<link rel="alternate" type="text/markdown" href="ep42.md"><style>:root{--bg:#07070d;--ink:#f4f4f8;--dim:rgba(244,244,248,.68);--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.14);--hot:#ff3d6e;--acc:#4de1ff}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f7f7fb;--ink:#15151c;--dim:rgba(21,21,28,.68);--card:#fff;--line:rgba(0,0,0,.12)}}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,'Segoe UI',system-ui,sans-serif;padding:24px 16px 60px}
+main{max-width:760px;margin:0 auto}h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:6px 0 8px}h2{font-size:21px;margin:34px 0 10px}
+.kicker{color:var(--dim);font-size:14px;letter-spacing:.08em;text-transform:uppercase}.lead{color:var(--dim)}
+a{color:var(--acc)}.row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.btn{display:inline-block;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:11px 18px;font:inherit;font-size:15px;cursor:pointer;text-decoration:none}
+.btn.primary{background:var(--hot);border-color:var(--hot);color:#fff;font-weight:700}.btn.big{font-size:17px;padding:13px 22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;white-space:pre-wrap;max-height:320px;overflow:auto;font-size:15.5px}
+.cards{display:grid;gap:10px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.card b{font-size:17px}.card small{display:block;color:var(--dim)}ol.steps{padding-left:22px;color:var(--dim)}ol.steps li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:600}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
+.foot{margin-top:34px;color:var(--dim);font-size:14px}</style></head>
+<body><main>
+<div class="kicker">Prompt Lab · EP 42 · run it yourself</div>
+<h1>A 2D mining and building game</h1>
+<p class="lead">Same prompt, three AIs, one shot each. Here is how to do it on your own computer.</p>
+<div class="row"><a class="btn primary big" href="https://airaptr.github.io/prompt-lab/#ep42">Play the three builds</a><a class="btn" href="https://youtube.com/shorts/P_fZacma1_c">Watch the Short</a></div>
+<h2>1. Copy the prompt</h2>
+<div class="box">Act as a senior 2D sandbox engineer, pixel artist, lighting artist, and game-feel designer. Build a beautiful, playable original exploration, mining, crafting, and building prototype from scratch.
+
+## Deliverable and scope
+
+Create a desktop-browser 2D side-view game with a coherent, bounded procedurally generated world, a surface biome, underground caverns, resources, a few enemies, and a complete short progression loop. Use an appropriate 2D engine or Canvas/WebGL stack already available, with supported APIs. Inspect an existing project before changing it; otherwise, create all necessary files.
+
+Build an actual playable game rather than a mockup or a web page about the game. Prioritize a polished surface-to-cavern journey over a huge world with many unfinished systems. Work through implementation and verification without stopping for routine questions.
+
+## Reference-driven visual style
+
+Inspect every attached image. Briefly describe pixel density, tile scale, outlines, palette ramps, terrain edges, grass shapes, background layers, light falloff, character proportions, particle style, and HUD arrangement. Distinguish visible evidence from assumptions. If there are no attachments, use the fallback below and say so.
+
+Use the first gameplay image as the primary world and camera target, and additional references for compatible caves, buildings, inventory, or effects. Recreate the main image&#x27;s layered composition, terrain profile, screen scale, and color relationships. Choose a spawn view that immediately resembles it. Keep a consistent pixel grid; do not mix high-resolution icons with unrelated blurry pixel art.
+
+Fallback: a richly layered pixel-art forest with luminous green grass, warm earth, stone cliffs, flowers, mushrooms, tall trees, a distant mountain backdrop, and blue atmospheric haze. Underground, transition into cool caves with warm torch pools, mineral accents, occasional hanging roots, and a sense of depth. Pixel art should look deliberately drawn, not like flat checkerboards.
+
+## World and terrain
+
+Generate a finite world large enough for a short exploration session, using a seeded generator. Include safe spawn terrain, gentle surface hills, trees, soil, stone, connected caves, shallow ore pockets, and a distinct deeper cavern. Keep the starting area playable and place an accessible first cave nearby.
+
+Use tile variants, grass caps, exposed edges, small cracks, stone variation, and decorative plants to break repetition. Render foreground blocks and background cave walls as separate layers. Make mined areas visually coherent rather than empty black rectangles. Add parallax backgrounds and a smooth camera with sensible world bounds.
+
+Use efficient tile/chunk rendering and local updates after edits. Do not rebuild the entire world for every block removal. Save the generation seed and persistent changes. Water can be decorative or a limited stable tile system; avoid implementing expensive fluid simulation before the core game is complete.
+
+## Core gameplay and progression
+
+Implement responsive left/right movement, jump, gravity, tile collision, a small amount of jump forgiveness, and a readable animated character. Make landing, climbing small steps, and navigating tunnels feel comfortable. Avoid snagging on tile edges.
+
+Give the player a pickaxe, axe, basic melee weapon, and a few torches. Use the cursor to target tiles within a visible interaction range. Mining should take time based on block type, show progress or damage, play a tool swing, produce brief particles, and drop items. Prevent mining through distant solid walls or interacting across the whole screen.
+
+Allow building from the hotbar with a placement preview, range check, collision check, and consistent support/adjacency rules. Keep background walls separate from foreground blocks if supported. Include a quick way to select torches and common building materials.
+
+Implement stackable inventory items, a hotbar, a small crafting panel, and at least one station-dependent recipe. Complete a short progression chain: collect wood, craft a workbench, make torches, mine ore, craft an improved tool or weapon, and survive a deeper cave encounter. Define every recipe from actual obtainable items and keep costs clear. Do not show many decorative recipes that cannot be crafted.
+
+Add two simple enemy types with distinct behavior, such as a hopping surface slime and a flying cave creature. Include health, invulnerability frames after damage, brief knockback, melee hit feedback, drops, death, and a safe respawn. Limit enemy density around the spawn.
+
+Include one small cavern guardian or compact survival encounter if the core systems are already stable. Its defeat should produce a clear prototype completion moment. If that is too large, use the improved-equipment goal plus a marked cavern discovery as the complete loop.
+
+## Lighting, VFX, and UI polish
+
+Use an attractive ambient day/night shift and a readable underground darkness model. Surface daylight, sky color, and background tint should change coherently. Underground torches should create warm pools of light, with meaningful occlusion so solid walls do not glow uniformly. A low-resolution light grid with local recomputation is acceptable; keep it fast and visually intentional.
+
+Add subtle torch flicker, occasional fire particles, falling leaves, restrained cave motes, mining chips, item pickup motion, attack arcs, hit flashes, and small landing dust. Align effects with the pixel grid and palette. Avoid excessive blur or modern bloom that contradicts the references. Provide reduced flashing or shake where appropriate.
+
+Make item icons, inventory slots, tooltips, hearts/health, crafting, selected hotbar slot, and targeting indicators consistent and readable. Use compact game UI rather than large web panels. Support mouse targeting, keyboard movement, number-key hotbar selection, and a concise controls overlay. Keep important HUD elements visible against both bright surface scenes and dark caves.
+
+Use short, coherent sound cues for mining materials, footsteps, jumps, hits, crafting, pickup, and torches where feasible. Include mute and user-gesture audio activation.
+
+## Persistence, verification, and delivery
+
+Use local saving for world seed, edited tiles, inventory, equipment, player position, and progression. Debounce saves and validate loaded data. Include a clear New World/reset option and recover gracefully from incompatible data.
+
+Check movement and tile collision, tool reach, mining drops, stack limits, crafting consumption, blocked placement, cave lighting updates after mining/building, combat, death, respawn, saving/loading, and restart. Ensure darkness never makes the starting experience unusable and that required resources can actually be reached. Check the console for errors.
+
+If screenshot tools are available, compare both the surface spawn and a torch-lit cave with my references. Improve scale, palette, terrain edges, background depth, and lighting before adding more systems. Be explicit about any checks you could not run.
+
+Finish with the runnable game or exact launch steps, controls, the playable progression loop, and concrete limitations. The result should invite me to explore, dig, build, and keep playing.</div>
+<div class="row"><button class="btn primary" data-copy="Act as a senior 2D sandbox engineer, pixel artist, lighting artist, and game-feel designer. Build a beautiful, playable original exploration, mining, crafting, and building prototype from scratch.
+
+## Deliverable and scope
+
+Create a desktop-browser 2D side-view game with a coherent, bounded procedurally generated world, a surface biome, underground caverns, resources, a few enemies, and a complete short progression loop. Use an appropriate 2D engine or Canvas/WebGL stack already available, with supported APIs. Inspect an existing project before changing it; otherwise, create all necessary files.
+
+Build an actual playable game rather than a mockup or a web page about the game. Prioritize a polished surface-to-cavern journey over a huge world with many unfinished systems. Work through implementation and verification without stopping for routine questions.
+
+## Reference-driven visual style
+
+Inspect every attached image. Briefly describe pixel density, tile scale, outlines, palette ramps, terrain edges, grass shapes, background layers, light falloff, character proportions, particle style, and HUD arrangement. Distinguish visible evidence from assumptions. If there are no attachments, use the fallback below and say so.
+
+Use the first gameplay image as the primary world and camera target, and additional references for compatible caves, buildings, inventory, or effects. Recreate the main image&#x27;s layered composition, terrain profile, screen scale, and color relationships. Choose a spawn view that immediately resembles it. Keep a consistent pixel grid; do not mix high-resolution icons with unrelated blurry pixel art.
+
+Fallback: a richly layered pixel-art forest with luminous green grass, warm earth, stone cliffs, flowers, mushrooms, tall trees, a distant mountain backdrop, and blue atmospheric haze. Underground, transition into cool caves with warm torch pools, mineral accents, occasional hanging roots, and a sense of depth. Pixel art should look deliberately drawn, not like flat checkerboards.
+
+## World and terrain
+
+Generate a finite world large enough for a short exploration session, using a seeded generator. Include safe spawn terrain, gentle surface hills, trees, soil, stone, connected caves, shallow ore pockets, and a distinct deeper cavern. Keep the starting area playable and place an accessible first cave nearby.
+
+Use tile variants, grass caps, exposed edges, small cracks, stone variation, and decorative plants to break repetition. Render foreground blocks and background cave walls as separate layers. Make mined areas visually coherent rather than empty black rectangles. Add parallax backgrounds and a smooth camera with sensible world bounds.
+
+Use efficient tile/chunk rendering and local updates after edits. Do not rebuild the entire world for every block removal. Save the generation seed and persistent changes. Water can be decorative or a limited stable tile system; avoid implementing expensive fluid simulation before the core game is complete.
+
+## Core gameplay and progression
+
+Implement responsive left/right movement, jump, gravity, tile collision, a small amount of jump forgiveness, and a readable animated character. Make landing, climbing small steps, and navigating tunnels feel comfortable. Avoid snagging on tile edges.
+
+Give the player a pickaxe, axe, basic melee weapon, and a few torches. Use the cursor to target tiles within a visible interaction range. Mining should take time based on block type, show progress or damage, play a tool swing, produce brief particles, and drop items. Prevent mining through distant solid walls or interacting across the whole screen.
+
+Allow building from the hotbar with a placement preview, range check, collision check, and consistent support/adjacency rules. Keep background walls separate from foreground blocks if supported. Include a quick way to select torches and common building materials.
+
+Implement stackable inventory items, a hotbar, a small crafting panel, and at least one station-dependent recipe. Complete a short progression chain: collect wood, craft a workbench, make torches, mine ore, craft an improved tool or weapon, and survive a deeper cave encounter. Define every recipe from actual obtainable items and keep costs clear. Do not show many decorative recipes that cannot be crafted.
+
+Add two simple enemy types with distinct behavior, such as a hopping surface slime and a flying cave creature. Include health, invulnerability frames after damage, brief knockback, melee hit feedback, drops, death, and a safe respawn. Limit enemy density around the spawn.
+
+Include one small cavern guardian or compact survival encounter if the core systems are already stable. Its defeat should produce a clear prototype completion moment. If that is too large, use the improved-equipment goal plus a marked cavern discovery as the complete loop.
+
+## Lighting, VFX, and UI polish
+
+Use an attractive ambient day/night shift and a readable underground darkness model. Surface daylight, sky color, and background tint should change coherently. Underground torches should create warm pools of light, with meaningful occlusion so solid walls do not glow uniformly. A low-resolution light grid with local recomputation is acceptable; keep it fast and visually intentional.
+
+Add subtle torch flicker, occasional fire particles, falling leaves, restrained cave motes, mining chips, item pickup motion, attack arcs, hit flashes, and small landing dust. Align effects with the pixel grid and palette. Avoid excessive blur or modern bloom that contradicts the references. Provide reduced flashing or shake where appropriate.
+
+Make item icons, inventory slots, tooltips, hearts/health, crafting, selected hotbar slot, and targeting indicators consistent and readable. Use compact game UI rather than large web panels. Support mouse targeting, keyboard movement, number-key hotbar selection, and a concise controls overlay. Keep important HUD elements visible against both bright surface scenes and dark caves.
+
+Use short, coherent sound cues for mining materials, footsteps, jumps, hits, crafting, pickup, and torches where feasible. Include mute and user-gesture audio activation.
+
+## Persistence, verification, and delivery
+
+Use local saving for world seed, edited tiles, inventory, equipment, player position, and progression. Debounce saves and validate loaded data. Include a clear New World/reset option and recover gracefully from incompatible data.
+
+Check movement and tile collision, tool reach, mining drops, stack limits, crafting consumption, blocked placement, cave lighting updates after mining/building, combat, death, respawn, saving/loading, and restart. Ensure darkness never makes the starting experience unusable and that required resources can actually be reached. Check the console for errors.
+
+If screenshot tools are available, compare both the surface spawn and a torch-lit cave with my references. Improve scale, palette, terrain edges, background depth, and lighting before adding more systems. Be explicit about any checks you could not run.
+
+Finish with the runnable game or exact launch steps, controls, the playable progression loop, and concrete limitations. The result should invite me to explore, dig, build, and keep playing." data-ok="Prompt copied">Copy the prompt</button></div>
+<p class="lead">Our prompt, idea from tef (@tef-AI): <a href="https://www.youtube.com/watch?v=1FvQwDPZkbg&amp;t=644s">source post</a></p>
+<h2>2. Install GitHub Copilot CLI</h2>
+<ol class="steps"><li>You need a GitHub account with Copilot.</li><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
+<h2>3. Run it on each AI</h2>
+<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it.</p>
+<div class="cards"><div class="card"><div><b>Claude Opus 5.5</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model claude-opus-5.5 --allow-all-tools --no-ask-user -p &#x27;Act as a senior 2D sandbox engineer, pixel artist, lighting artist, and game-feel designer. Build a beautiful, playable original exploration, mining, crafting, and building prototype from scratch.
+
+## Deliverable and scope
+
+Create a desktop-browser 2D side-view game with a coherent, bounded procedurally generated world, a surface biome, underground caverns, resources, a few enemies, and a complete short progression loop. Use an appropriate 2D engine or Canvas/WebGL stack already available, with supported APIs. Inspect an existing project before changing it; otherwise, create all necessary files.
+
+Build an actual playable game rather than a mockup or a web page about the game. Prioritize a polished surface-to-cavern journey over a huge world with many unfinished systems. Work through implementation and verification without stopping for routine questions.
+
+## Reference-driven visual style
+
+Inspect every attached image. Briefly describe pixel density, tile scale, outlines, palette ramps, terrain edges, grass shapes, background layers, light falloff, character proportions, particle style, and HUD arrangement. Distinguish visible evidence from assumptions. If there are no attachments, use the fallback below and say so.
+
+Use the first gameplay image as the primary world and camera target, and additional references for compatible caves, buildings, inventory, or effects. Recreate the main image&#x27;&quot;&#x27;&quot;&#x27;s layered composition, terrain profile, screen scale, and color relationships. Choose a spawn view that immediately resembles it. Keep a consistent pixel grid; do not mix high-resolution icons with unrelated blurry pixel art.
+
+Fallback: a richly layered pixel-art forest with luminous green grass, warm earth, stone cliffs, flowers, mushrooms, tall trees, a distant mountain backdrop, and blue atmospheric haze. Underground, transition into cool caves with warm torch pools, mineral accents, occasional hanging roots, and a sense of depth. Pixel art should look deliberately drawn, not like flat checkerboards.
+
+## World and terrain
+
+Generate a finite world large enough for a short exploration session, using a seeded generator. Include safe spawn terrain, gentle surface hills, trees, soil, stone, connected caves, shallow ore pockets, and a distinct deeper cavern. Keep the starting area playable and place an accessible first cave nearby.
+
+Use tile variants, grass caps, exposed edges, small cracks, stone variation, and decorative plants to break repetition. Render foreground blocks and background cave walls as separate layers. Make mined areas visually coherent rather than empty black rectangles. Add parallax backgrounds and a smooth camera with sensible world bounds.
+
+Use efficient tile/chunk rendering and local updates after edits. Do not rebuild the entire world for every block removal. Save the generation seed and persistent changes. Water can be decorative or a limited stable tile system; avoid implementing expensive fluid simulation before the core game is complete.
+
+## Core gameplay and progression
+
+Implement responsive left/right movement, jump, gravity, tile collision, a small amount of jump forgiveness, and a readable animated character. Make landing, climbing small steps, and navigating tunnels feel comfortable. Avoid snagging on tile edges.
+
+Give the player a pickaxe, axe, basic melee weapon, and a few torches. Use the cursor to target tiles within a visible interaction range. Mining should take time based on block type, show progress or damage, play a tool swing, produce brief particles, and drop items. Prevent mining through distant solid walls or interacting across the whole screen.
+
+Allow building from the hotbar with a placement preview, range check, collision check, and consistent support/adjacency rules. Keep background walls separate from foreground blocks if supported. Include a quick way to select torches and common building materials.
+
+Implement stackable inventory items, a hotbar, a small crafting panel, and at least one station-dependent recipe. Complete a short progression chain: collect wood, craft a workbench, make torches, mine ore, craft an improved tool or weapon, and survive a deeper cave encounter. Define every recipe from actual obtainable items and keep costs clear. Do not show many decorative recipes that cannot be crafted.
+
+Add two simple enemy types with distinct behavior, such as a hopping surface slime and a flying cave creature. Include health, invulnerability frames after damage, brief knockback, melee hit feedback, drops, death, and a safe respawn. Limit enemy density around the spawn.
+
+Include one small cavern guardian or compact survival encounter if the core systems are already stable. Its defeat should produce a clear prototype completion moment. If that is too large, use the improved-equipment goal plus a marked cavern discovery as the complete loop.
+
+## Lighting, VFX, and UI polish
+
+Use an attractive ambient day/night shift and a readable underground darkness model. Surface daylight, sky color, and background tint should change coherently. Underground torches should create warm pools of light, with meaningful occlusion so solid walls do not glow uniformly. A low-resolution light grid with local recomputation is acceptable; keep it fast and visually intentional.
+
+Add subtle torch flicker, occasional fire particles, falling leaves, restrained cave motes, mining chips, item pickup motion, attack arcs, hit flashes, and small landing dust. Align effects with the pixel grid and palette. Avoid excessive blur or modern bloom that contradicts the references. Provide reduced flashing or shake where appropriate.
+
+Make item icons, inventory slots, tooltips, hearts/health, crafting, selected hotbar slot, and targeting indicators consistent and readable. Use compact game UI rather than large web panels. Support mouse targeting, keyboard movement, number-key hotbar selection, and a concise controls overlay. Keep important HUD elements visible against both bright surface scenes and dark caves.
+
+Use short, coherent sound cues for mining materials, footsteps, jumps, hits, crafting, pickup, and torches where feasible. Include mute and user-gesture audio activation.
+
+## Persistence, verification, and delivery
+
+Use local saving for world seed, edited tiles, inventory, equipment, player position, and progression. Debounce saves and validate loaded data. Include a clear New World/reset option and recover gracefully from incompatible data.
+
+Check movement and tile collision, tool reach, mining drops, stack limits, crafting consumption, blocked placement, cave lighting updates after mining/building, combat, death, respawn, saving/loading, and restart. Ensure darkness never makes the starting experience unusable and that required resources can actually be reached. Check the console for errors.
+
+If screenshot tools are available, compare both the surface spawn and a torch-lit cave with my references. Improve scale, palette, terrain edges, background depth, and lighting before adding more systems. Be explicit about any checks you could not run.
+
+Finish with the runnable game or exact launch steps, controls, the playable progression loop, and concrete limitations. The result should invite me to explore, dig, build, and keep playing.
+
+Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for Claude Opus 5.5 copied">Copy the command</button></div><div class="card"><div><b>GPT 6.2 Astra</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model gpt-6.2-astra --allow-all-tools --no-ask-user -p &#x27;Act as a senior 2D sandbox engineer, pixel artist, lighting artist, and game-feel designer. Build a beautiful, playable original exploration, mining, crafting, and building prototype from scratch.
+
+## Deliverable and scope
+
+Create a desktop-browser 2D side-view game with a coherent, bounded procedurally generated world, a surface biome, underground caverns, resources, a few enemies, and a complete short progression loop. Use an appropriate 2D engine or Canvas/WebGL stack already available, with supported APIs. Inspect an existing project before changing it; otherwise, create all necessary files.
+
+Build an actual playable game rather than a mockup or a web page about the game. Prioritize a polished surface-to-cavern journey over a huge world with many unfinished systems. Work through implementation and verification without stopping for routine questions.
+
+## Reference-driven visual style
+
+Inspect every attached image. Briefly describe pixel density, tile scale, outlines, palette ramps, terrain edges, grass shapes, background layers, light falloff, character proportions, particle style, and HUD arrangement. Distinguish visible evidence from assumptions. If there are no attachments, use the fallback below and say so.
+
+Use the first gameplay image as the primary world and camera target, and additional references for compatible caves, buildings, inventory, or effects. Recreate the main image&#x27;&quot;&#x27;&quot;&#x27;s layered composition, terrain profile, screen scale, and color relationships. Choose a spawn view that immediately resembles it. Keep a consistent pixel grid; do not mix high-resolution icons with unrelated blurry pixel art.
+
+Fallback: a richly layered pixel-art forest with luminous green grass, warm earth, stone cliffs, flowers, mushrooms, tall trees, a distant mountain backdrop, and blue atmospheric haze. Underground, transition into cool caves with warm torch pools, mineral accents, occasional hanging roots, and a sense of depth. Pixel art should look deliberately drawn, not like flat checkerboards.
+
+## World and terrain
+
+Generate a finite world large enough for a short exploration session, using a seeded generator. Include safe spawn terrain, gentle surface hills, trees, soil, stone, connected caves, shallow ore pockets, and a distinct deeper cavern. Keep the starting area playable and place an accessible first cave nearby.
+
+Use tile variants, grass caps, exposed edges, small cracks, stone variation, and decorative plants to break repetition. Render foreground blocks and background cave walls as separate layers. Make mined areas visually coherent rather than empty black rectangles. Add parallax backgrounds and a smooth camera with sensible world bounds.
+
+Use efficient tile/chunk rendering and local updates after edits. Do not rebuild the entire world for every block removal. Save the generation seed and persistent changes. Water can be decorative or a limited stable tile system; avoid implementing expensive fluid simulation before the core game is complete.
+
+## Core gameplay and progression
+
+Implement responsive left/right movement, jump, gravity, tile collision, a small amount of jump forgiveness, and a readable animated character. Make landing, climbing small steps, and navigating tunnels feel comfortable. Avoid snagging on tile edges.
+
+Give the player a pickaxe, axe, basic melee weapon, and a few torches. Use the cursor to target tiles within a visible interaction range. Mining should take time based on block type, show progress or damage, play a tool swing, produce brief particles, and drop items. Prevent mining through distant solid walls or interacting across the whole screen.
+
+Allow building from the hotbar with a placement preview, range check, collision check, and consistent support/adjacency rules. Keep background walls separate from foreground blocks if supported. Include a quick way to select torches and common building materials.
+
+Implement stackable inventory items, a hotbar, a small crafting panel, and at least one station-dependent recipe. Complete a short progression chain: collect wood, craft a workbench, make torches, mine ore, craft an improved tool or weapon, and survive a deeper cave encounter. Define every recipe from actual obtainable items and keep costs clear. Do not show many decorative recipes that cannot be crafted.
+
+Add two simple enemy types with distinct behavior, such as a hopping surface slime and a flying cave creature. Include health, invulnerability frames after damage, brief knockback, melee hit feedback, drops, death, and a safe respawn. Limit enemy density around the spawn.
+
+Include one small cavern guardian or compact survival encounter if the core systems are already stable. Its defeat should produce a clear prototype completion moment. If that is too large, use the improved-equipment goal plus a marked cavern discovery as the complete loop.
+
+## Lighting, VFX, and UI polish
+
+Use an attractive ambient day/night shift and a readable underground darkness model. Surface daylight, sky color, and background tint should change coherently. Underground torches should create warm pools of light, with meaningful occlusion so solid walls do not glow uniformly. A low-resolution light grid with local recomputation is acceptable; keep it fast and visually intentional.
+
+Add subtle torch flicker, occasional fire particles, falling leaves, restrained cave motes, mining chips, item pickup motion, attack arcs, hit flashes, and small landing dust. Align effects with the pixel grid and palette. Avoid excessive blur or modern bloom that contradicts the references. Provide reduced flashing or shake where appropriate.
+
+Make item icons, inventory slots, tooltips, hearts/health, crafting, selected hotbar slot, and targeting indicators consistent and readable. Use compact game UI rather than large web panels. Support mouse targeting, keyboard movement, number-key hotbar selection, and a concise controls overlay. Keep important HUD elements visible against both bright surface scenes and dark caves.
+
+Use short, coherent sound cues for mining materials, footsteps, jumps, hits, crafting, pickup, and torches where feasible. Include mute and user-gesture audio activation.
+
+## Persistence, verification, and delivery
+
+Use local saving for world seed, edited tiles, inventory, equipment, player position, and progression. Debounce saves and validate loaded data. Include a clear New World/reset option and recover gracefully from incompatible data.
+
+Check movement and tile collision, tool reach, mining drops, stack limits, crafting consumption, blocked placement, cave lighting updates after mining/building, combat, death, respawn, saving/loading, and restart. Ensure darkness never makes the starting experience unusable and that required resources can actually be reached. Check the console for errors.
+
+If screenshot tools are available, compare both the surface spawn and a torch-lit cave with my references. Improve scale, palette, terrain edges, background depth, and lighting before adding more systems. Be explicit about any checks you could not run.
+
+Finish with the runnable game or exact launch steps, controls, the playable progression loop, and concrete limitations. The result should invite me to explore, dig, build, and keep playing.
+
+Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for GPT 6.2 Astra copied">Copy the command</button></div><div class="card"><div><b>Gemini 4 Neon</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model gemini-4-neon --allow-all-tools --no-ask-user -p &#x27;Act as a senior 2D sandbox engineer, pixel artist, lighting artist, and game-feel designer. Build a beautiful, playable original exploration, mining, crafting, and building prototype from scratch.
+
+## Deliverable and scope
+
+Create a desktop-browser 2D side-view game with a coherent, bounded procedurally generated world, a surface biome, underground caverns, resources, a few enemies, and a complete short progression loop. Use an appropriate 2D engine or Canvas/WebGL stack already available, with supported APIs. Inspect an existing project before changing it; otherwise, create all necessary files.
+
+Build an actual playable game rather than a mockup or a web page about the game. Prioritize a polished surface-to-cavern journey over a huge world with many unfinished systems. Work through implementation and verification without stopping for routine questions.
+
+## Reference-driven visual style
+
+Inspect every attached image. Briefly describe pixel density, tile scale, outlines, palette ramps, terrain edges, grass shapes, background layers, light falloff, character proportions, particle style, and HUD arrangement. Distinguish visible evidence from assumptions. If there are no attachments, use the fallback below and say so.
+
+Use the first gameplay image as the primary world and camera target, and additional references for compatible caves, buildings, inventory, or effects. Recreate the main image&#x27;&quot;&#x27;&quot;&#x27;s layered composition, terrain profile, screen scale, and color relationships. Choose a spawn view that immediately resembles it. Keep a consistent pixel grid; do not mix high-resolution icons with unrelated blurry pixel art.
+
+Fallback: a richly layered pixel-art forest with luminous green grass, warm earth, stone cliffs, flowers, mushrooms, tall trees, a distant mountain backdrop, and blue atmospheric haze. Underground, transition into cool caves with warm torch pools, mineral accents, occasional hanging roots, and a sense of depth. Pixel art should look deliberately drawn, not like flat checkerboards.
+
+## World and terrain
+
+Generate a finite world large enough for a short exploration session, using a seeded generator. Include safe spawn terrain, gentle surface hills, trees, soil, stone, connected caves, shallow ore pockets, and a distinct deeper cavern. Keep the starting area playable and place an accessible first cave nearby.
+
+Use tile variants, grass caps, exposed edges, small cracks, stone variation, and decorative plants to break repetition. Render foreground blocks and background cave walls as separate layers. Make mined areas visually coherent rather than empty black rectangles. Add parallax backgrounds and a smooth camera with sensible world bounds.
+
+Use efficient tile/chunk rendering and local updates after edits. Do not rebuild the entire world for every block removal. Save the generation seed and persistent changes. Water can be decorative or a limited stable tile system; avoid implementing expensive fluid simulation before the core game is complete.
+
+## Core gameplay and progression
+
+Implement responsive left/right movement, jump, gravity, tile collision, a small amount of jump forgiveness, and a readable animated character. Make landing, climbing small steps, and navigating tunnels feel comfortable. Avoid snagging on tile edges.
+
+Give the player a pickaxe, axe, basic melee weapon, and a few torches. Use the cursor to target tiles within a visible interaction range. Mining should take time based on block type, show progress or damage, play a tool swing, produce brief particles, and drop items. Prevent mining through distant solid walls or interacting across the whole screen.
+
+Allow building from the hotbar with a placement preview, range check, collision check, and consistent support/adjacency rules. Keep background walls separate from foreground blocks if supported. Include a quick way to select torches and common building materials.
+
+Implement stackable inventory items, a hotbar, a small crafting panel, and at least one station-dependent recipe. Complete a short progression chain: collect wood, craft a workbench, make torches, mine ore, craft an improved tool or weapon, and survive a deeper cave encounter. Define every recipe from actual obtainable items and keep costs clear. Do not show many decorative recipes that cannot be crafted.
+
+Add two simple enemy types with distinct behavior, such as a hopping surface slime and a flying cave creature. Include health, invulnerability frames after damage, brief knockback, melee hit feedback, drops, death, and a safe respawn. Limit enemy density around the spawn.
+
+Include one small cavern guardian or compact survival encounter if the core systems are already stable. Its defeat should produce a clear prototype completion moment. If that is too large, use the improved-equipment goal plus a marked cavern discovery as the complete loop.
+
+## Lighting, VFX, and UI polish
+
+Use an attractive ambient day/night shift and a readable underground darkness model. Surface daylight, sky color, and background tint should change coherently. Underground torches should create warm pools of light, with meaningful occlusion so solid walls do not glow uniformly. A low-resolution light grid with local recomputation is acceptable; keep it fast and visually intentional.
+
+Add subtle torch flicker, occasional fire particles, falling leaves, restrained cave motes, mining chips, item pickup motion, attack arcs, hit flashes, and small landing dust. Align effects with the pixel grid and palette. Avoid excessive blur or modern bloom that contradicts the references. Provide reduced flashing or shake where appropriate.
+
+Make item icons, inventory slots, tooltips, hearts/health, crafting, selected hotbar slot, and targeting indicators consistent and readable. Use compact game UI rather than large web panels. Support mouse targeting, keyboard movement, number-key hotbar selection, and a concise controls overlay. Keep important HUD elements visible against both bright surface scenes and dark caves.
+
+Use short, coherent sound cues for mining materials, footsteps, jumps, hits, crafting, pickup, and torches where feasible. Include mute and user-gesture audio activation.
+
+## Persistence, verification, and delivery
+
+Use local saving for world seed, edited tiles, inventory, equipment, player position, and progression. Debounce saves and validate loaded data. Include a clear New World/reset option and recover gracefully from incompatible data.
+
+Check movement and tile collision, tool reach, mining drops, stack limits, crafting consumption, blocked placement, cave lighting updates after mining/building, combat, death, respawn, saving/loading, and restart. Ensure darkness never makes the starting experience unusable and that required resources can actually be reached. Check the console for errors.
+
+If screenshot tools are available, compare both the surface spawn and a torch-lit cave with my references. Improve scale, palette, terrain edges, background depth, and lighting before adding more systems. Be explicit about any checks you could not run.
+
+Finish with the runnable game or exact launch steps, controls, the playable progression loop, and concrete limitations. The result should invite me to explore, dig, build, and keep playing.
+
+Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for Gemini 4 Neon copied">Copy the command</button></div></div>
+<p class="lead" style="margin-top:10px">We add one short note to the end of the prompt, the same for every AI: &ldquo;Work in the current folder, don&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&rdquo;</p>
+<h2>4. Open the result</h2>
+<p class="lead">Double-click <b>index.html</b> in each folder.</p>
+<h2>Or hand this page to your own AI</h2>
+<p class="lead">Copy this page&rsquo;s link, paste it to your AI, and say &ldquo;do every step on this page&rdquo;.</p>
+<div class="row"><button class="btn" data-copy="https://airaptr.github.io/prompt-lab/guide/ep42.html" data-ok="Link copied">Copy this page&rsquo;s link</button></div>
+<h2>What we got</h2>
+<p class="lead">One run each; yours will differ.</p>
+<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr><tr><td>Claude Opus 5.5</td><td>34m 55s</td><td>862.96</td><td>Pixel forest with snowy peaks, a hotbar and a &#x27;craft a workbench&#x27; goal</td></tr><tr><td>GPT 6.2 Astra</td><td>12m 56s</td><td>299.48</td><td>&#x27;FERNWAKE&#x27;: a pixel camp at morning with mountains and a toolbar</td></tr><tr><td>Gemini 4 Neon</td><td>9m 55s</td><td>191.58</td><td>Blocky pixel hills, a miner with a pickaxe, a journey list</td></tr></table>
+<div class="row"><a class="btn primary" href="https://airaptr.github.io/prompt-lab/#ep42">Play the three builds</a></div>
+<p class="foot"><a href="https://airaptr.github.io/prompt-lab/">All prompts</a> · <a href="ep42.md">Plain text version for AIs</a> · <a href="https://airaptr.github.io/prompt-lab/api/v1/episodes/ep42.json">Data</a></p>
+</main><div id="toast"></div>
+<script>
+document.addEventListener('click', async function (e) {
+  var b = e.target.closest('[data-copy]'); if (!b) return;
+  var t = b.getAttribute('data-copy');
+  try { await navigator.clipboard.writeText(t); } catch (_) { var a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); }
+  var s = document.getElementById('toast'); s.textContent = b.getAttribute('data-ok'); s.style.opacity = 1; clearTimeout(s.h); s.h = setTimeout(function () { s.style.opacity = 0; }, 1500);
+  try { window.goatcounter && window.goatcounter.count({ path: 'guide-copy/ep42', title: b.getAttribute('data-ok'), event: true }); } catch (_) {}
+});
+</script>
+<script data-goatcounter="https://airaptr.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

@@ -11,8 +11,8 @@
   "pages": false
  },
  "summary": {
-  "episodes": 19,
-  "builds": 57,
+  "episodes": 20,
+  "builds": 60,
   "models": 3
  },
  "index": "https://airaptr.github.io/prompt-lab/api/v1/index.json",
