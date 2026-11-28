@@ -49,8 +49,8 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
 <iframe id="stage" title="The build" allow="autoplay; fullscreen; gamepad; xr-spatial-tracking; accelerometer; gyroscope" allowfullscreen></iframe>
 <div class="bar top" id="top">
   <div class="title"><b id="t">Prompt Lab</b><small id="sub">Same prompt, three AIs</small></div>
-  <button class="btn icon" id="up" title="Previous prompt (↑)" aria-label="Previous prompt">▲</button>
-  <button class="btn icon" id="down" title="Next prompt (↓)" aria-label="Next prompt">▼</button>
+  <button class="btn icon" id="up" title="Newer prompt (↑)" aria-label="Newer prompt">▲</button>
+  <button class="btn icon" id="down" title="Older prompt (↓)" aria-label="Older prompt">▼</button>
   <button class="btn" id="browseBtn">All prompts</button>
 </div>
 <div class="bar bot" id="bot">
@@ -100,7 +100,7 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
     $('short').href = e.short_url; $('guide').href = e.guide || '#';
     $('meta').innerHTML = `${esc(e.credit)} · <a href="${esc(e.source_url)}" target="_blank" rel="noopener">source post</a> · ${e.seq} of ${(await lab.index()).summary.episodes}<span id="views"></span>`;
     counts(e);
-    $('up').disabled = !e.prev; $('down').disabled = !e.next;
+    $('up').disabled = !e.next; $('down').disabled = !e.prev;
     const hash = `#${e.id}/${b.model}`;
     if (location.hash !== hash) history[push ? 'pushState' : 'replaceState'](null, '', hash);
     document.title = `${e.title} · ${b.name} · Prompt Lab`;
@@ -113,7 +113,7 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
   }
   function esc(s) { return String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
   const flipModel = d => ep && show(ep.id, ep.builds[(mi + d + ep.builds.length) % ep.builds.length].model, true);
-  const flipPrompt = d => { const id = ep && (d < 0 ? ep.prev : ep.next); if (id) show(id, null, true); };
+  const flipPrompt = d => { const id = ep && (d < 0 ? ep.next : ep.prev);   // feed order: newest on top, down = older if (id) show(id, null, true); };
   function key(e) {
     if ($('browse').classList.contains('open')) { if (e.key === 'Escape') closeBrowse(); return; }
     const map = { ArrowLeft: () => flipModel(-1), ArrowRight: () => flipModel(1), ArrowUp: () => flipPrompt(-1), ArrowDown: () => flipPrompt(1) };
