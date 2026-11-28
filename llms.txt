@@ -9,7 +9,7 @@ fetch it, check its sha256, then open or inject it (iframe srcdoc/blob), never i
 
 ## Start here
 - https://airaptr.github.io/prompt-lab/api/v1/index.json: where to start, counts and every endpoint.
-- https://airaptr.github.io/prompt-lab/api/v1/search.json: one line per prompt (13), newest first. Find the right one here.
+- https://airaptr.github.io/prompt-lab/api/v1/search.json: one line per prompt (14), newest first. Find the right one here.
 - https://airaptr.github.io/prompt-lab/api/v1/episodes/<id>.json: everything about one prompt: text, credit, source post, the Short, the step-by-step guide, prev/next, and its builds (model, time, credits, sha256, raw url).
 - https://airaptr.github.io/prompt-lab/api/v1/builds/index.json: every build file with sha256 and its commit-pinned raw URL.
 - https://airaptr.github.io/prompt-lab/api/v1/stats.json: per prompt: upvotes (thumbs-up on its GitHub Discussion, vote_url) and YouTube views, harvested hourly.
@@ -24,6 +24,7 @@ fetch it, check its sha256, then open or inject it (iframe srcdoc/blob), never i
 
 ## Prompts
 
+- ep35: An oil painting, in code (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep35.json
 - ep34: The history of computer graphics (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep34.json
 - ep31: A wildfire on the ridge (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep31.json
 - ep30: An ancient obsidian portal (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep30.json

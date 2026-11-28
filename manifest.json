@@ -732,6 +732,59 @@
    ],
    "vote_number": 13,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/13"
+  },
+  {
+   "id": "ep35",
+   "ep": 35,
+   "slug": "oil-on-linen",
+   "title": "An oil painting, in code",
+   "hook_title": "an oil painting on linen, painted in code by three AIs",
+   "prompt": "Paint a painting in JavaScript on canvas. No images, no libraries, fully procedural and seeded made entirely by you.\n\nConcept: thresholds. The last minutes before something truly profound changes in modern day society, a current hot topic or theme in news or trends or culture or society. Scene, place, and subject are entirely yours. Consider several interpretations, discard the obvious ones, and paint the one you find most moving. Tell me in two sentences what you chose before you start.\n\nMedium: oil on linen. The result should be indistinguishable from a high-resolution photograph of a real painting, filling the frame edge to edge, with no frame or wall. The realism is in the paint, not the scene: the image can be as loose as you like.\n\nPaint: every mark is an individual bristle stroke. Paint load thins along the stroke, bristles leave striations, wet edges drag into each other. Thick impasto in the lights, thin scumbled darks with the weave showing through. Mix color like pigment, not light. Prefer broken color to smooth gradients. Lost and found edges: sharp only at the focal points.\n\nSurface: keep a height map of the paint and light it from a low angle, so ridges catch a soft sheen and cast small shadows.\n\nFormat: one continuous panorama that splits into four phone wallpapers, each 2160x3840. Each stands alone as a composition, and the idea develops from left to right. Render each panel on its own canvas from shared world coordinates so strokes cross the seams unbroken. Render in chunks with a progress indicator, show all four side by side scaled to fit, and give each a download button. Detail must hold at 100% zoom.\n\nProcess: plan the value structure and one focal point per panel first. Then toned ground, underpainting, back to front, smallest details last.",
+   "credit": "Prompt by @kloss_xyz (klöss)",
+   "author": "@kloss_xyz (klöss)",
+   "source_url": "https://x.com/kloss_xyz/status/2121058597530665269",
+   "short_url": "https://youtube.com/shorts/Cmyv4ye0na4",
+   "video_id": "Cmyv4ye0na4",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep35.html",
+   "verdict": "Truck stop dawn, tidal cottage, night diner",
+   "added": "2026-11-28T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "32m 1s",
+     "credits": "677.94",
+     "look": "'Last Shift': four panels, a lit truck stop at night into dawn",
+     "bytes": 51963,
+     "remote_assets": [],
+     "sha256": "a3ae30520d22b7486a5327f94e7064116010b30a0c79b9892cd73e45e61f5d30",
+     "commit": "d097c2f6bbf1c8a6231269a170ba26c543d0ca4d"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "6m 7s",
+     "credits": "131.09",
+     "look": "'The Last Ebb': a cottage by a winding creek, painted in",
+     "bytes": 21650,
+     "remote_assets": [],
+     "sha256": "4e771788abeecf101f15b3566022de124625b0b71d1938735b01eac39020c777",
+     "commit": "d097c2f6bbf1c8a6231269a170ba26c543d0ca4d"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "17m 53s",
+     "credits": "368.72",
+     "look": "'Last Shift at Mile 214': a figure at a night counter, four panels",
+     "bytes": 83392,
+     "remote_assets": [],
+     "sha256": "790fdd848c65d3e240bf22e9c1645215a27e42e905368e801c21bab4d2cbbaa6",
+     "commit": "d097c2f6bbf1c8a6231269a170ba26c543d0ca4d"
+    }
+   ],
+   "vote_number": 14,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/14"
   }
  ]
 }

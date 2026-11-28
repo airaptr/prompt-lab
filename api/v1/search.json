@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-28T00:00:00Z",
- "count": 13,
+ "count": 14,
  "episodes": [
+  {
+   "fastest_s": 367,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/14",
+   "added": "2026-11-28T00:00:00Z",
+   "id": "ep35",
+   "ep": 35,
+   "title": "An oil painting, in code",
+   "author": "@kloss_xyz (klöss)",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep35.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep35",
+   "short_url": "https://youtube.com/shorts/Cmyv4ye0na4"
+  },
   {
    "fastest_s": 171,
    "fastest_model": "gpt-6.2-astra",
