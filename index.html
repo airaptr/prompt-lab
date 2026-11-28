@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prompt Lab</title>
+<meta name="description" content="Same prompt, three AI models, one shot each. Flip through every build live.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%97%3C/text%3E%3C/svg%3E">
+<style>
+:root{--bg:#07070d;--ink:#f4f4f8;--dim:rgba(244,244,248,.65);--glass:rgba(10,10,20,.72);--line:rgba(255,255,255,.14);--hot:#ff3d6e;--acc:#4de1ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -apple-system,'Segoe UI',system-ui,sans-serif;overflow:hidden}
+#stage{position:fixed;inset:0;border:0;width:100%;height:100%;background:#000}
+.bar{position:fixed;left:0;right:0;display:flex;align-items:center;gap:8px;padding:10px 12px;pointer-events:none;z-index:5;transition:opacity .25s}
+.bar>*{pointer-events:auto}
+.top{top:0;padding-top:max(10px,env(safe-area-inset-top));background:linear-gradient(var(--glass),transparent)}
+.bot{bottom:0;padding-bottom:max(12px,env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--glass));justify-content:center;flex-wrap:wrap}
+.hide .bar{opacity:0}.hide .bar:hover{opacity:1}
+.title{flex:1;min-width:0}
+.title b{display:block;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.title small{color:var(--dim);font-size:12.5px}
+.btn{border:1px solid var(--line);background:var(--glass);color:var(--ink);border-radius:999px;padding:9px 14px;font:inherit;font-size:14px;cursor:pointer;text-decoration:none;white-space:nowrap;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.btn:hover{border-color:var(--acc)}
+.btn.primary{background:var(--hot);border-color:var(--hot);font-weight:700;padding:10px 18px}
+.btn.icon{width:42px;height:42px;padding:0;display:grid;place-items:center;font-size:18px}
+.models{display:flex;gap:6px;align-items:center}
+.models button{border:1px solid var(--line);background:var(--glass);color:var(--dim);border-radius:999px;padding:6px 10px;font:inherit;font-size:12.5px;cursor:pointer}
+.models button.on{color:var(--ink);border-color:var(--acc);background:rgba(77,225,255,.16)}
+.meta{color:var(--dim);font-size:12.5px;width:100%;text-align:center}
+.meta a{color:var(--dim)}
+#msg{position:fixed;inset:0;display:grid;place-items:center;color:var(--dim);z-index:1;pointer-events:none}
+#toast{position:fixed;left:50%;top:70px;transform:translateX(-50%);background:var(--glass);border:1px solid var(--line);padding:8px 14px;border-radius:999px;opacity:0;transition:opacity .2s;z-index:9}
+#browse{position:fixed;inset:0;background:rgba(7,7,13,.96);z-index:20;overflow:auto;padding:max(16px,env(safe-area-inset-top)) 16px 40px;display:none}
+#browse.open{display:block}
+#browse header{display:flex;align-items:center;gap:10px;max-width:1100px;margin:0 auto 16px}
+#browse h2{flex:1;font-size:20px}
+#grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:14px;padding:14px;background:rgba(255,255,255,.03);cursor:pointer;text-align:left;color:var(--ink);font:inherit}
+.card:hover{border-color:var(--acc)}
+.card b{display:block;font-size:16px;margin:2px 0 6px}
+.card small{color:var(--dim)}
+.card.cur{border-color:var(--hot)}
+@media(max-width:640px){.hidephone{display:none}.btn{padding:8px 12px;font-size:13px}.models button{padding:5px 8px;font-size:12px}}
+</style>
+</head>
+<body>
+<div id="msg">Loading…</div>
+<iframe id="stage" title="The build" allow="autoplay; fullscreen; gamepad; xr-spatial-tracking; accelerometer; gyroscope" allowfullscreen></iframe>
+<div class="bar top" id="top">
+  <div class="title"><b id="t">Prompt Lab</b><small id="sub">Same prompt, three AIs</small></div>
+  <button class="btn icon" id="up" title="Previous prompt (↑)" aria-label="Previous prompt">▲</button>
+  <button class="btn icon" id="down" title="Next prompt (↓)" aria-label="Next prompt">▼</button>
+  <button class="btn" id="browseBtn">All prompts</button>
+</div>
+<div class="bar bot" id="bot">
+  <button class="btn icon" id="left" title="Previous AI (←)" aria-label="Previous AI">◀</button>
+  <div class="models" id="models"></div>
+  <button class="btn icon" id="right" title="Next AI (→)" aria-label="Next AI">▶</button>
+  <a class="btn primary" id="short" target="_blank" rel="noopener">Watch the Short</a>
+  <a class="btn" id="vote" target="_blank" rel="noopener" title="Give it a thumbs-up on GitHub">👍 Upvote</a>
+  <button class="btn" id="copy">Copy the prompt</button>
+  <a class="btn" id="guide" target="_blank" rel="noopener">Step-by-step guide</a>
+  <div class="meta" id="meta"></div>
+</div>
+<div id="toast"></div>
+<div id="browse"><header><h2>Every prompt</h2><select class="btn" id="sort" aria-label="Sort"><option value="new">Newest</option><option value="up">Most upvoted</option><option value="views">Most viewed</option><option value="fast">Fastest build</option></select><button class="btn" id="closeBrowse">Back to the build</button></header><div id="grid"></div></div>
+<script src="sdk.js"></script>
+<script>
+(async function () {
+  const $ = id => document.getElementById(id);
+  const lab = PromptLab.create();
+  const stage = $('stage');
+  let ep = null, mi = 0, flipStart = 0, stats = { episodes: {} };
+  lab.getJSON('api/v1/stats.json').then(s => { stats = s; if (ep) counts(ep); }).catch(() => {});
+  const fmt = n => n == null ? '' : n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : n >= 1e3 ? (n / 1e3).toFixed(1) + 'K' : String(n);
+  function counts(e) {
+    const s = stats.episodes[e.id] || {};
+    $('vote').textContent = `👍 ${s.upvotes ? fmt(s.upvotes) + ' · ' : ''}Upvote`;
+    $('views').textContent = s.views != null ? ` · ${fmt(s.views)} views` : '';
+  }
+  window.__flips = [];   // flip timings, for the test harness
+
+  function toast(t) { const el = $('toast'); el.textContent = t; el.style.opacity = 1; clearTimeout(toast.h); toast.h = setTimeout(() => el.style.opacity = 0, 1400); }
+  function prefetch(e) {   // the other AIs of this prompt + the first build of each neighbouring prompt
+    if (!e) return;
+    e.builds.forEach(b => lab.buildUrl(b).catch(() => {}));
+    [e.prev, e.next].filter(Boolean).forEach(id => lab.episode(id).then(n => lab.buildUrl(n.builds[0]).catch(() => {})).catch(() => {}));
+  }
+  async function show(id, model, push) {
+    flipStart = performance.now();
+    const e = await lab.episode(id);
+    let i = model ? e.builds.findIndex(b => b.model === model) : 0; if (i < 0) i = 0;
+    ep = e; mi = i;
+    const b = e.builds[i];
+    $('t').textContent = `EP ${e.ep} · ${e.title}`;
+    $('sub').textContent = `${b.name} · ${b.time || '?'} · ${b.credits || '?'} AI credits`;
+    $('models').innerHTML = e.builds.map((x, k) => `<button class="${k === i ? 'on' : ''}" data-k="${k}">${x.name.replace(/^(Claude|GPT|Gemini) /, '$1 ')}</button>`).join('');
+    $('vote').href = e.vote_url || '#'; $('vote').style.display = e.vote_url ? '' : 'none';
+    $('short').href = e.short_url; $('guide').href = e.guide || '#';
+    $('meta').innerHTML = `${esc(e.credit)} · <a href="${esc(e.source_url)}" target="_blank" rel="noopener">source post</a> · ${e.seq} of ${(await lab.index()).summary.episodes}<span id="views"></span>`;
+    counts(e);
+    $('up').disabled = !e.prev; $('down').disabled = !e.next;
+    const hash = `#${e.id}/${b.model}`;
+    if (location.hash !== hash) history[push ? 'pushState' : 'replaceState'](null, '', hash);
+    document.title = `${e.title} · ${b.name} · Prompt Lab`;
+    $('msg').textContent = 'Loading…';
+    const url = await lab.buildUrl(b);
+    if (ep !== e || mi !== i) return;   // a newer flip won
+    stage.onload = () => { const ms = Math.round(performance.now() - flipStart); window.__flips.push({ id: e.id, model: b.model, ms }); hookFrame(); };
+    stage.src = url;
+    prefetch(e);
+  }
+  function esc(s) { return String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+  const flipModel = d => ep && show(ep.id, ep.builds[(mi + d + ep.builds.length) % ep.builds.length].model, true);
+  const flipPrompt = d => { const id = ep && (d < 0 ? ep.prev : ep.next); if (id) show(id, null, true); };
+  function key(e) {
+    if ($('browse').classList.contains('open')) { if (e.key === 'Escape') closeBrowse(); return; }
+    const map = { ArrowLeft: () => flipModel(-1), ArrowRight: () => flipModel(1), ArrowUp: () => flipPrompt(-1), ArrowDown: () => flipPrompt(1) };
+    if (map[e.key]) { e.preventDefault(); map[e.key](); }
+  }
+  // Builds own their own keys and touches (games, 3D). Inside a build, Shift + arrows still flips.
+  function hookFrame() {
+    try { stage.contentWindow.addEventListener('keydown', e => { if (e.shiftKey && e.key.startsWith('Arrow')) key(e); }); } catch (_) {}
+  }
+  document.addEventListener('keydown', key);
+  // swipe on the bars (the build keeps its own gestures)
+  [$('top'), $('bot')].forEach(el => {
+    let x0 = 0, y0 = 0;
+    el.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    el.addEventListener('touchend', e => {
+      const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) flipModel(dx < 0 ? 1 : -1);
+      else if (Math.abs(dy) > 50) flipPrompt(dy < 0 ? 1 : -1);
+    }, { passive: true });
+  });
+  $('left').onclick = () => flipModel(-1); $('right').onclick = () => flipModel(1);
+  $('up').onclick = () => flipPrompt(-1); $('down').onclick = () => flipPrompt(1);
+  $('models').onclick = e => { const k = e.target.dataset.k; if (k != null) show(ep.id, ep.builds[+k].model, true); };
+  $('copy').onclick = async () => {
+    try { await navigator.clipboard.writeText(ep.prompt); toast('Prompt copied'); }
+    catch (_) { const t = document.createElement('textarea'); t.value = ep.prompt; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); toast('Prompt copied'); }
+  };
+  async function openBrowse() {
+    $('browse').classList.add('open');
+    const s = await lab.search();
+    const lines = (s.episodes || s.newest || []).slice();
+    const st = id => stats.episodes[id] || {}, by = $('sort').value;
+    if (by === 'up') lines.sort((a, b) => (st(b.id).upvotes || 0) - (st(a.id).upvotes || 0));
+    if (by === 'views') lines.sort((a, b) => (st(b.id).views || 0) - (st(a.id).views || 0));
+    if (by === 'fast') lines.sort((a, b) => (a.fastest_s || 1e9) - (b.fastest_s || 1e9));
+    $('grid').innerHTML = lines.map(l => `<button class="card${ep && l.id === ep.id ? ' cur' : ''}" data-id="${l.id}"><small>EP ${l.ep}</small><b>${esc(l.title)}</b><small>${esc(l.author)} · ${l.models.length} AIs</small><small style="display:block;margin-top:6px">👍 ${st(l.id).upvotes || 0}${st(l.id).views != null ? ' · ' + fmt(st(l.id).views) + ' views' : ''}${l.fastest_s ? ' · fastest ' + Math.round(l.fastest_s / 60) + ' min' : ''}</small></button>`).join('');
+  }
+  function closeBrowse() { $('browse').classList.remove('open'); }
+  $('sort').onchange = openBrowse;
+  $('browseBtn').onclick = openBrowse; $('closeBrowse').onclick = closeBrowse;
+  $('grid').onclick = e => { const c = e.target.closest('.card'); if (c) { closeBrowse(); show(c.dataset.id, null, true); } };
+  function fromHash() { const m = location.hash.slice(1).split('/'); return m[0] ? { id: m[0], model: m[1] } : null; }
+  window.addEventListener('popstate', () => { const h = fromHash(); if (h) show(h.id, h.model, false); });
+
+  try {
+    const reg = await (await fetch('registry.json')).json();   // the registry names the API; the page has no episode list
+    const idx = await lab.getJSON(reg.index.replace(reg.pages_base, ''));
+    const h = fromHash();
+    await show(h ? h.id : idx.last, h && h.model, false).catch(() => show(idx.last, null, false));
+  } catch (e) { $('msg').textContent = 'Could not load Prompt Lab. Try again in a minute.'; }
+})();
+</script>
+</body>
+</html>

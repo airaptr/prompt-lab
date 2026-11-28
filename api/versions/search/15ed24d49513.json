@@ -1,0 +1,161 @@
+{
+ "schema": "prompt-lab-search/1.0",
+ "generated": "2026-11-28T00:00:00Z",
+ "count": 11,
+ "episodes": [
+  {
+   "id": "ep30",
+   "ep": 30,
+   "title": "An ancient obsidian portal",
+   "author": "@kloss_xyz",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep30.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep30",
+   "short_url": "https://youtube.com/shorts/5KT4PhGgswU"
+  },
+  {
+   "id": "ep29",
+   "ep": 29,
+   "title": "Ferrofluid in a magnetic field",
+   "author": "@kloss_xyz",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep29.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep29",
+   "short_url": "https://youtube.com/shorts/jMIIxsyRbwg"
+  },
+  {
+   "id": "ep25",
+   "ep": 25,
+   "title": "Emerald wave surfer",
+   "author": "@EnvolDev",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep25.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep25",
+   "short_url": "https://youtube.com/shorts/4J5sZN0WA8k"
+  },
+  {
+   "id": "ep24",
+   "ep": 24,
+   "title": "An ambitious project nobody has seen",
+   "author": "@op7418",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep24.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep24",
+   "short_url": "https://youtube.com/shorts/9OM8BPyb9f0"
+  },
+  {
+   "id": "ep23",
+   "ep": 23,
+   "title": "Catapult vs castle",
+   "author": "@0xSatoshiv",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep23.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep23",
+   "short_url": "https://youtube.com/shorts/oYAGbqyaAbk"
+  },
+  {
+   "id": "ep22",
+   "ep": 22,
+   "title": "ChatGPT vs Claude dock fight",
+   "author": "@rayanabdulcader",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep22.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep22",
+   "short_url": "https://youtube.com/shorts/JDFShIQJ74k"
+  },
+  {
+   "id": "ep21",
+   "ep": 21,
+   "title": "Steam train on a snowy viaduct",
+   "author": "@0xmurasame",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep21.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep21",
+   "short_url": "https://youtube.com/shorts/czVA-fJCKLE"
+  },
+  {
+   "id": "ep20",
+   "ep": 20,
+   "title": "Drivable red convertible",
+   "author": "@noclipepe",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep20.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep20",
+   "short_url": "https://youtube.com/shorts/8CH9iCCRsEk"
+  },
+  {
+   "id": "ep19",
+   "ep": 19,
+   "title": "Starship on Mars, in pastel",
+   "author": "@FrancoE114696",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep19.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep19",
+   "short_url": "https://youtube.com/shorts/3i8R1F0kkKA"
+  },
+  {
+   "id": "ep18",
+   "ep": 18,
+   "title": "3D keyboard configurator",
+   "author": "@axon_wire",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep18.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep18",
+   "short_url": "https://youtube.com/shorts/id4ZVJ_GMaA"
+  },
+  {
+   "id": "ep17",
+   "ep": 17,
+   "title": "Neon road car",
+   "author": "@amitmuflis",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep17.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep17",
+   "short_url": "https://youtube.com/shorts/izoatOGRn00"
+  }
+ ]
+}

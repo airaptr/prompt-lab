@@ -1,0 +1,74 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep25",
+ "ep": 25,
+ "slug": "surfer",
+ "title": "Emerald wave surfer",
+ "hook_title": "an emerald wave and a surfer from one prompt, three AIs",
+ "prompt": "Build a single self-contained HTML file (Three.js from a CDN is fine; no other assets) showing a cinematic tropical surf scene. A long emerald-turquoise wave peels across a shallow reef lagoon: translucent barrel you can see light through, a curling lip throwing white spray, and churning foam trailing behind the break. A small surfer on a board rides down the line just ahead of the curl, staying locked to the moving wave face with smooth carving turns. Around it: clear shallow water with reef and sand visible beneath, animated caustics, sun glints, and a jungle-covered volcanic island with a beach in the background under a soft hazy sky. Generate all geometry, water shaders, foam particles and terrain procedurally in code. Camera: slow drone-style follow shot from behind and above the wave; click-drag to orbit, scroll to zoom, auto-resume after 3 seconds idle. Keep it smooth at 60 fps on a laptop.",
+ "credit": "Our prompt, idea from @EnvolDev",
+ "author": "@EnvolDev",
+ "source_url": "https://x.com/EnvolDev/status/2125270367187169782",
+ "short_url": "https://youtube.com/shorts/4J5sZN0WA8k",
+ "video_id": "4J5sZN0WA8k",
+ "guide": "https://gist.github.com/kody-w/96f077f87068c5bcf7a87368a4bb0dc2",
+ "verdict": "Opus + Neon rode it · Astra's came out white",
+ "added": "2026-11-28T00:00:00Z",
+ "vote_number": 9,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/9",
+ "seq": 9,
+ "link": "https://airaptr.github.io/prompt-lab/#ep25",
+ "prev": "ep24",
+ "next": "ep29",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "23m 51s",
+   "credits": "439.34",
+   "look": "Turquoise wave with a small surfer on the face",
+   "bytes": 40091,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "631ce4ee625f",
+   "sha256": "631ce4ee625f48963f20460ee7db7f659580278c6d6dafc9aa4365ea1d8709b7",
+   "path": "versions/ep25/claude-opus-5.5/631ce4ee625f.html",
+   "commit": "828fe563e93728373161e5038aa886d4efebfe7a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/828fe563e93728373161e5038aa886d4efebfe7a/versions/ep25/claude-opus-5.5/631ce4ee625f.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep25/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "6m 10s",
+   "credits": "132.4",
+   "look": "Title card 'Emerald Passage'; the 3D scene rendered white",
+   "bytes": 22637,
+   "remote_assets": [],
+   "sha8": "d612638be0db",
+   "sha256": "d612638be0dbce94a0e9d03fef2da874c2e11f081ac591cfa891c551021829bf",
+   "path": "versions/ep25/gpt-6.2-astra/d612638be0db.html",
+   "commit": "828fe563e93728373161e5038aa886d4efebfe7a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/828fe563e93728373161e5038aa886d4efebfe7a/versions/ep25/gpt-6.2-astra/d612638be0db.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep25/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "7m 8s",
+   "credits": "112.86",
+   "look": "Bright reef lagoon, curling wave, surfer, island behind",
+   "bytes": 64837,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "9b7376c34fd5",
+   "sha256": "9b7376c34fd50f8559bdc08dd4917ee5be56cc41b59c90ee84396955eb12b6da",
+   "path": "versions/ep25/gemini-4-neon/9b7376c34fd5.html",
+   "commit": "828fe563e93728373161e5038aa886d4efebfe7a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/828fe563e93728373161e5038aa886d4efebfe7a/versions/ep25/gemini-4-neon/9b7376c34fd5.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep25/gemini-4-neon"
+  }
+ ]
+}

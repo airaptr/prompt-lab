@@ -1,0 +1,630 @@
+{
+ "schema": "prompt-lab-manifest/1.0",
+ "name": "prompt-lab",
+ "description": "Same prompt, three AI models, one shot each. Flip through every build live.",
+ "pages_base": "https://airaptr.github.io/prompt-lab",
+ "raw_base": "https://raw.githubusercontent.com/airaptr/prompt-lab/main",
+ "data_repo": {
+  "repo": "airaptr/prompt-lab-data",
+  "raw_base": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/main",
+  "pages": false
+ },
+ "models": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon"
+  }
+ ],
+ "episodes": [
+  {
+   "id": "ep17",
+   "ep": 17,
+   "slug": "neon-road-car",
+   "title": "Neon road car",
+   "hook_title": "a sports car on a neon road from one sentence, three AIs",
+   "prompt": "Build a single self-contained HTML file with an animated 3D-looking sports car driving on a neon road at night, using only canvas/JS, no libraries. The animation should start automatically and fill the browser window. Reply with only the complete HTML file in one code block.",
+   "credit": "Prompt by @amitmuflis",
+   "author": "@amitmuflis",
+   "source_url": "https://x.com/amitmuflis/status/2120420428078555403",
+   "short_url": "https://youtube.com/shorts/izoatOGRn00",
+   "video_id": "izoatOGRn00",
+   "guide": "https://gist.github.com/kody-w/093a47d14970db6e5861610f4abbe31e",
+   "verdict": "Fastest: Astra · Most work: Neon",
+   "added": "2026-11-28T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "4m 57s",
+     "credits": "96.79",
+     "look": "Red sports car from behind, synthwave sunset over a city with neon NIGHT and NEON signs",
+     "bytes": 25303,
+     "remote_assets": [],
+     "sha256": "e468dd511760874786b4cb78f92845c6f921ba476e411fbeb34143b27fc75ead",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "3m 22s",
+     "credits": "97.63",
+     "look": "Silver sports car on a grey desert highway under a huge ringed planet",
+     "bytes": 8188,
+     "remote_assets": [],
+     "sha256": "074c312ac97267b0f5ae14fba05c45457f948811dddb3b7d4d09fc7558e3a875",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "8m 15s",
+     "credits": "247.55",
+     "look": "Car racing through glowing cyan and pink neon gates toward a sunset",
+     "bytes": 52352,
+     "remote_assets": [],
+     "sha256": "8139ad87733da87fbc912869597f567769e642b43458b8c22a654f8f36c6fa18",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    }
+   ],
+   "vote_number": 1,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/1"
+  },
+  {
+   "id": "ep18",
+   "ep": 18,
+   "slug": "keyboard",
+   "title": "3D keyboard configurator",
+   "hook_title": "a 3D keyboard configurator in raw WebGL, three AIs",
+   "prompt": "Build a 3D mechanical keyboard configurator in ONE self-contained HTML file. No libraries, raw WebGL2 only.\n\nModel\n→ 75% gasket-mount board, 82 keys with an F-row, an aluminum rotary knob and an artisan Esc\n→ sculpted Cherry-profile keycaps with dished tops, homing bumps and two-line legends that sit on the caps in perspective\n→ full stack: switches with stems, stabilizers, gaskets, brass plate, plate foam, hot-swap PCB with diodes, case foam, two-tone CNC case with a brass weight\n→ coiled USB-C cable with an aviator connector, color-matched to the keycaps\n\nInteraction\n→ drag to orbit with inertia, scroll to zoom\n→ Explode: layers lift apart in a staggered cascade, each layer gets a clean label that never overlaps\n→ switch selector: keys lift in a wave to reveal the new stems, then drop back\n→ colorway and case swatches with a ripple recolor\n→ RGB toggle with Wave / Breathe / Ripple effects, shine-through legends and underglow\n→ typing test field: every typed character presses the matching key\n\nUI\n→ beige studio background, spec chips, segmented controls, toolbar, floating card with swatches, toast on share\n→ 60fps, zero console errors, works offline",
+   "credit": "Prompt by @axon_wire",
+   "author": "@axon_wire",
+   "source_url": "https://x.com/axon_wire/status/2123055369492537826",
+   "short_url": "https://youtube.com/shorts/id4ZVJ_GMaA",
+   "video_id": "id4ZVJ_GMaA",
+   "guide": "https://gist.github.com/kody-w/7b46958422404cc8752826c7e2b10336",
+   "verdict": "Opus + Astra built it · Neon's 3D view stayed blank",
+   "added": "2026-11-28T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "20m 38s",
+     "credits": "403.78",
+     "look": "Beige studio, cream and orange board, cable, swatches and typing bench",
+     "bytes": 68614,
+     "remote_assets": [],
+     "sha256": "bf0b6cbd8a1de2f98e5efada1ab9ff65dd0dd3f7f2a4aaf1caa3eb2e7fbf55de",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "6m 38s",
+     "credits": "188.38",
+     "look": "Product page 'Axon 75', dark and cream board, full config panel",
+     "bytes": 34544,
+     "remote_assets": [],
+     "sha256": "c0db5fe3857c9c01de55f13f6ac7a94449a175ff7ce57e7f1463ef3fbeb8540f",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "9m 32s",
+     "credits": "218.83",
+     "look": "UI loaded but the 3D board stayed blank: its WebGL shader failed to compile",
+     "bytes": 105636,
+     "remote_assets": [],
+     "sha256": "82fe068ffc7f31987ea80c07ea3e7edcc1dcea2d19e6be2f05f6300944e88d21",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    }
+   ],
+   "vote_number": 2,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/2"
+  },
+  {
+   "id": "ep19",
+   "ep": 19,
+   "slug": "starship",
+   "title": "Starship on Mars, in pastel",
+   "hook_title": "Starship on Mars drawn only with JavaScript, three AIs",
+   "prompt": "I want you to draw ONE masterpiece: Starship on Mars. A single image, 16:9, drawn only with JavaScript. Highly detailed. Put your soul and all your energy into it.\n\nWHAT YOU DRAW\n\nStarship arriving at Mars or lifting off from Mars. You choose which one, whichever gives the stronger image. Only the ship goes to Mars, without the booster and without a launch tower. It has to be recognizable as the real Starship, not just any rocket: the stainless steel, the flaps, the black hexagonal heat shield tiles, the engines lit.\n\nThe framing, the time of day and the point of view are up to you. I'd rather be surprised than get the obvious postcard.\n\nI want to feel the scale and the moment: something enormous made by people, touching an entire planet that is empty. No people, no astronauts, no faces. No text or logos.\n\nTHE COLOR\n\nColorful and luminous. I don't want a dull brown Mars or a black sky that swallows the image. Saturated colors and light you can feel: the fire of the engines, the glowing dust, the sky. Mars gives you real material for this (for example, its sunsets are blue). Use it or make something up.\n\nThe look: the colors of 90s anime, those hand-painted backgrounds from science fiction OVAs. But it shouldn't look like a frame from any anime. Something original, very creative, that blows my mind. Use every pixel of the canvas, leave no dead areas.\n\nHOW IT HAS TO FEEL\n\nIt has to look drawn BY HAND by a person, on real paper. Nothing digital, nothing that looks like an SVG or a render. Pick between 3 and 5 dry tools (colored pencils, pastel, charcoal, chalk, crayon, whatever combination works best) or invent your own tools and colors. The paper is your choice too: color, grain, light or dark. Find the combination that makes the color shine.\n\nThe human quality comes from building up thousands of strokes, not from filling in shapes. Each stroke with its own pressure, tremor and direction. Pigment that catches on the grain of the paper and leaves gaps. Smudges from resting your hand. Construction lines left behind. Edges that don't close. No smooth gradients, perfect circles, ruler-straight lines or filter glows. On paper no color ever sits evenly.\n\nTHE EMOTIONS\n\nThe drawing has to convey what these two stories feel like. But do NOT draw anything that appears in them: no objects, no places, no people. Only the emotion.\n\n===\n\nYou spent two years building something nobody quite understood. It's the early hours of the morning, you're alone, you press the button and you stare at the screen without breathing. Ten seconds that last an hour. And it works. First try. You stand up so fast you knock over the chair. You can't shout because everyone is asleep, so you step out onto the balcony in your socks and laugh to yourself like an idiot. Your phone starts buzzing and doesn't stop. One of the messages is from someone you've admired for years, and all it says is \"saw it. incredible\". You go down to the street because you can't stay still. The bakery on the corner is just opening and the baker gives you the first croissants, still warm, because he says you look like something good just happened to you. You walk back home and hit every green light.\n\n===\n\nYou're 5 or 6, you don't remember exactly. Your family drove all night and you slept in the back seat, covered with a jacket. Your dad wakes you up and says \"look\". You get out barefoot, the sand is cold, and there's the sea for the first time. It's so big it doesn't fit in your eyes. It scares you and makes you laugh at the same time. You run to the water and run back when the wave comes, a thousand times. Your mom calls you because they bought churros. You eat them with your hands covered in sand and sugar and you couldn't care less, and before you've finished the last one you're already running back to the water because you can't wait.\n\n===\n\nBEFORE YOU DRAW\n\nDo your research, so it's believable:\n- Search the web for real, recent photos of Starship. Check which version flew most recently: it changed quite a bit from one version to the next, and what you remember may be out of date. Look at proportions, flaps, tiles, engines and how the steel reflects light.\n- Find the official renders of Starship on Mars, and real photos of Mars taken by the rovers: the ground, the rocks, the dust, the color of the sky at different times of day.\n- Download the best ones to a references folder and open them to actually look at them. Without opening a browser.\n- They're a guide. Don't trace any photo or copy a composition: the image is yours.\n\nHOW TO WORK\n\n- Run everything with Node and write a 3840×2160 PNG. Don't use a browser or headless Chrome: it eats up my machine's memory.\n- You can use subagents, but all of them on the same model as you.\n- After each render, open the PNG and look at it with your own eyes, whole and in 100% crops. Critique it like a demanding art director: does it look handmade? is it colorful and luminous? are there empty or weak areas? can you feel the emotion? Fix it and render again. Don't stop at the first version that's \"fine\". Stop when it moves you.\n- When you're done, don't leave any process running.\n- Save the final as starship-marte.png in the working folder, show it to me, and tell me in a few lines which moment you chose and what tools you drew it with.\n\nGood luck.",
+   "credit": "Prompt by @FrancoE114696",
+   "author": "@FrancoE114696",
+   "source_url": "https://x.com/FrancoE114696/status/2121724183868842097",
+   "short_url": "https://youtube.com/shorts/3i8R1F0kkKA",
+   "video_id": "3i8R1F0kkKA",
+   "guide": "https://gist.github.com/kody-w/93730cb0909c8ce4599f2fbbea765a3c",
+   "verdict": "Three different Mars skies from one prompt",
+   "added": "2026-11-28T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "34m 9s",
+     "credits": "830.25",
+     "look": "Lift-off at dusk, violet sky, golden dust clouds",
+     "bytes": 61117,
+     "remote_assets": [],
+     "sha256": "2819126fd3c645505f8a12bf9cb9c0b8c9aed2f2bdf7c826ca3b371446c17aae",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "7m 35s",
+     "credits": "160.08",
+     "look": "Ship rising past red cliffs under pink brushstroke clouds",
+     "bytes": 18208,
+     "remote_assets": [],
+     "sha256": "587073e8e5076d50da8d0612c11403264a319ee58d1dfce13f8e5bb5faab8195",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "24m 50s",
+     "credits": "611.54",
+     "look": "Landing burn, blue glow on the horizon, sparks of fire",
+     "bytes": 64825,
+     "remote_assets": [],
+     "sha256": "9df3e09dc46f869832246670a3fe746d18b39cf60012ae295142364392aa57f6",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    }
+   ],
+   "vote_number": 3,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/3"
+  },
+  {
+   "id": "ep20",
+   "ep": 20,
+   "slug": "convertible",
+   "title": "Drivable red convertible",
+   "hook_title": "a drivable red convertible from one prompt, three AIs",
+   "prompt": "Build a single self-contained HTML file (Three.js from a CDN; no external models or textures) of a drivable red convertible sports car on a sunny two-lane country road, with two passengers (one with arms raised). Third-person chase camera behind the car. WASD/arrow keys to steer, accelerate and brake; arcade physics with body roll, wheel spin, tyre smoke and skid marks. The road has cracked asphalt, a double yellow centre line, white roadside posts, telephone poles with sagging wires, green highway signs, and dense procedural trees, bushes, grass, fences and a red barn along both sides, generated in chunks ahead of the car so the road feels endless with gentle curves and hills. Add a speedometer in mph and a small minimap in the corners. Warm afternoon sun, soft shadows, light atmospheric haze. Everything generated in code.",
+   "credit": "Our prompt, idea from @noclipepe",
+   "author": "@noclipepe",
+   "source_url": "https://x.com/noclipepe/status/2124805085393813586",
+   "short_url": "https://youtube.com/shorts/8CH9iCCRsEk",
+   "video_id": "8CH9iCCRsEk",
+   "guide": "https://gist.github.com/kody-w/054c7c021f558fc29eafab2e2a58a2eb",
+   "verdict": "All three drove the same road differently",
+   "added": "2026-11-28T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "21m 47s",
+     "credits": "388.56",
+     "look": "Low-poly red convertible, two passengers waving, speedometer and minimap",
+     "bytes": 63503,
+     "remote_assets": [
+      "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "https://unpkg.com/three@0.160.0/examples/jsm/"
+     ],
+     "sha256": "9250e2b2cf9238a059f339a9c0b0b8072e6656983e741666670d88c190232e0d",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "6m 42s",
+     "credits": "159.75",
+     "look": "Bright cartoon farm road with red barn and dashboard HUD",
+     "bytes": 30360,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"
+     ],
+     "sha256": "6499bd7a454a1ce27936743f6ad40c7645937a21d7ad6ff052b7431b842acf10",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "8m 47s",
+     "credits": "142.72",
+     "look": "Darker afternoon road with chase cam, gauge and minimap",
+     "bytes": 85269,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js"
+     ],
+     "sha256": "12f52594bcbd156f329c7349d75d94b936e457080366f250bf634f13978589e0",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    }
+   ],
+   "vote_number": 4,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/4"
+  },
+  {
+   "id": "ep21",
+   "ep": 21,
+   "slug": "steam-train",
+   "title": "Steam train on a snowy viaduct",
+   "hook_title": "a cinematic steam train from one prompt, three AIs",
+   "prompt": "Build a single self-contained HTML file (Three.js from a CDN; all geometry and textures procedural) of a cinematic shot: a black vintage steam locomotive with red trim pulling a line of wooden passenger coaches with warm glowing windows across a tall stone-arch viaduct through a snowy pine forest. Massive billowing steam and smoke clouds pour from the chimney and drift behind the train; side steam hisses from the cylinders; wheels and connecting rods animate in sync with the train's speed. Low golden winter sun cutting through mist, gently falling snow, frost on the trees. A slow cinematic camera tracks alongside the train and swings around the viaduct; click-drag to orbit, scroll to zoom, auto-resume when idle. Loop seamlessly.",
+   "credit": "Our prompt, idea from @0xmurasame",
+   "author": "@0xmurasame",
+   "source_url": "https://x.com/0xmurasame/status/2125004311822324011",
+   "short_url": "https://youtube.com/shorts/czVA-fJCKLE",
+   "video_id": "czVA-fJCKLE",
+   "guide": "https://gist.github.com/kody-w/88c09a045368803665fdfb57622fc201",
+   "verdict": "Three trains, three winters",
+   "added": "2026-11-28T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "20m 4s",
+     "credits": "387.13",
+     "look": "Golden-hour coaches on a stone bridge, swinging camera",
+     "bytes": 53451,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+     ],
+     "sha256": "649796ab99172e22c99a56af384da68219e02dc8771eba6358a319ed56da894c",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "5m 5s",
+     "credits": "127.17",
+     "look": "Black engine with huge smoke plume over a snowy arch bridge",
+     "bytes": 22901,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js"
+     ],
+     "sha256": "0bfa253e5de5cd97fc50bd98e4f9a886704e0ec6d68d260e3c99b693fe0d2691",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "7m 32s",
+     "credits": "198.99",
+     "look": "Dark train with lit windows on a tall viaduct in the snow",
+     "bytes": 76727,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+     ],
+     "sha256": "9b5438233604f377ad5e1b16b445fde3a17156ecd31982d372dd46365f5eaed1",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    }
+   ],
+   "vote_number": 5,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/5"
+  },
+  {
+   "id": "ep22",
+   "ep": 22,
+   "slug": "dock-fight",
+   "title": "ChatGPT vs Claude dock fight",
+   "hook_title": "the ChatGPT and Claude dock icons fight, built by three AIs",
+   "prompt": "I just prompted them to turn the macOS dock icons of ChatGPT and Claude to turn into stick men and fight each other",
+   "credit": "Prompt by @rayanabdulcader",
+   "author": "@rayanabdulcader",
+   "source_url": "https://www.youtube.com/watch?v=cspxeHGEk9Y&t=650s",
+   "short_url": "https://youtube.com/shorts/JDFShIQJ74k",
+   "video_id": "JDFShIQJ74k",
+   "guide": "https://gist.github.com/kody-w/bed44267aca6e91780448c3be8f8cdcd",
+   "verdict": "Same sentence, three different fights",
+   "added": "2026-11-28T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "12m 59s",
+     "credits": "261.64",
+     "look": "Sunset desktop: icons hop out of the dock and brawl as stick figures",
+     "bytes": 43577,
+     "remote_assets": [],
+     "sha256": "ad9f25707daef2c6c92ceaf5921496ee1169c0ddf00be04b710509e4d50d5290",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "4m 36s",
+     "credits": "104.75",
+     "look": "Pixel arcade 'Dock Brawl' with health bars and a timer",
+     "bytes": 176638,
+     "remote_assets": [],
+     "sha256": "02214427816d82e5c7534f6687e69928e572467a77a54faaefd3a653967902f7",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "6m 26s",
+     "credits": "96.24",
+     "look": "Round 1 arena with health bars over a dock",
+     "bytes": 74450,
+     "remote_assets": [],
+     "sha256": "1c1757badb59197612fa4095bc6d4c34287a4d02f32dda4425c50d11d748446e",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    }
+   ],
+   "vote_number": 6,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/6"
+  },
+  {
+   "id": "ep23",
+   "ep": 23,
+   "slug": "catapult",
+   "title": "Catapult vs castle",
+   "hook_title": "ten words, three AIs, one siege",
+   "prompt": "a wooden catapult firing at a castle on a hill",
+   "credit": "Prompt by @0xSatoshiv",
+   "author": "@0xSatoshiv",
+   "source_url": "https://x.com/0xSatoshiv/status/2125298713556078868",
+   "short_url": "https://youtube.com/shorts/oYAGbqyaAbk",
+   "video_id": "oYAGbqyaAbk",
+   "guide": "https://gist.github.com/kody-w/b6012a3caf710256e15bef280326ba37",
+   "verdict": "Cartoon, painted poster, sunset siege",
+   "added": "2026-11-28T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "6m 53s",
+     "credits": "108.06",
+     "look": "Cartoon castle on a green hill, catapult firing stones",
+     "bytes": 28993,
+     "remote_assets": [],
+     "sha256": "0ad65eaecb9fcd564bae43421ee111499cc784c1a5bd235beb85c4fe8010519b",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "3m 0s",
+     "credits": "66.48",
+     "look": "Painted poster 'The Siege of Alder Keep', mountain castle",
+     "bytes": 1469454,
+     "remote_assets": [],
+     "sha256": "371f4c6db854339a5369cc8ec7cf0b508e831a40ca966f3c880485b076bad066",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "6m 47s",
+     "credits": "101.24",
+     "look": "Sunset siege with aim controls; stones hit and smoke",
+     "bytes": 79089,
+     "remote_assets": [],
+     "sha256": "b551b18cff679e8bf195d060da87b5035b350f3ce478135e3b4c0ff087921f41",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    }
+   ],
+   "vote_number": 7,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/7"
+  },
+  {
+   "id": "ep24",
+   "ep": 24,
+   "slug": "ambitious",
+   "title": "An ambitious project nobody has seen",
+   "hook_title": "'something nobody has seen before', three AIs",
+   "prompt": "Come up with an extremely ambitious project that nobody has seen before.",
+   "credit": "Prompt by @op7418",
+   "author": "@op7418",
+   "source_url": "https://www.youtube.com/watch?v=cspxeHGEk9Y&t=529s",
+   "short_url": "https://youtube.com/shorts/9OM8BPyb9f0",
+   "video_id": "9OM8BPyb9f0",
+   "guide": "https://gist.github.com/kody-w/4bd903fc9988254d7d52c33a4525bb25",
+   "verdict": "A language world, an ocean atlas, a wave sphere",
+   "added": "2026-11-28T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "20m 13s",
+     "credits": "351.66",
+     "look": "'Babel': a world where a made-up language evolves",
+     "bytes": 62227,
+     "remote_assets": [],
+     "sha256": "cc36cd51d33ee0f6efbdaebd8dd43192626295f9e4a6236eaf62bfea69b29cf3",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "4m 52s",
+     "credits": "102.72",
+     "look": "'Abyssal Atlas': a sea-floor depth explorer",
+     "bytes": 20832,
+     "remote_assets": [],
+     "sha256": "b3f4208562e80f991c9c59814fa85827781a06af508bd8b1c372eff4a6136374",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "7m 22s",
+     "credits": "139.8",
+     "look": "'Chorale': a glowing sphere of interfering waves",
+     "bytes": 78327,
+     "remote_assets": [],
+     "sha256": "b1138ddd4042ad0080da813f1d0944206eda0af021f32227365c2ad6f321e3e9",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    }
+   ],
+   "vote_number": 8,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/8"
+  },
+  {
+   "id": "ep25",
+   "ep": 25,
+   "slug": "surfer",
+   "title": "Emerald wave surfer",
+   "hook_title": "an emerald wave and a surfer from one prompt, three AIs",
+   "prompt": "Build a single self-contained HTML file (Three.js from a CDN is fine; no other assets) showing a cinematic tropical surf scene. A long emerald-turquoise wave peels across a shallow reef lagoon: translucent barrel you can see light through, a curling lip throwing white spray, and churning foam trailing behind the break. A small surfer on a board rides down the line just ahead of the curl, staying locked to the moving wave face with smooth carving turns. Around it: clear shallow water with reef and sand visible beneath, animated caustics, sun glints, and a jungle-covered volcanic island with a beach in the background under a soft hazy sky. Generate all geometry, water shaders, foam particles and terrain procedurally in code. Camera: slow drone-style follow shot from behind and above the wave; click-drag to orbit, scroll to zoom, auto-resume after 3 seconds idle. Keep it smooth at 60 fps on a laptop.",
+   "credit": "Our prompt, idea from @EnvolDev",
+   "author": "@EnvolDev",
+   "source_url": "https://x.com/EnvolDev/status/2125270367187169782",
+   "short_url": "https://youtube.com/shorts/4J5sZN0WA8k",
+   "video_id": "4J5sZN0WA8k",
+   "guide": "https://gist.github.com/kody-w/96f077f87068c5bcf7a87368a4bb0dc2",
+   "verdict": "Opus + Neon rode it · Astra's came out white",
+   "added": "2026-11-28T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "23m 51s",
+     "credits": "439.34",
+     "look": "Turquoise wave with a small surfer on the face",
+     "bytes": 40091,
+     "remote_assets": [
+      "https://unpkg.com/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "631ce4ee625f48963f20460ee7db7f659580278c6d6dafc9aa4365ea1d8709b7",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "6m 10s",
+     "credits": "132.4",
+     "look": "Title card 'Emerald Passage'; the 3D scene rendered white",
+     "bytes": 22637,
+     "remote_assets": [],
+     "sha256": "d612638be0dbce94a0e9d03fef2da874c2e11f081ac591cfa891c551021829bf",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "7m 8s",
+     "credits": "112.86",
+     "look": "Bright reef lagoon, curling wave, surfer, island behind",
+     "bytes": 64837,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "9b7376c34fd50f8559bdc08dd4917ee5be56cc41b59c90ee84396955eb12b6da",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    }
+   ],
+   "vote_number": 9,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/9"
+  },
+  {
+   "id": "ep29",
+   "ep": 29,
+   "slug": "ferrofluid",
+   "title": "Ferrofluid in a magnetic field",
+   "hook_title": "black ferrofluid under a magnet, three AIs",
+   "prompt": "Create a cinematic, photorealistic view of a suspended mass of black metallic ferrofluid undergoing continuous electromagnetic deformation inside a precision-engineered laboratory chamber in a self-contained HTML file. Generate the scene entirely through code, including all geometry, materials, textures, lighting, and effects, without importing images or 3D models or requiring external runtime dependencies. Research real ferrofluid experiments, magnetic field behavior, fluid surface tension, and macro photography to ground the material and its motion in observable physical phenomena. The camera glides slowly around the ferrofluid while controlled magnetic fields produce intricate spikes, organic waves, branching formations, merging droplets, and transitions into coherent sculptural forms. Make the camera interactive: click and drag to orbit through 360 degrees, scroll to zoom in and out, and smoothly resume the automatic glide after a few seconds of no input. Support touch too (drag to orbit, pinch to zoom). Choose the techniques yourself, then render, visually inspect, compare against references, and iteratively improve the magnetic deformation, Rosensweig instability, fluid cohesion, approximate volume conservation, surface tension, viscosity, droplet behavior, continuous surface transitions, metallic reflections, material roughness, laboratory geometry, cinematic studio lighting, and camera movement until they achieve convincing feature-film photorealism. Keep speculative programmable-matter transformations visually consistent with the underlying fluid behavior. Verify multiple viewing angles, close-ups, transformation continuity, and responsive desktop and mobile interaction before final delivery.",
+   "credit": "Prompt by @kloss_xyz",
+   "author": "@kloss_xyz",
+   "source_url": "https://x.com/kloss_xyz/status/2125293653195415776",
+   "short_url": "https://youtube.com/shorts/jMIIxsyRbwg",
+   "video_id": "jMIIxsyRbwg",
+   "guide": "https://gist.github.com/kody-w/3a779eeffe32beaa2b01ea5b8e0f0527",
+   "verdict": "Spiking droplet, studio sphere, lab chamber",
+   "added": "2026-11-28T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "1h 44m 19s",
+     "credits": "861.57",
+     "look": "A droplet that grows into a spiked ball in a dark chamber",
+     "bytes": 42585,
+     "remote_assets": [],
+     "sha256": "92241dc7e978c0518f7b6508eab131af0c2ddc1a9c2ecdccb1d91ec4285acbe0",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "7m 53s",
+     "credits": "165.65",
+     "look": "'Ferrofluid': a spiked black sphere in a lit studio",
+     "bytes": 22248,
+     "remote_assets": [],
+     "sha256": "efd32844e3915f59dc0ef8e2ed1342ff62b25ecb679b79482334a625f5653159",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "20m 11s",
+     "credits": "370.37",
+     "look": "Spiked mass hovering over a glowing coil",
+     "bytes": 49327,
+     "remote_assets": [],
+     "sha256": "ddad67445c84b6a6386798310201ab23bd6444ba192b6916f99a680627daea76",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    }
+   ],
+   "vote_number": 10,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/10"
+  },
+  {
+   "id": "ep30",
+   "ep": 30,
+   "slug": "portal",
+   "title": "An ancient obsidian portal",
+   "hook_title": "an obsidian portal waking up, three AIs",
+   "prompt": "Create a cinematic, photorealistic view of an ancient interdimensional portal activating within monumental obsidian and weathered basalt ruins in a self-contained HTML file. Generate the scene entirely through code, including all geometry, materials, textures, lighting, and effects, without importing images or 3D models or requiring external runtime dependencies. Create an original archaeological structure grounded in real geological formations, stone construction techniques, erosion, and physically plausible environmental materials. The camera glides slowly around the portal while a coherent alternate environment becomes visible through its aperture, surrounding dust responds to its energy, and light and space distort around its boundary. Make the camera interactive: click and drag to orbit through 360 degrees, scroll to zoom in and out, and smoothly resume the automatic glide after a few seconds of no input. Support touch too (drag to orbit, pinch to zoom). Choose the techniques yourself, then render, visually inspect, and iteratively improve the architectural geometry, volcanic glass, basalt fractures, weathering, moss, contact shadows, spatial distortion, viewpoint-correct portal depth and parallax, environmental light interaction, reflections, atmospheric scattering, restrained energy effects, geological scale, and camera movement until they achieve convincing feature-film photorealism. Make the fictional portal feel physically present within an otherwise realistic environment rather than resembling a glowing flat surface. Verify multiple viewing angles, close-ups, and responsive desktop and mobile interaction before final delivery.",
+   "credit": "Prompt by @kloss_xyz",
+   "author": "@kloss_xyz",
+   "source_url": "https://x.com/kloss_xyz/status/2125293653195415776",
+   "short_url": "https://youtube.com/shorts/5KT4PhGgswU",
+   "video_id": "5KT4PhGgswU",
+   "guide": "https://gist.github.com/kody-w/82364157f99d620ca20bdab929be807b",
+   "verdict": "Misty arch, desert window, glowing gate",
+   "added": "2026-11-28T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "37m 59s",
+     "credits": "1072.14",
+     "look": "A weathered stone arch in golden mist; the portal opens inside it",
+     "bytes": 46525,
+     "remote_assets": [],
+     "sha256": "1b88cc8afc51be60e16c2cba78ee010fb989488f2884e0156de4377ed38d2457",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "7m 25s",
+     "credits": "174.84",
+     "look": "Round stone gate framing a desert world",
+     "bytes": 21415,
+     "remote_assets": [],
+     "sha256": "22a09ef26359d0418b1ebfed5eecefb0b1ff138ef6b8789d53d5728113b70b07",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "33m 31s",
+     "credits": "485.2",
+     "look": "Dark stone gate with a glowing doorway at night",
+     "bytes": 66303,
+     "remote_assets": [],
+     "sha256": "d1be5c6688b972ec9be6d3d5785e7cfcf60737c4d85ad56dbb4ae7d0c3b181ee",
+     "commit": "828fe563e93728373161e5038aa886d4efebfe7a"
+    }
+   ],
+   "vote_number": 11,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/11"
+  }
+ ]
+}

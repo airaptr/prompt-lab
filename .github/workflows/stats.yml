@@ -1,0 +1,21 @@
+name: stats
+on:
+  schedule: [{cron: "17 * * * *"}]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  discussions: read
+concurrency: {group: prompt-lab-push, cancel-in-progress: false}
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 harvest_stats.py
+        env: {GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+      - run: python3 build.py
+      - run: |
+          git config user.name prompt-lab-bot; git config user.email actions@users.noreply.github.com
+          git add -A; git diff --cached --quiet && exit 0
+          git commit -qm "stats: hourly harvest"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1

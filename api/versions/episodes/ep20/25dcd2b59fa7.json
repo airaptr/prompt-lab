@@ -1,0 +1,75 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep20",
+ "ep": 20,
+ "slug": "convertible",
+ "title": "Drivable red convertible",
+ "hook_title": "a drivable red convertible from one prompt, three AIs",
+ "prompt": "Build a single self-contained HTML file (Three.js from a CDN; no external models or textures) of a drivable red convertible sports car on a sunny two-lane country road, with two passengers (one with arms raised). Third-person chase camera behind the car. WASD/arrow keys to steer, accelerate and brake; arcade physics with body roll, wheel spin, tyre smoke and skid marks. The road has cracked asphalt, a double yellow centre line, white roadside posts, telephone poles with sagging wires, green highway signs, and dense procedural trees, bushes, grass, fences and a red barn along both sides, generated in chunks ahead of the car so the road feels endless with gentle curves and hills. Add a speedometer in mph and a small minimap in the corners. Warm afternoon sun, soft shadows, light atmospheric haze. Everything generated in code.",
+ "credit": "Our prompt, idea from @noclipepe",
+ "author": "@noclipepe",
+ "source_url": "https://x.com/noclipepe/status/2124805085393813586",
+ "short_url": "https://youtube.com/shorts/8CH9iCCRsEk",
+ "video_id": "8CH9iCCRsEk",
+ "guide": "https://gist.github.com/kody-w/054c7c021f558fc29eafab2e2a58a2eb",
+ "verdict": "All three drove the same road differently",
+ "added": "2026-11-28T00:00:00Z",
+ "seq": 4,
+ "link": "https://airaptr.github.io/prompt-lab/#ep20",
+ "prev": "ep19",
+ "next": "ep21",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "21m 47s",
+   "credits": "388.56",
+   "look": "Low-poly red convertible, two passengers waving, speedometer and minimap",
+   "bytes": 63503,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "https://unpkg.com/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "9250e2b2cf92",
+   "sha256": "9250e2b2cf9238a059f339a9c0b0b8072e6656983e741666670d88c190232e0d",
+   "path": "versions/ep20/claude-opus-5.5/9250e2b2cf92.html",
+   "commit": "828fe563e93728373161e5038aa886d4efebfe7a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/828fe563e93728373161e5038aa886d4efebfe7a/versions/ep20/claude-opus-5.5/9250e2b2cf92.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep20/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "6m 42s",
+   "credits": "159.75",
+   "look": "Bright cartoon farm road with red barn and dashboard HUD",
+   "bytes": 30360,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"
+   ],
+   "sha8": "6499bd7a454a",
+   "sha256": "6499bd7a454a1ce27936743f6ad40c7645937a21d7ad6ff052b7431b842acf10",
+   "path": "versions/ep20/gpt-6.2-astra/6499bd7a454a.html",
+   "commit": "828fe563e93728373161e5038aa886d4efebfe7a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/828fe563e93728373161e5038aa886d4efebfe7a/versions/ep20/gpt-6.2-astra/6499bd7a454a.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep20/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "8m 47s",
+   "credits": "142.72",
+   "look": "Darker afternoon road with chase cam, gauge and minimap",
+   "bytes": 85269,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.165.0/build/three.module.js"
+   ],
+   "sha8": "12f52594bcbd",
+   "sha256": "12f52594bcbd156f329c7349d75d94b936e457080366f250bf634f13978589e0",
+   "path": "versions/ep20/gemini-4-neon/12f52594bcbd.html",
+   "commit": "828fe563e93728373161e5038aa886d4efebfe7a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/828fe563e93728373161e5038aa886d4efebfe7a/versions/ep20/gemini-4-neon/12f52594bcbd.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep20/gemini-4-neon"
+  }
+ ]
+}

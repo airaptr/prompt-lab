@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://airaptr.github.io/prompt-lab/</loc></url>
+  <url><loc>https://airaptr.github.io/prompt-lab/registry.json</loc></url>
+  <url><loc>https://airaptr.github.io/prompt-lab/api/v1/index.json</loc></url>
+  <url><loc>https://airaptr.github.io/prompt-lab/api/v1/search.json</loc></url>
+  <url><loc>https://airaptr.github.io/prompt-lab/llms.txt</loc></url>
+  <url><loc>https://airaptr.github.io/prompt-lab/api/v1/episodes/ep17.json</loc></url>
+  <url><loc>https://airaptr.github.io/prompt-lab/api/v1/episodes/ep18.json</loc></url>
+  <url><loc>https://airaptr.github.io/prompt-lab/api/v1/episodes/ep19.json</loc></url>
+  <url><loc>https://airaptr.github.io/prompt-lab/api/v1/episodes/ep20.json</loc></url>
+  <url><loc>https://airaptr.github.io/prompt-lab/api/v1/episodes/ep21.json</loc></url>
+  <url><loc>https://airaptr.github.io/prompt-lab/api/v1/episodes/ep22.json</loc></url>
+  <url><loc>https://airaptr.github.io/prompt-lab/api/v1/episodes/ep23.json</loc></url>
+  <url><loc>https://airaptr.github.io/prompt-lab/api/v1/episodes/ep24.json</loc></url>
+  <url><loc>https://airaptr.github.io/prompt-lab/api/v1/episodes/ep25.json</loc></url>
+  <url><loc>https://airaptr.github.io/prompt-lab/api/v1/episodes/ep29.json</loc></url>
+  <url><loc>https://airaptr.github.io/prompt-lab/api/v1/episodes/ep30.json</loc></url>
+</urlset>
