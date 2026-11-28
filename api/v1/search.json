@@ -1,7 +1,7 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-28T00:00:00Z",
- "count": 23,
+ "count": 24,
  "episodes": [
   {
    "fastest_s": 330,
@@ -20,6 +20,24 @@
    "doc": "api/v1/episodes/ep49.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep49",
    "short_url": "https://youtube.com/shorts/km7oTs5B55M"
+  },
+  {
+   "fastest_s": 369,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/24",
+   "added": "2026-11-28T00:00:00Z",
+   "id": "ep46",
+   "ep": 46,
+   "title": "The worst video, made with the best craft",
+   "author": "@matabee_GTO",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep46.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep46",
+   "short_url": "https://youtube.com/shorts/LFLOuylGLNs"
   },
   {
    "fastest_s": 313,

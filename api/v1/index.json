@@ -4,8 +4,8 @@
  "generated": "2026-11-28T00:00:00Z",
  "description": "Same prompt, three AI models, one shot each. Flip through every build live.",
  "summary": {
-  "episodes": 23,
-  "builds": 69,
+  "episodes": 24,
+  "builds": 72,
   "models": 3
  },
  "first": "ep17",

@@ -1241,6 +1241,59 @@
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/23"
   },
   {
+   "id": "ep46",
+   "ep": 46,
+   "slug": "worst-video",
+   "title": "The worst video, made with the best craft",
+   "hook_title": "the worst video made with the best craft, three AIs",
+   "prompt": "現在持てるすべての力を使い最高の脚本、演出、カメラで最悪の動画を作って",
+   "credit": "Prompt by @matabee_GTO",
+   "author": "@matabee_GTO",
+   "source_url": "https://www.youtube.com/watch?v=cspxeHGEk9Y&t=499s",
+   "short_url": "https://youtube.com/shorts/LFLOuylGLNs",
+   "video_id": "LFLOuylGLNs",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep46.html",
+   "verdict": "Neon's microwave noir wins, Opus never presses play",
+   "added": "2026-11-28T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "14m 59s",
+     "credits": "185.78",
+     "look": "A title card for 'Toast' with a play button, never started",
+     "bytes": 47235,
+     "remote_assets": [],
+     "sha256": "bb5d09a181174414330e44c097fe0ebc76dd0aedf5eb510ab7d6e5330f312454",
+     "commit": "3f8b66f65e00a39d110cb23e627b7fdfeb23f386"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "6m 9s",
+     "credits": "89.85",
+     "look": "Comic-style film of a 2 a.m. eraser buy and a long receipt",
+     "bytes": 21793,
+     "remote_assets": [],
+     "sha256": "17aa6a317b73c3f4281c7041790e83d56e71488cd22b3b5cf2f9c47a5b94a5c9",
+     "commit": "3f8b66f65e00a39d110cb23e627b7fdfeb23f386"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "7m 59s",
+     "credits": "163.12",
+     "look": "Moody anamorphic shot of a microwave stuck at 0:01 in the rain",
+     "bytes": 75436,
+     "remote_assets": [],
+     "sha256": "fbe631d97131a12951880b9bfc90ce8f3f6617452eb8180161a3a4a9d1e07900",
+     "commit": "3f8b66f65e00a39d110cb23e627b7fdfeb23f386"
+    }
+   ],
+   "vote_number": 24,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/24"
+  },
+  {
    "id": "ep49",
    "ep": 49,
    "slug": "motion-studio",
