@@ -113,9 +113,9 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
     if (location.hash !== hash) history[push ? 'pushState' : 'replaceState'](null, '', hash);
     document.title = `${e.title} · ${b.name} · Prompt Lab`;
     $('msg').textContent = 'Loading…';
-    const url = await lab.buildUrl(b);
+    const url = await lab.buildUrl(b); const bytesMs = Math.round(performance.now() - flipStart);
     if (ep !== e || mi !== i) return;   // a newer flip won
-    stage.onload = () => { const ms = Math.round(performance.now() - flipStart); window.__flips.push({ id: e.id, model: b.model, ms }); hookFrame(); };
+    stage.onload = () => { const ms = Math.round(performance.now() - flipStart); window.__flips.push({ id: e.id, model: b.model, bytes_ms: bytesMs, ms }); hookFrame(); };
     $('msg').textContent = '';
     stage.src = url;
     gc({ path: `/${e.id}/${b.model}`, title: `${e.title} · ${b.name}` });
