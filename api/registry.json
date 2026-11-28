@@ -6,24 +6,24 @@
  "pages": "https://airaptr.github.io/prompt-lab/",
  "raw": "https://raw.githubusercontent.com/airaptr/prompt-lab/main/",
  "summary": {
-  "episodes": 16,
-  "builds": 48,
+  "episodes": 18,
+  "builds": 54,
   "models": 3
  },
  "entries": [
   {
    "name": "badge",
    "path": "api/v1/badge.json",
-   "sha256": "b2ada42d37a80c5533691e08620b1a64512af1dd63886ef714ee48ddd006baf9",
-   "sha8": "b2ada42d37a8",
-   "version": "api/versions/badge/b2ada42d37a8.json"
+   "sha256": "8d44829b79dce48f8a31516b5f253ff52282ea96c33afe6ca32dcd38e509833e",
+   "sha8": "8d44829b79dc",
+   "version": "api/versions/badge/8d44829b79dc.json"
   },
   {
    "name": "index",
    "path": "api/v1/index.json",
-   "sha256": "28ff70fe17af59813d5b9974c1fed1e7c77414c97902d2b8c8fd0514a969b642",
-   "sha8": "28ff70fe17af",
-   "version": "api/versions/index/28ff70fe17af.json"
+   "sha256": "69ceb15361164ce248a2f1eb079fc5a05f82a986d5c0e2f919ceef54c31ffd83",
+   "sha8": "69ceb1536116",
+   "version": "api/versions/index/69ceb1536116.json"
   },
   {
    "name": "leaderboard",
@@ -35,9 +35,9 @@
   {
    "name": "search",
    "path": "api/v1/search.json",
-   "sha256": "ad78508e192f254082978f1649830c13289e27bc52a82395fef97a62ea99f1d0",
-   "sha8": "ad78508e192f",
-   "version": "api/versions/search/ad78508e192f.json"
+   "sha256": "e9bc376e58d4eeb2ab23429a45c901acee399fa09698fc2b335542ff3d14c422",
+   "sha8": "e9bc376e58d4",
+   "version": "api/versions/search/e9bc376e58d4.json"
   },
   {
    "name": "stats",
@@ -49,9 +49,9 @@
   {
    "name": "status",
    "path": "api/v1/status.json",
-   "sha256": "ebaf02c2d5e9012a5b0501cb1cbd599f301fc6e66c4687ba7c19b6eaf994177b",
-   "sha8": "ebaf02c2d5e9",
-   "version": "api/versions/status/ebaf02c2d5e9.json"
+   "sha256": "cb241de5895fe5a036ac1096c20ec8c23a60fa90d6f2c74aeb5d22622b1fe855",
+   "sha8": "cb241de5895f",
+   "version": "api/versions/status/cb241de5895f.json"
   },
   {
    "name": "suggestions",
@@ -63,9 +63,9 @@
   {
    "name": "builds/index",
    "path": "api/v1/builds/index.json",
-   "sha256": "009d8ac7ec57c1fae2a3b472700053b08ef30db24a372aadb3e0a2039f71b421",
-   "sha8": "009d8ac7ec57",
-   "version": "api/versions/builds/index/009d8ac7ec57.json"
+   "sha256": "70549052321cd7f29d3bd2d7ecefc10475751c6d7919186ce0dfb1881d96a798",
+   "sha8": "70549052321c",
+   "version": "api/versions/builds/index/70549052321c.json"
   },
   {
    "name": "episodes/ep17",
@@ -175,9 +175,23 @@
   {
    "name": "episodes/ep37",
    "path": "api/v1/episodes/ep37.json",
-   "sha256": "c4c1f1c641148cf384a0d1e523bfd9140715448ba59c248d03ce84ba3fb96e3c",
-   "sha8": "c4c1f1c64114",
-   "version": "api/versions/episodes/ep37/c4c1f1c64114.json"
+   "sha256": "2391a3b5f4a78ec22e7471aa182ed9271bfb9a7b2108a152b3f0f279c5e11cfe",
+   "sha8": "2391a3b5f4a7",
+   "version": "api/versions/episodes/ep37/2391a3b5f4a7.json"
+  },
+  {
+   "name": "episodes/ep38",
+   "path": "api/v1/episodes/ep38.json",
+   "sha256": "45b245b37db7705903da8afb27f900dba46ad7a5b9cedbfd7a582ce517b0bd34",
+   "sha8": "45b245b37db7",
+   "version": "api/versions/episodes/ep38/45b245b37db7.json"
+  },
+  {
+   "name": "episodes/ep39",
+   "path": "api/v1/episodes/ep39.json",
+   "sha256": "a6a439f9c528af2dbbe14879d028128c4f89de7818b1c0927cf4f2129dd96955",
+   "sha8": "a6a439f9c528",
+   "version": "api/versions/episodes/ep39/a6a439f9c528.json"
   }
  ]
 }

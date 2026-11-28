@@ -1,8 +1,44 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-28T00:00:00Z",
- "count": 16,
+ "count": 18,
  "episodes": [
+  {
+   "fastest_s": 400,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/18",
+   "added": "2026-11-28T00:00:00Z",
+   "id": "ep39",
+   "ep": 39,
+   "title": "An F1 car in a wind tunnel",
+   "author": "@diegocabezas01",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep39.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep39",
+   "short_url": "https://youtube.com/shorts/Figke2VKXGM"
+  },
+  {
+   "fastest_s": 228,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/17",
+   "added": "2026-11-28T00:00:00Z",
+   "id": "ep38",
+   "ep": 38,
+   "title": "A strawberry melts out of ice",
+   "author": "@noclipepe",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep38.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep38",
+   "short_url": "https://youtube.com/shorts/Bja_Os3YAgI"
+  },
   {
    "fastest_s": 186,
    "fastest_model": "gpt-6.2-astra",

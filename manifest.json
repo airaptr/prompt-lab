@@ -905,6 +905,115 @@
    ],
    "vote_number": 15,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/15"
+  },
+  {
+   "id": "ep38",
+   "ep": 38,
+   "slug": "strawberry",
+   "title": "A strawberry melts out of ice",
+   "hook_title": "a strawberry frozen in ice, then melting, three AIs",
+   "prompt": "freeze a 3D strawberry in an ice cube and let it melt.",
+   "credit": "Prompt by @noclipepe",
+   "author": "@noclipepe",
+   "source_url": "https://x.com/noclipepe/status/2124149780183998933",
+   "short_url": "https://youtube.com/shorts/Bja_Os3YAgI",
+   "video_id": "Bja_Os3YAgI",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep38.html",
+   "verdict": "Soft studio, melt slider, glossy close-up",
+   "added": "2026-11-28T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "6m 7s",
+     "credits": "103.01",
+     "look": "Cube shrinks on a pale floor until the strawberry pokes out",
+     "bytes": 19773,
+     "remote_assets": [],
+     "sha256": "3eac6599072842c27cc5a303ebcb11fa159fb71b95e86dfe8ba4faee92362a7f",
+     "commit": "c6588df6f3d14e14f078c34bfd6691037b5ad2a3"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "3m 48s",
+     "credits": "91.13",
+     "look": "'Strawberry on ice.' page with a melt progress bar",
+     "bytes": 14402,
+     "remote_assets": [],
+     "sha256": "6e5632441f67aafa8e921f13fb60ae1cdce9494e22b9f756cf6513781bc724a1",
+     "commit": "c6588df6f3d14e14f078c34bfd6691037b5ad2a3"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "6m 43s",
+     "credits": "118.16",
+     "look": "Big glossy strawberry; the cube slumps into a puddle",
+     "bytes": 50241,
+     "remote_assets": [],
+     "sha256": "0ea5412d13c95a0207cab74da3ed5beb1a8daf19b221810893488e044bf05ab4",
+     "commit": "c6588df6f3d14e14f078c34bfd6691037b5ad2a3"
+    }
+   ],
+   "vote_number": 17,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/17"
+  },
+  {
+   "id": "ep39",
+   "ep": 39,
+   "slug": "f1-wind-tunnel",
+   "title": "An F1 car in a wind tunnel",
+   "hook_title": "a Formula 1 car in a wind tunnel, three AIs",
+   "prompt": "Create a cinematic, photorealistic view of a Formula 1 car being tested in a wind tunnel in a self-contained HTML file. Generate the scene entirely through code, without downloaded images or 3D models. Use an original car design with no real team liveries, logos, or sponsors. The camera glides slowly around the car while smoke streams flow over it. Make the camera interactive: click and drag to look around a full 360 degrees, scroll to zoom in and out, and resume the automatic glide after a few seconds of no input. Support touch too (drag to look, pinch to zoom). Choose the techniques yourself, then render, inspect, and iteratively improve the smoke streamlines bending around the wings and body, the turbulence behind the car, the carbon fiber weave and how it catches the light, the tire rubber and sidewall detail, the spinning wheels on the rolling road, the tunnel lighting, and the camera movement until they feel convincing.",
+   "credit": "Prompt by @diegocabezas01",
+   "author": "@diegocabezas01",
+   "source_url": "https://x.com/diegocabezas01/status/2125281039375536571",
+   "short_url": "https://youtube.com/shorts/Figke2VKXGM",
+   "video_id": "Figke2VKXGM",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep39.html",
+   "verdict": "Side close-up, teal car, glowing streams",
+   "added": "2026-11-28T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "49m 1s",
+     "credits": "1231.86",
+     "look": "Close side view of a dark blue car under smoke streamlines",
+     "bytes": 63984,
+     "remote_assets": [],
+     "sha256": "e56739cfe2000cfd2eff26fffb4a5a31c40a60d27d5999d736114d55514e253c",
+     "commit": "c6588df6f3d14e14f078c34bfd6691037b5ad2a3"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "6m 40s",
+     "credits": "163.64",
+     "look": "Teal '01' car side-on with white streams flowing over it",
+     "bytes": 23425,
+     "remote_assets": [],
+     "sha256": "280ed337b93405a2c7036b8c6cff4f6627952ccc5483aaff5e24e372eb74cc9b",
+     "commit": "c6588df6f3d14e14f078c34bfd6691037b5ad2a3"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "11m 25s",
+     "credits": "140.26",
+     "look": "Bright streams over a dark car from above, then the screen goes dark",
+     "bytes": 108520,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+     ],
+     "sha256": "6d1904faa787fd4192aa1ce37dcef4f14fc139110f57c4c5a7b4e368f4dc0c1c",
+     "commit": "c6588df6f3d14e14f078c34bfd6691037b5ad2a3"
+    }
+   ],
+   "vote_number": 18,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/18"
   }
  ]
 }
