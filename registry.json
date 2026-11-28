@@ -11,8 +11,8 @@
   "pages": false
  },
  "summary": {
-  "episodes": 24,
-  "builds": 72,
+  "episodes": 25,
+  "builds": 75,
   "models": 3
  },
  "index": "https://airaptr.github.io/prompt-lab/api/v1/index.json",
@@ -45,10 +45,10 @@
   {
    "name": "episodes",
    "description": "Everything about one prompt (api/v1/episodes/<id>.json).",
-   "url": "api/v1/episodes/ep49.json",
+   "url": "api/v1/episodes/ep50.json",
    "raw_base": "https://raw.githubusercontent.com/airaptr/prompt-lab/main",
    "pages_base": "https://airaptr.github.io/prompt-lab/",
-   "registry": "https://airaptr.github.io/prompt-lab/api/v1/episodes/ep49.json",
+   "registry": "https://airaptr.github.io/prompt-lab/api/v1/episodes/ep50.json",
    "status": "https://airaptr.github.io/prompt-lab/api/v1/status.json",
    "badge": "https://airaptr.github.io/prompt-lab/api/v1/badge.json"
   },
