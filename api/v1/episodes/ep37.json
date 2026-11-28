@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep37",
+ "ep": 37,
+ "slug": "cyclist",
+ "title": "A cyclist in a fairy-tale town",
+ "hook_title": "a cyclist rolling through a fairy-tale town, three AIs",
+ "prompt": "Write a single HTML file using Three.js. A camera follows a cyclist riding downhill through a fairy-tale town. Stone arches and the sea behind. Summer sun, long shadows. 7 seconds.",
+ "credit": "Prompt by @Unnato_0x (Unnato)",
+ "author": "@Unnato_0x (Unnato)",
+ "source_url": "https://x.com/Unnato_0x/status/2121945511443767484",
+ "short_url": "https://youtube.com/shorts/tH8GQPH1WCg",
+ "video_id": "tH8GQPH1WCg",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep37.html",
+ "verdict": "Timbered lane, storybook port, seaside arches",
+ "added": "2026-11-28T00:00:00Z",
+ "vote_number": 15,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/15",
+ "seq": 15,
+ "link": "https://airaptr.github.io/prompt-lab/#ep37",
+ "prev": "ep35",
+ "next": null,
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep37.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep37.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "8m 25s",
+   "credits": "141.47",
+   "look": "Rider on cobbles between timbered houses toward a stone gate",
+   "bytes": 32403,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "https://unpkg.com/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "faf3890e0c6a",
+   "sha256": "faf3890e0c6a6d4630711e0473c39a78e8376acfe32e2f586c5cdc1aea92e039",
+   "path": "versions/ep37/claude-opus-5.5/faf3890e0c6a.html",
+   "commit": "280d343043ef05614e51751d4110be85267c5fbc",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/280d343043ef05614e51751d4110be85267c5fbc/versions/ep37/claude-opus-5.5/faf3890e0c6a.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep37/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "3m 6s",
+   "credits": "69.17",
+   "look": "Storybook rider with a backpack under arches, sea beyond",
+   "bytes": 686390,
+   "remote_assets": [],
+   "sha8": "4339cec5e9d5",
+   "sha256": "4339cec5e9d5e038d627b58c4d71fdf656d84f211f0f32d68b0e44205a868e15",
+   "path": "versions/ep37/gpt-6.2-astra/4339cec5e9d5.html",
+   "commit": "280d343043ef05614e51751d4110be85267c5fbc",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/280d343043ef05614e51751d4110be85267c5fbc/versions/ep37/gpt-6.2-astra/4339cec5e9d5.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep37/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "6m 18s",
+   "credits": "187.19",
+   "look": "Rider in a straw hat under arches, out to a seaside terrace",
+   "bytes": 69632,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+   ],
+   "sha8": "b3f3aebad799",
+   "sha256": "b3f3aebad799847c1a17b9c54fa29ebbc7f25d9d234ac9074a842f6835b2b8d5",
+   "path": "versions/ep37/gemini-4-neon/b3f3aebad799.html",
+   "commit": "280d343043ef05614e51751d4110be85267c5fbc",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/280d343043ef05614e51751d4110be85267c5fbc/versions/ep37/gemini-4-neon/b3f3aebad799.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep37/gemini-4-neon"
+  }
+ ]
+}
