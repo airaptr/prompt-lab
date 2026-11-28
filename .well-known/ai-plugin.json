@@ -1,0 +1,15 @@
+{
+ "schema_version": "v1",
+ "name_for_human": "Prompt Lab",
+ "name_for_model": "prompt_lab",
+ "description_for_human": "Same prompt, three AI models, one shot each. Flip through every build live.",
+ "description_for_model": "Static read-only API of prompts, each built by three AI models. Start at https://airaptr.github.io/prompt-lab/api/v1/index.json; one prompt = api/v1/episodes/<id>.json; build files are commit-pinned raw URLs with sha256.",
+ "auth": {
+  "type": "none"
+ },
+ "api": {
+  "type": "static",
+  "url": "https://airaptr.github.io/prompt-lab/api/v1/index.json"
+ },
+ "legal_info_url": "https://airaptr.github.io/prompt-lab/llms.txt"
+}

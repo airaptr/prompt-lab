@@ -1,0 +1,21 @@
+{
+ "schema": "rapp-prompt-lab-agent-protocol/1.0",
+ "actions": [
+  {
+   "name": "find_prompt",
+   "get": "https://airaptr.github.io/prompt-lab/api/v1/search.json"
+  },
+  {
+   "name": "read_prompt",
+   "get": "https://airaptr.github.io/prompt-lab/api/v1/episodes/{id}.json"
+  },
+  {
+   "name": "play_build",
+   "get": "builds[].url (raw, check sha256, then open)"
+  },
+  {
+   "name": "upvote",
+   "open": "vote_url (a GitHub Discussion; give it a thumbs-up)"
+  }
+ ]
+}

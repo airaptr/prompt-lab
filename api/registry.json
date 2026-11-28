@@ -42,9 +42,9 @@
   {
    "name": "status",
    "path": "api/v1/status.json",
-   "sha256": "13222838bd1c024b4171361001cb97617930bdaa52c591c8c60e3aa603e22600",
-   "sha8": "13222838bd1c",
-   "version": "api/versions/status/13222838bd1c.json"
+   "sha256": "86c32de91708f44e02a1396e73365028dc1b8fc2c984429a01a42b6750ad202d",
+   "sha8": "86c32de91708",
+   "version": "api/versions/status/86c32de91708.json"
   },
   {
    "name": "builds/index",

@@ -1,0 +1,37 @@
+{
+ "schema": "rapp-prompt-lab-mcp/1.0",
+ "name": "prompt-lab",
+ "description": "Same prompt, three AI models, one shot each. Flip through every build live.",
+ "resources": [
+  {
+   "uri": "https://airaptr.github.io/prompt-lab/api/v1/index.json",
+   "name": "index",
+   "mimeType": "application/json"
+  },
+  {
+   "uri": "https://airaptr.github.io/prompt-lab/api/v1/search.json",
+   "name": "search",
+   "mimeType": "application/json"
+  },
+  {
+   "uri": "https://airaptr.github.io/prompt-lab/api/v1/builds/index.json",
+   "name": "builds",
+   "mimeType": "application/json"
+  },
+  {
+   "uri": "https://airaptr.github.io/prompt-lab/api/v1/stats.json",
+   "name": "stats",
+   "mimeType": "application/json"
+  },
+  {
+   "uri": "https://airaptr.github.io/prompt-lab/api/registry.json",
+   "name": "registry",
+   "mimeType": "application/json"
+  },
+  {
+   "uri": "https://airaptr.github.io/prompt-lab/api/v1/episodes/{id}.json",
+   "name": "episode",
+   "mimeType": "application/json"
+  }
+ ]
+}

@@ -109,7 +109,7 @@ def main():
                       "badge": "api/v1/badge.json", "registry": "api/registry.json", "sdk": "sdk.js"},
         "data_repo": m["data_repo"]})
     write_stable(os.path.join(V1, "status.json"),
-                 {"schema": "prompt-lab-status/1.0", "generated": gen, "summary": summ, "last": last})
+                 {"schema": "rapp-prompt-lab-status/1.0", "generated": gen, "summary": summ, "last": last})
     write_stable(os.path.join(V1, "badge.json"),
                  {"schemaVersion": 1, "label": "prompt lab", "message": f"{len(recs)} prompts · {builds} builds",
                   "color": "blueviolet"}, ts_keys=())
@@ -130,7 +130,7 @@ def main():
         "pages": pages + "/", "raw": raw + "/", "summary": summ, "entries": ents})
 
     def entry(name, desc, reg, status="api/v1/status.json"):
-        return {"name": name, "description": desc, "raw_base": raw, "pages_base": pages + "/",
+        return {"name": name, "description": desc, "url": reg, "raw_base": raw, "pages_base": pages + "/",
                 "registry": f"{pages}/{reg}", "status": f"{pages}/{status}", "badge": f"{pages}/api/v1/badge.json"}
     write_stable(os.path.join(ROOT, "registry.json"), {
         "schema": "rapp-static-api/1.1", "name": m["name"], "description": m["description"], "generated": gen,
@@ -168,6 +168,24 @@ def main():
     write_text(os.path.join(ROOT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                + "".join(f"  <url><loc>{u}</loc></url>\n" for u in locs) + "</urlset>\n")
     write_text(os.path.join(ROOT, ".nojekyll"), "")
+    wk = os.path.join(ROOT, ".well-known"); os.makedirs(wk, exist_ok=True)
+    res = [{"uri": f"{pages}/{p}", "name": n, "mimeType": "application/json"} for n, p in
+           [("index", "api/v1/index.json"), ("search", "api/v1/search.json"), ("builds", "api/v1/builds/index.json"),
+            ("stats", "api/v1/stats.json"), ("registry", "api/registry.json")]]
+    write_stable(os.path.join(wk, "mcp.json"), {"schema": "rapp-prompt-lab-mcp/1.0", "name": m["name"],
+                 "description": m["description"], "resources": res + [{"uri": f"{pages}/api/v1/episodes/{{id}}.json",
+                 "name": "episode", "mimeType": "application/json"}]}, ts_keys=())
+    write_stable(os.path.join(wk, "ai-plugin.json"), {"schema_version": "v1", "name_for_human": "Prompt Lab",
+                 "name_for_model": "prompt_lab", "description_for_human": m["description"],
+                 "description_for_model": "Static read-only API of prompts, each built by three AI models. Start at "
+                 f"{pages}/api/v1/index.json; one prompt = api/v1/episodes/<id>.json; build files are commit-pinned raw URLs with sha256.",
+                 "auth": {"type": "none"}, "api": {"type": "static", "url": f"{pages}/api/v1/index.json"},
+                 "legal_info_url": f"{pages}/llms.txt"}, ts_keys=())
+    write_stable(os.path.join(wk, "agent-protocol.json"), {"schema": "rapp-prompt-lab-agent-protocol/1.0",
+                 "actions": [{"name": "find_prompt", "get": f"{pages}/api/v1/search.json"},
+                             {"name": "read_prompt", "get": f"{pages}/api/v1/episodes/{{id}}.json"},
+                             {"name": "play_build", "get": "builds[].url (raw, check sha256, then open)"},
+                             {"name": "upvote", "open": "vote_url (a GitHub Discussion; give it a thumbs-up)"}]}, ts_keys=())
     print(f"{m['name']}: {len(recs)} episodes, {builds} builds")
 
 
