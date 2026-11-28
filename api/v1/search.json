@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-28T00:00:00Z",
- "count": 11,
+ "count": 12,
  "episodes": [
+  {
+   "fastest_s": 323,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/12",
+   "added": "2026-11-28T00:00:00Z",
+   "id": "ep31",
+   "ep": 31,
+   "title": "A wildfire on the ridge",
+   "author": "@diegocabezas01",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep31.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep31",
+   "short_url": "https://youtube.com/shorts/MA1oShoD7Ek"
+  },
   {
    "fastest_s": 445,
    "fastest_model": "gpt-6.2-astra",
