@@ -1,7 +1,7 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-28T00:00:00Z",
- "count": 15,
+ "count": 16,
  "episodes": [
   {
    "fastest_s": 186,
@@ -20,6 +20,24 @@
    "doc": "api/v1/episodes/ep37.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep37",
    "short_url": "https://youtube.com/shorts/tH8GQPH1WCg"
+  },
+  {
+   "fastest_s": 255,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/16",
+   "added": "2026-11-28T00:00:00Z",
+   "id": "ep36",
+   "ep": 36,
+   "title": "A penguin at golden hour",
+   "author": "@HeyAIpenguin (AI Penguin)",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep36.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep36",
+   "short_url": "https://youtube.com/shorts/7pQAZhz0-gs"
   },
   {
    "fastest_s": 367,
