@@ -1,7 +1,7 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-28T00:00:00Z",
- "count": 21,
+ "count": 22,
  "episodes": [
   {
    "fastest_s": 330,
@@ -20,6 +20,24 @@
    "doc": "api/v1/episodes/ep49.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep49",
    "short_url": "https://youtube.com/shorts/km7oTs5B55M"
+  },
+  {
+   "fastest_s": 398,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/22",
+   "added": "2026-11-28T00:00:00Z",
+   "id": "ep44",
+   "ep": 44,
+   "title": "A storm at sea at night",
+   "author": "@diegocabezas01",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep44.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep44",
+   "short_url": "https://youtube.com/shorts/x1ExVti05NU"
   },
   {
    "fastest_s": 536,
