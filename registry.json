@@ -83,6 +83,26 @@
    "badge": "https://airaptr.github.io/prompt-lab/api/v1/badge.json"
   },
   {
+   "name": "leaderboard",
+   "description": "Fans' pick per prompt (rocket = Opus, party = Astra, heart = Neon) and overall human wins.",
+   "url": "api/v1/leaderboard.json",
+   "raw_base": "https://raw.githubusercontent.com/airaptr/prompt-lab/main",
+   "pages_base": "https://airaptr.github.io/prompt-lab/",
+   "registry": "https://airaptr.github.io/prompt-lab/api/v1/leaderboard.json",
+   "status": "https://airaptr.github.io/prompt-lab/api/v1/status.json",
+   "badge": "https://airaptr.github.io/prompt-lab/api/v1/badge.json"
+  },
+  {
+   "name": "suggestions",
+   "description": "Prompts people suggested, most upvoted first (GitHub handle only).",
+   "url": "api/v1/suggestions.json",
+   "raw_base": "https://raw.githubusercontent.com/airaptr/prompt-lab/main",
+   "pages_base": "https://airaptr.github.io/prompt-lab/",
+   "registry": "https://airaptr.github.io/prompt-lab/api/v1/suggestions.json",
+   "status": "https://airaptr.github.io/prompt-lab/api/v1/status.json",
+   "badge": "https://airaptr.github.io/prompt-lab/api/v1/badge.json"
+  },
+  {
    "name": "api",
    "description": "Every endpoint with sha256 and a permanent copy.",
    "url": "api/registry.json",

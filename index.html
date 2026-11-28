@@ -42,6 +42,9 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
 .card small{color:var(--dim)}
 .card.cur{border-color:var(--hot)}
 .phoneonly{display:none}
+#comments{position:fixed;right:0;top:0;bottom:0;width:min(440px,100%);background:rgba(7,7,13,.97);border-left:1px solid var(--line);z-index:21;overflow:auto;padding:16px;display:none}
+#comments.open{display:block}#comments header{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.cpick{color:var(--dim);font-size:14px;margin-bottom:12px}
 @media(max-width:640px){.phoneonly{display:inline-block}.extra{display:none}.showmore .extra{display:inline-block}.hidephone{display:none}.btn{padding:8px 12px;font-size:13px}.models button{padding:5px 8px;font-size:12px}}
 </style>
 </head>
@@ -52,6 +55,7 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
   <div class="title"><b id="t">Prompt Lab</b><small id="sub">Same prompt, three AIs</small></div>
   <button class="btn icon" id="up" title="Newer prompt (↑)" aria-label="Newer prompt">▲</button>
   <button class="btn icon" id="down" title="Older prompt (↓)" aria-label="Older prompt">▼</button>
+  <a class="btn hidephone" id="suggest" href="https://github.com/airaptr/prompt-lab/discussions/new?category=ideas" target="_blank" rel="noopener">Suggest a prompt</a>
   <button class="btn" id="browseBtn">All prompts</button>
 </div>
 <div class="bar bot" id="bot">
@@ -62,10 +66,13 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
   <a class="btn" id="vote" target="_blank" rel="noopener" title="Give it a thumbs-up on GitHub">👍 Upvote</a>
   <button class="btn phoneonly" id="more">More</button>
   <button class="btn extra" id="copy">Copy the prompt</button>
+  <button class="btn extra" id="talk">Comments</button>
   <a class="btn extra" id="guide" target="_blank" rel="noopener">Step-by-step guide</a>
   <div class="meta" id="meta"></div>
 </div>
 <div id="toast"></div>
+<div id="comments"><header><b id="ctitle">Comments</b><button class="btn" id="closeTalk">Back to the build</button></header>
+<p class="cpick" id="pick"></p><div id="giscus"></div></div>
 <div id="browse"><header><h2>Every prompt</h2><select class="btn" id="sort" aria-label="Sort"><option value="new">Newest</option><option value="up">Most upvoted</option><option value="views">Most viewed</option><option value="fast">Fastest build</option></select><button class="btn" id="closeBrowse">Back to the build</button></header><div id="grid"></div></div>
 <script data-goatcounter="https://airaptr.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="//gc.zgo.at/count.js"></script>
 <script src="sdk.js"></script>
@@ -74,13 +81,15 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
   const $ = id => document.getElementById(id);
   const lab = PromptLab.create();
   const stage = $('stage');
-  let ep = null, mi = 0, flipStart = 0, stats = { episodes: {} };
+  let ep = null, mi = 0, flipStart = 0, stats = { episodes: {} }, board = { episodes: {} };
+  lab.getJSON('api/v1/leaderboard.json').then(s => { board = s; if (ep) counts(ep); }).catch(() => {});
   lab.getJSON('api/v1/stats.json').then(s => { stats = s; if (ep) counts(ep); }).catch(() => {});
   const fmt = n => n == null ? '' : n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : n >= 1e3 ? (n / 1e3).toFixed(1) + 'K' : String(n);
   function counts(e) {
     const s = stats.episodes[e.id] || {};
     $('vote').textContent = `👍 ${s.upvotes ? fmt(s.upvotes) + ' · ' : ''}Upvote`;
-    $('views').textContent = s.views != null ? ` · ${fmt(s.views)} view${s.views === 1 ? '' : 's'}` : '';
+    const w = (board.episodes[e.id] || {}).winner, wb = w && e.builds.find(x => x.model === w);
+    $('views').textContent = (wb ? ` · Fans' pick: ${wb.name}` : '') + (s.views != null ? ` · ${fmt(s.views)} view${s.views === 1 ? '' : 's'}` : '');
   }
   window.__flips = [];   // flip timings, for the test harness
 
@@ -105,7 +114,7 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
     $('sub').textContent = `${b.name} · ${b.time || '?'} · ${b.credits || '?'} AI credits`;
     $('models').innerHTML = e.builds.map((x, k) => `<button class="${k === i ? 'on' : ''}" data-k="${k}">${x.name.replace(/^(Claude|GPT|Gemini) /, '$1 ')}</button>`).join('');
     $('vote').href = e.vote_url || '#'; $('vote').style.display = e.vote_url ? '' : 'none';
-    $('short').href = e.short_url; $('guide').href = e.guide || '#';
+    $('short').href = e.short_url; $('guide').href = e.guide_page || e.guide || '#';
     $('meta').innerHTML = `${esc(e.credit)} · <a href="${esc(e.source_url)}" target="_blank" rel="noopener">source post</a> · ${e.seq} of ${(await lab.index()).summary.episodes}<span id="views"></span>`;
     counts(e);
     $('up').disabled = !e.next; $('down').disabled = !e.prev;
@@ -147,6 +156,22 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
   $('left').onclick = () => flipModel(-1); $('right').onclick = () => flipModel(1);
   $('up').onclick = () => flipPrompt(-1); $('down').onclick = () => flipPrompt(1);
   $('models').onclick = e => { const k = e.target.dataset.k; if (k != null) show(ep.id, ep.builds[+k].model, true); };
+  // Comments: giscus on the episode's own discussion (the same one people upvote and pick a winner on)
+  function openTalk() {
+    $('comments').classList.add('open'); ev('comments');
+    $('ctitle').textContent = `EP ${ep.ep} · comments`;
+    $('pick').innerHTML = `Pick the winner: react on <a href="${esc(ep.vote_url)}" target="_blank" rel="noopener">this prompt's post</a> with 🚀 for Claude Opus 5.5, 🎉 for GPT 6.2 Astra or ❤️ for Gemini 4 Neon. 👍 upvotes the prompt.`;
+    const g = $('giscus'); g.innerHTML = '';
+    if (!ep.vote_number) return;
+    const sc = document.createElement('script'); sc.src = 'https://giscus.app/client.js'; sc.async = true; sc.crossOrigin = 'anonymous';
+    Object.entries({ 'data-repo': 'airaptr/prompt-lab', 'data-repo-id': 'R_kgDOV-wIDw', 'data-category': 'Show and tell',
+      'data-category-id': 'DIC_kwDOV-wID84DMJIC', 'data-mapping': 'number', 'data-term': String(ep.vote_number),
+      'data-reactions-enabled': '1', 'data-emit-metadata': '0', 'data-input-position': 'top', 'data-theme': 'dark',
+      'data-lang': 'en', 'data-loading': 'lazy' }).forEach(([k, v]) => sc.setAttribute(k, v));
+    g.appendChild(sc);
+  }
+  $('talk').onclick = openTalk; $('closeTalk').onclick = () => $('comments').classList.remove('open');
+  $('suggest').addEventListener('click', () => ev('suggest'));
   $('more').onclick = () => document.body.classList.toggle('showmore');
   $('short').addEventListener('click', () => ev('watch-short'));
   $('guide').addEventListener('click', () => ev('guide'));

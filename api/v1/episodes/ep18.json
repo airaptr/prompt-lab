@@ -20,6 +20,8 @@
  "link": "https://airaptr.github.io/prompt-lab/#ep18",
  "prev": "ep17",
  "next": "ep19",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep18.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep18.md",
  "builds": [
   {
    "model": "claude-opus-5.5",

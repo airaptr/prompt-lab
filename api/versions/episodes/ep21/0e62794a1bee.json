@@ -1,0 +1,80 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep21",
+ "ep": 21,
+ "slug": "steam-train",
+ "title": "Steam train on a snowy viaduct",
+ "hook_title": "a cinematic steam train from one prompt, three AIs",
+ "prompt": "Build a single self-contained HTML file (Three.js from a CDN; all geometry and textures procedural) of a cinematic shot: a black vintage steam locomotive with red trim pulling a line of wooden passenger coaches with warm glowing windows across a tall stone-arch viaduct through a snowy pine forest. Massive billowing steam and smoke clouds pour from the chimney and drift behind the train; side steam hisses from the cylinders; wheels and connecting rods animate in sync with the train's speed. Low golden winter sun cutting through mist, gently falling snow, frost on the trees. A slow cinematic camera tracks alongside the train and swings around the viaduct; click-drag to orbit, scroll to zoom, auto-resume when idle. Loop seamlessly.",
+ "credit": "Our prompt, idea from @0xmurasame",
+ "author": "@0xmurasame",
+ "source_url": "https://x.com/0xmurasame/status/2125004311822324011",
+ "short_url": "https://youtube.com/shorts/czVA-fJCKLE",
+ "video_id": "czVA-fJCKLE",
+ "guide": "https://gist.github.com/kody-w/88c09a045368803665fdfb57622fc201",
+ "verdict": "Three trains, three winters",
+ "added": "2026-11-28T00:00:00Z",
+ "vote_number": 5,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/5",
+ "seq": 5,
+ "link": "https://airaptr.github.io/prompt-lab/#ep21",
+ "prev": "ep20",
+ "next": "ep22",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep21.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep21.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "20m 4s",
+   "credits": "387.13",
+   "look": "Golden-hour coaches on a stone bridge, swinging camera",
+   "bytes": 53451,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+   ],
+   "sha8": "649796ab9917",
+   "sha256": "649796ab99172e22c99a56af384da68219e02dc8771eba6358a319ed56da894c",
+   "path": "versions/ep21/claude-opus-5.5/649796ab9917.html",
+   "commit": "828fe563e93728373161e5038aa886d4efebfe7a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/828fe563e93728373161e5038aa886d4efebfe7a/versions/ep21/claude-opus-5.5/649796ab9917.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep21/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "5m 5s",
+   "credits": "127.17",
+   "look": "Black engine with huge smoke plume over a snowy arch bridge",
+   "bytes": 22901,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.js"
+   ],
+   "sha8": "0bfa253e5de5",
+   "sha256": "0bfa253e5de5cd97fc50bd98e4f9a886704e0ec6d68d260e3c99b693fe0d2691",
+   "path": "versions/ep21/gpt-6.2-astra/0bfa253e5de5.html",
+   "commit": "828fe563e93728373161e5038aa886d4efebfe7a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/828fe563e93728373161e5038aa886d4efebfe7a/versions/ep21/gpt-6.2-astra/0bfa253e5de5.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep21/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "7m 32s",
+   "credits": "198.99",
+   "look": "Dark train with lit windows on a tall viaduct in the snow",
+   "bytes": 76727,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+   ],
+   "sha8": "9b5438233604",
+   "sha256": "9b5438233604f377ad5e1b16b445fde3a17156ecd31982d372dd46365f5eaed1",
+   "path": "versions/ep21/gemini-4-neon/9b5438233604.html",
+   "commit": "828fe563e93728373161e5038aa886d4efebfe7a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/828fe563e93728373161e5038aa886d4efebfe7a/versions/ep21/gemini-4-neon/9b5438233604.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep21/gemini-4-neon"
+  }
+ ]
+}

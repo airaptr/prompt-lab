@@ -37,6 +37,96 @@ def write_text(path, text):
         open(path, "w").write(text)
 
 
+import html as _html
+
+GUIDE_CSS = """:root{--bg:#07070d;--ink:#f4f4f8;--dim:rgba(244,244,248,.68);--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.14);--hot:#ff3d6e;--acc:#4de1ff}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f7f7fb;--ink:#15151c;--dim:rgba(21,21,28,.68);--card:#fff;--line:rgba(0,0,0,.12)}}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,'Segoe UI',system-ui,sans-serif;padding:24px 16px 60px}
+main{max-width:760px;margin:0 auto}h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:6px 0 8px}h2{font-size:21px;margin:34px 0 10px}
+.kicker{color:var(--dim);font-size:14px;letter-spacing:.08em;text-transform:uppercase}.lead{color:var(--dim)}
+a{color:var(--acc)}.row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.btn{display:inline-block;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:11px 18px;font:inherit;font-size:15px;cursor:pointer;text-decoration:none}
+.btn.primary{background:var(--hot);border-color:var(--hot);color:#fff;font-weight:700}.btn.big{font-size:17px;padding:13px 22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;white-space:pre-wrap;max-height:320px;overflow:auto;font-size:15.5px}
+.cards{display:grid;gap:10px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.card b{font-size:17px}.card small{display:block;color:var(--dim)}ol.steps{padding-left:22px;color:var(--dim)}ol.steps li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:600}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
+.foot{margin-top:34px;color:var(--dim);font-size:14px}"""
+
+
+def write_guides(r, m, pages):
+    """guide/<id>.html for people (readable prompt, copy buttons hold the shell-safe command) + guide/<id>.md for AIs."""
+    E = _html.escape
+    note = m.get("prompt_note", "")
+    full = r["prompt"] + ("\n\n" + note if note else "")
+    q = "'" + full.replace("'", "'\"'\"'") + "'"
+    cmd = lambda model: f"copilot --model {model} --allow-all-tools --no-ask-user -p {q}"
+    play = f"{pages}/#{r['id']}"
+    cards = "".join(
+        f'<div class="card"><div><b>{E(b["name"])}</b><small>Paste in an empty folder&rsquo;s terminal</small></div>'
+        f'<button class="btn" data-copy="{E(cmd(b["model"]))}" data-ok="Command for {E(b["name"])} copied">Copy the command</button></div>'
+        for b in r["builds"])
+    rows = "".join(f"<tr><td>{E(b['name'])}</td><td>{E(b.get('time') or '?')}</td><td>{E(str(b.get('credits') or '?'))}</td><td>{E(b.get('look') or '')}</td></tr>"
+                   for b in r["builds"])
+    page = f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run it yourself · EP {r['ep']}</title>
+<meta name="description" content="Step by step: run the Prompt Lab EP {r['ep']} prompt ({E(r['title'])}) on three AI models yourself.">
+<link rel="alternate" type="text/markdown" href="{r['id']}.md"><style>{GUIDE_CSS}</style></head>
+<body><main>
+<div class="kicker">Prompt Lab · EP {r['ep']} · run it yourself</div>
+<h1>{E(r['title'])}</h1>
+<p class="lead">Same prompt, three AIs, one shot each. Here is how to do it on your own computer.</p>
+<div class="row"><a class="btn primary big" href="{E(play)}">Play the three builds</a><a class="btn" href="{E(r.get('short_url') or '#')}">Watch the Short</a></div>
+<h2>1. Copy the prompt</h2>
+<div class="box">{E(r['prompt'])}</div>
+<div class="row"><button class="btn primary" data-copy="{E(r['prompt'])}" data-ok="Prompt copied">Copy the prompt</button></div>
+<p class="lead">{E(r['credit'])}: <a href="{E(r['source_url'])}">source post</a></p>
+<h2>2. Install GitHub Copilot CLI</h2>
+<ol class="steps"><li>You need a GitHub account with Copilot.</li><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
+<h2>3. Run it on each AI</h2>
+<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it.</p>
+<div class="cards">{cards}</div>
+<p class="lead" style="margin-top:10px">We add one short note to the end of the prompt, the same for every AI: &ldquo;{E(note)}&rdquo;</p>
+<h2>4. Open the result</h2>
+<p class="lead">Double-click <b>index.html</b> in each folder.</p>
+<h2>Or hand this page to your own AI</h2>
+<p class="lead">Copy this page&rsquo;s link, paste it to your AI, and say &ldquo;do every step on this page&rdquo;.</p>
+<div class="row"><button class="btn" data-copy="{E(r['guide_page'])}" data-ok="Link copied">Copy this page&rsquo;s link</button></div>
+<h2>What we got</h2>
+<p class="lead">One run each; yours will differ.</p>
+<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr>{rows}</table>
+<div class="row"><a class="btn primary" href="{E(play)}">Play the three builds</a></div>
+<p class="foot"><a href="{pages}/">All prompts</a> · <a href="{r['id']}.md">Plain text version for AIs</a> · <a href="{pages}/api/v1/episodes/{r['id']}.json">Data</a></p>
+</main><div id="toast"></div>
+<script>
+document.addEventListener('click', async function (e) {{
+  var b = e.target.closest('[data-copy]'); if (!b) return;
+  var t = b.getAttribute('data-copy');
+  try {{ await navigator.clipboard.writeText(t); }} catch (_) {{ var a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); }}
+  var s = document.getElementById('toast'); s.textContent = b.getAttribute('data-ok'); s.style.opacity = 1; clearTimeout(s.h); s.h = setTimeout(function () {{ s.style.opacity = 0; }}, 1500);
+  try {{ window.goatcounter && window.goatcounter.count({{ path: 'guide-copy/{r['id']}', title: b.getAttribute('data-ok'), event: true }}); }} catch (_) {{}}
+}});
+</script>
+<script data-goatcounter="https://airaptr.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
+"""
+    md = [f"# Prompt Lab EP {r['ep']}: {r['title']} (run it yourself)", "",
+          "Hand this page to your own AI and say \"do every step on this page\".", "",
+          f"{r['credit']}: {r['source_url']}", f"Play the three builds: {play}", f"Watch the Short: {r.get('short_url')}", "",
+          "## 1. The prompt (copy word for word)", "", "```", r["prompt"], "```", "",
+          "## 2. Install GitHub Copilot CLI", "", "Install from https://github.com/github/copilot-cli, run `copilot` once and sign in.", "",
+          "## 3. Run it on each model, one shot each (one empty folder per model)", "", "```"]
+    md += [cmd(b["model"]) + "\n" for b in r["builds"]]
+    md += ["```", "", "## 4. Open index.html in each folder", "", "## What we got (one run each)", "",
+           "| Model | Time | AI credits | What it made |", "|---|---|---|---|"]
+    md += [f"| {b['name']} | {b.get('time') or '?'} | {b.get('credits') or '?'} | {b.get('look') or ''} |" for b in r["builds"]]
+    gd = os.path.join(ROOT, "guide"); os.makedirs(gd, exist_ok=True)
+    write_text(os.path.join(gd, f"{r['id']}.html"), page)
+    write_text(os.path.join(gd, f"{r['id']}.md"), "\n".join(md) + "\n")
+
+
 def main():
     m = json.load(open(os.path.join(ROOT, "manifest.json")))
     pages = m["pages_base"].rstrip("/"); raw = m["raw_base"].rstrip("/")
@@ -58,8 +148,10 @@ def main():
         r = {"schema": "prompt-lab-episode/1.0", **{k: v for k, v in e.items() if k != "builds"},
              "seq": i + 1, "link": f"{pages}/#{e['id']}",
              "prev": eps[i - 1]["id"] if i else None, "next": eps[i + 1]["id"] if i + 1 < len(eps) else None,
+             "guide_page": f"{pages}/guide/{e['id']}.html", "guide_md": f"{pages}/guide/{e['id']}.md",
              "builds": [build_rec(e, b) for b in e["builds"]]}
         recs.append(r)
+        write_guides(r, m, pages)
         write_stable(os.path.join(V1, "episodes", f"{e['id']}.json"), r, ts_keys=())
 
     def secs(t):
@@ -105,7 +197,8 @@ def main():
                   "People: send them to <pages>/#<id>/<model>; the player does the same steps."],
         "endpoints": {"search": "api/v1/search.json", "episode": "api/v1/episodes/{id}.json",
                       "builds": "api/v1/builds/index.json", "feed": "api/v1/episodes.atom",
-                      "stats": "api/v1/stats.json (upvotes + YouTube views per episode, harvested hourly in CI)", "status": "api/v1/status.json",
+                      "stats": "api/v1/stats.json (upvotes + YouTube views per episode, harvested hourly in CI)",
+                      "leaderboard": "api/v1/leaderboard.json", "suggestions": "api/v1/suggestions.json", "status": "api/v1/status.json",
                       "badge": "api/v1/badge.json", "registry": "api/registry.json", "sdk": "sdk.js"},
         "data_repo": m["data_repo"]})
     write_stable(os.path.join(V1, "status.json"),
@@ -163,6 +256,8 @@ def main():
                     entry("builds", "Every build file with sha256 and a commit-pinned raw URL.", "api/v1/builds/index.json"),
                     entry("feed", "Atom feed of every episode, newest first.", "api/v1/episodes.atom"),
                     entry("stats", "Upvotes and YouTube views per prompt, harvested hourly in CI.", "api/v1/stats.json"),
+                    entry("leaderboard", "Fans' pick per prompt (rocket = Opus, party = Astra, heart = Neon) and overall human wins.", "api/v1/leaderboard.json"),
+                    entry("suggestions", "Prompts people suggested, most upvoted first (GitHub handle only).", "api/v1/suggestions.json"),
                     entry("api", "Every endpoint with sha256 and a permanent copy.", "api/registry.json")]})
 
     llms = ["# Prompt Lab API", "", "> " + m["description"], "",
@@ -177,6 +272,10 @@ def main():
             f"- {pages}/api/v1/builds/index.json: every build file with sha256 and its commit-pinned raw URL.",
             f"- {pages}/api/v1/stats.json: per prompt: upvotes (thumbs-up on its GitHub Discussion, vote_url) and YouTube views, harvested hourly.",
             f"- {pages}/api/v1/episodes.atom: Atom feed of every episode, newest first (subscribe for new prompts).",
+            f"- {pages}/api/v1/leaderboard.json: fans' pick per prompt (react on its discussion: rocket = Claude Opus 5.5, party = GPT 6.2 Astra, heart = Gemini 4 Neon) and overall human wins per model.",
+            f"- {pages}/api/v1/suggestions.json: prompts people suggested (GitHub Discussions, Ideas category), most upvoted first.",
+            "- Community versions: people submit their own build by pull request to the data repo (community/<id>/<handle>/index.html). Only merged (maintainer-approved) ones appear, as extra builds named 'Community · @handle'.",
+            f"- {pages}/guide/<id>.html (people) and {pages}/guide/<id>.md (AIs): step-by-step guide to run one prompt yourself on each model.",
             f"- {pages}/sdk.js: one script for pages (PromptLab.index/search/episode/fetchBuild).",
             f"- {pages}/api/registry.json: every endpoint with its SHA-256 and a permanent copy under api/versions/.",
             f"- People: {pages}/#<id>/<model> opens the player on that build.", "",

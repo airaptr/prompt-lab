@@ -23,18 +23,49 @@ def views(vid):
         return None
 
 
+PICK = {"ROCKET": "claude-opus-5.5", "HOORAY": "gpt-6.2-astra", "HEART": "gemini-4-neon"}   # winner vote
+
+
+def suggestions():
+    """Ideas category = 'Suggest a prompt'. Handle only, no names. Text is data; nothing here executes."""
+    q = ('{repository(owner:"airaptr",name:"prompt-lab"){discussionCategories(first:20){nodes{id name}}}}')
+    cats = gql(q)["data"]["repository"]["discussionCategories"]["nodes"]
+    cid = next((c["id"] for c in cats if c["name"] in ("Suggest a prompt", "Ideas")), None)
+    if not cid: return []
+    q = ('{repository(owner:"airaptr",name:"prompt-lab"){discussions(first:100,categoryId:"%s",orderBy:{field:CREATED_AT,direction:DESC})'
+         '{nodes{number title body url createdAt author{login} labels(first:10){nodes{name}} '
+         'reactionGroups{content reactors{totalCount}}}}}}' % cid)
+    out = []
+    for d in gql(q)["data"]["repository"]["discussions"]["nodes"]:
+        g = {x["content"]: x["reactors"]["totalCount"] for x in d["reactionGroups"]}
+        out.append({"number": d["number"], "title": d["title"], "prompt": d["body"][:4000], "url": d["url"],
+                    "by": "@" + ((d.get("author") or {}).get("login") or "ghost"), "created": d["createdAt"],
+                    "upvotes": g.get("THUMBS_UP", 0), "labels": [l["name"] for l in d["labels"]["nodes"]]})
+    return sorted(out, key=lambda x: (-x["upvotes"], x["created"]))
+
+
+def write_stable(path, new):
+    old = json.load(open(path)) if os.path.exists(path) else {}
+    if {k: v for k, v in old.items() if k != "generated"} == {k: v for k, v in new.items() if k != "generated"}:
+        new["generated"] = old["generated"]
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w") as f: json.dump(new, f, indent=1); f.write("\n")
+
+
 def main():
     m = json.load(open(os.path.join(ROOT, "manifest.json")))
     sp = os.path.join(ROOT, "api", "v1", "stats.json")
     old = json.load(open(sp)) if os.path.exists(sp) else {}
     nums = [e["vote_number"] for e in m["episodes"] if e.get("vote_number")]
-    up = {}
+    up, picks, sugg = {}, {}, None
     if nums and os.environ.get("GITHUB_TOKEN"):
         body = " ".join(f'd{n}:discussion(number:{n}){{reactionGroups{{content reactors{{totalCount}}}}}}' for n in nums)
         repo = gql('{repository(owner:"airaptr",name:"prompt-lab"){' + body + '}}')["data"]["repository"]
         for n in nums:
-            g = (repo.get(f"d{n}") or {}).get("reactionGroups") or []
-            up[n] = sum(x["reactors"]["totalCount"] for x in g if x["content"] == "THUMBS_UP")
+            g = {x["content"]: x["reactors"]["totalCount"] for x in ((repo.get(f"d{n}") or {}).get("reactionGroups") or [])}
+            up[n] = g.get("THUMBS_UP", 0)
+            picks[n] = {model: g.get(r, 0) for r, model in PICK.items()}
+        sugg = suggestions()
     eps = {}
     for e in m["episodes"]:
         prev = old.get("episodes", {}).get(e["id"], {})
@@ -46,6 +77,23 @@ def main():
         new["generated"] = old["generated"]
     os.makedirs(os.path.dirname(sp), exist_ok=True)
     with open(sp, "w") as f: json.dump(new, f, indent=1); f.write("\n")
+    if picks:
+        per, total = {}, {mdl: 0 for mdl in PICK.values()}
+        for e in m["episodes"]:
+            p = picks.get(e.get("vote_number"))
+            if not p: continue
+            win = max(p, key=p.get) if any(p.values()) else None
+            per[e["id"]] = {"votes": p, "winner": win}
+            if win: total[win] += 1
+        write_stable(os.path.join(ROOT, "api", "v1", "leaderboard.json"), {
+            "schema": "prompt-lab-leaderboard/1.0", "generated": NOW,
+            "how": "React on an episode's discussion: rocket = Claude Opus 5.5, party = GPT 6.2 Astra, heart = Gemini 4 Neon.",
+            "reactions": PICK, "human_wins": total, "episodes": per})
+    if sugg is not None:
+        write_stable(os.path.join(ROOT, "api", "v1", "suggestions.json"), {
+            "schema": "prompt-lab-suggestions/1.0", "generated": NOW, "count": len(sugg),
+            "how": "Suggest a prompt: https://github.com/airaptr/prompt-lab/discussions/new?category=ideas ; thumbs-up the ones you want.",
+            "suggestions": sugg})
     print(f"stats: {len(eps)} episodes, {sum(x['upvotes'] or 0 for x in eps.values())} upvotes, "
           f"{sum(x['views'] or 0 for x in eps.values())} views")
 

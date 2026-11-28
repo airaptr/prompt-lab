@@ -36,6 +36,8 @@
   "builds": "api/v1/builds/index.json",
   "feed": "api/v1/episodes.atom",
   "stats": "api/v1/stats.json (upvotes + YouTube views per episode, harvested hourly in CI)",
+  "leaderboard": "api/v1/leaderboard.json",
+  "suggestions": "api/v1/suggestions.json",
   "status": "api/v1/status.json",
   "badge": "api/v1/badge.json",
   "registry": "api/registry.json",

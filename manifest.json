@@ -23,6 +23,7 @@
    "name": "Gemini 4 Neon"
   }
  ],
+ "prompt_note": "Work in the current folder, don't ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.",
  "episodes": [
   {
    "id": "ep17",
