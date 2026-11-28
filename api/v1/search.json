@@ -1,7 +1,7 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-28T00:00:00Z",
- "count": 20,
+ "count": 21,
  "episodes": [
   {
    "fastest_s": 330,
@@ -20,6 +20,24 @@
    "doc": "api/v1/episodes/ep49.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep49",
    "short_url": "https://youtube.com/shorts/km7oTs5B55M"
+  },
+  {
+   "fastest_s": 536,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/21",
+   "added": "2026-11-28T00:00:00Z",
+   "id": "ep43",
+   "ep": 43,
+   "title": "A live warehouse control room",
+   "author": "@adamgrag",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep43.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep43",
+   "short_url": "https://youtube.com/shorts/-2tXfoHq-q0"
   },
   {
    "fastest_s": 595,
