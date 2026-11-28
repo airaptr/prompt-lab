@@ -35,9 +35,9 @@
   {
    "name": "search",
    "path": "api/v1/search.json",
-   "sha256": "69c91eb6b21b4a3d464a69f1dbdd52b8bea1c8939bbe0c566e6e1479619e1f01",
-   "sha8": "69c91eb6b21b",
-   "version": "api/versions/search/69c91eb6b21b.json"
+   "sha256": "7e55cc13b0f3e2e78973ad2668bc1e259a6ba81b2fc9c4994000e116ae91c28d",
+   "sha8": "7e55cc13b0f3",
+   "version": "api/versions/search/7e55cc13b0f3.json"
   },
   {
    "name": "stats",
@@ -84,9 +84,9 @@
   {
    "name": "episodes/ep19",
    "path": "api/v1/episodes/ep19.json",
-   "sha256": "40046c37c5ca8248ae8b83a62b831a271fa517a0ebd8f1dda82bece135b654e5",
-   "sha8": "40046c37c5ca",
-   "version": "api/versions/episodes/ep19/40046c37c5ca.json"
+   "sha256": "73c2948e38ae871cc0ba3cf408bbdc04b4ac0f1cdf7043f6b12a6268ea2fe66f",
+   "sha8": "73c2948e38ae",
+   "version": "api/versions/episodes/ep19/73c2948e38ae.json"
   },
   {
    "name": "episodes/ep20",
