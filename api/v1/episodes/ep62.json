@@ -1,0 +1,80 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep62",
+ "ep": 62,
+ "slug": "electric-motor",
+ "title": "How an electric motor works",
+ "hook_title": "how an electric motor works, animated by three AIs",
+ "prompt": "create a very realistic animation of how an electric motor works showing everything clearly even the magnetic field, electrons etc. single html file. use any libs via cdn",
+ "credit": "Prompt by @analogalok",
+ "author": "@analogalok",
+ "source_url": "https://x.com/analogalok/status/2122221106304352257",
+ "short_url": "https://youtube.com/shorts/lUWm33tkFd4",
+ "video_id": "lUWm33tkFd4",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep62.html",
+ "verdict": "Glowing field lines, force arrows, live readouts",
+ "added": "2026-11-29T00:00:00Z",
+ "vote_number": 32,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/32",
+ "seq": 32,
+ "link": "https://airaptr.github.io/prompt-lab/#ep62",
+ "prev": "ep61",
+ "next": null,
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep62.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep62.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "13m 28s",
+   "credits": "256.33",
+   "look": "Red and blue magnet shell full of green field streaks, F arrows, live graphs",
+   "bytes": 49735,
+   "remote_assets": [
+    "https://fonts.googleapis.com",
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap",
+    "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "https://unpkg.com/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "c6290048afa5",
+   "sha256": "c6290048afa590458a7abbcafdffdd8d5049fd3a40346be941e1dc15a1dd7f3e",
+   "path": "versions/ep62/claude-opus-5.5/c6290048afa5.html",
+   "commit": "758003a3f72615ed3b10d78447714c7920379a7d",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/758003a3f72615ed3b10d78447714c7920379a7d/versions/ep62/claude-opus-5.5/c6290048afa5.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep62/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "3m 46s",
+   "credits": "107.25",
+   "look": "Labelled cutaway: N and S, copper winding, brushes, field arrows, controls",
+   "bytes": 18794,
+   "remote_assets": [],
+   "sha8": "44ec60891f75",
+   "sha256": "44ec60891f75b895cabd8335a3ada9b0894d64275ab43ca0dcca1212a709dd8a",
+   "path": "versions/ep62/gpt-6.2-astra/44ec60891f75.html",
+   "commit": "758003a3f72615ed3b10d78447714c7920379a7d",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/758003a3f72615ed3b10d78447714c7920379a7d/versions/ep62/gpt-6.2-astra/44ec60891f75.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep62/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "5m 53s",
+   "credits": "228.88",
+   "look": "Big N and S magnets, copper coil, field arrows, a glowing wire to the battery",
+   "bytes": 63298,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+   ],
+   "sha8": "2ee8919ff6a5",
+   "sha256": "2ee8919ff6a5c2aa96db190e723c75d256d9d010e5a72640bfb98aa84b96e433",
+   "path": "versions/ep62/gemini-4-neon/2ee8919ff6a5.html",
+   "commit": "758003a3f72615ed3b10d78447714c7920379a7d",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/758003a3f72615ed3b10d78447714c7920379a7d/versions/ep62/gemini-4-neon/2ee8919ff6a5.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep62/gemini-4-neon"
+  }
+ ]
+}

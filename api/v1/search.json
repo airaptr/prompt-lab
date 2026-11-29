@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-29T00:00:00Z",
- "count": 31,
+ "count": 32,
  "episodes": [
+  {
+   "fastest_s": 226,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/32",
+   "added": "2026-11-29T00:00:00Z",
+   "id": "ep62",
+   "ep": 62,
+   "title": "How an electric motor works",
+   "author": "@analogalok",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep62.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep62",
+   "short_url": "https://youtube.com/shorts/lUWm33tkFd4"
+  },
   {
    "fastest_s": 571,
    "fastest_model": "gpt-6.2-astra",

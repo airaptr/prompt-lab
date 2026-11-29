@@ -1,0 +1,76 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep61",
+ "ep": 61,
+ "slug": "photoreal-ocean",
+ "title": "A scene worth leaving open",
+ "hook_title": "a three.js scene worth leaving open in a tab, three AIs",
+ "prompt": "Build a mesmerizing beautiful and stunning state of the art never seen before three.js site and scene that almost anyone would want to leave open in a browser tab just to look at because it makes them truly feel something. Go all out creatively and blow me away. You choose all the creative direction without my input. Real environment, photo-real aesthetics, and real lighting. Must hold 60fps on a phone.",
+ "credit": "Prompt by @kloss_xyz (klöss)",
+ "author": "@kloss_xyz (klöss)",
+ "source_url": "https://x.com/kloss_xyz/status/2120378126740095273",
+ "short_url": "https://youtube.com/shorts/uE1Z-uTlRW4",
+ "video_id": "uE1Z-uTlRW4",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep61.html",
+ "verdict": "Three sunsets over open water",
+ "added": "2026-11-29T00:00:00Z",
+ "vote_number": 31,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/31",
+ "seq": 31,
+ "link": "https://airaptr.github.io/prompt-lab/#ep61",
+ "prev": "ep59",
+ "next": "ep62",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep61.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep61.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "31m 47s",
+   "credits": "342.75",
+   "look": "Low sun on rolling dark swell, soft clouds, words: 'the sun lets go'",
+   "bytes": 40153,
+   "remote_assets": [
+    "https://unpkg.com/three@0.170.0/build/three.module.js"
+   ],
+   "sha8": "a6816c338174",
+   "sha256": "a6816c3381747227e915a6b5a3fa8c29caa5f213f96d3b931e3eb2dd699476ed",
+   "path": "versions/ep61/claude-opus-5.5/a6816c338174.html",
+   "commit": "b7fe06e2dbe628dcc0e5f9a1d654bc21a152c18c",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/b7fe06e2dbe628dcc0e5f9a1d654bc21a152c18c/versions/ep61/claude-opus-5.5/a6816c338174.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep61/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "9m 31s",
+   "credits": "166.52",
+   "look": "Glassy ripples, a lighthouse on a rocky isle, birds and a pink sky",
+   "bytes": 1576717,
+   "remote_assets": [],
+   "sha8": "48956ad9df9b",
+   "sha256": "48956ad9df9b730f9d613b6b35e313e8e0ef453816837ee93f195747410a1590",
+   "path": "versions/ep61/gpt-6.2-astra/48956ad9df9b.html",
+   "commit": "b7fe06e2dbe628dcc0e5f9a1d654bc21a152c18c",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/b7fe06e2dbe628dcc0e5f9a1d654bc21a152c18c/versions/ep61/gpt-6.2-astra/48956ad9df9b.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep61/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "9m 34s",
+   "credits": "182.11",
+   "look": "Hazy pastel sea under a bright sun halo, a small lighthouse, gulls",
+   "bytes": 60353,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+   ],
+   "sha8": "7326cdcfdba3",
+   "sha256": "7326cdcfdba33285f023066a09175af91c52dc5b38e98bb5717ae6c007089f31",
+   "path": "versions/ep61/gemini-4-neon/7326cdcfdba3.html",
+   "commit": "b7fe06e2dbe628dcc0e5f9a1d654bc21a152c18c",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/b7fe06e2dbe628dcc0e5f9a1d654bc21a152c18c/versions/ep61/gemini-4-neon/7326cdcfdba3.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep61/gemini-4-neon"
+  }
+ ]
+}
