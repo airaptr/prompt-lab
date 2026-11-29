@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-29T00:00:00Z",
- "count": 41,
+ "count": 42,
  "episodes": [
+  {
+   "fastest_s": 358,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/42",
+   "added": "2026-11-29T00:00:00Z",
+   "id": "ep77",
+   "ep": 77,
+   "title": "An eclipse over a voxel town",
+   "author": "@IamEmily2050",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep77.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep77",
+   "short_url": "https://youtube.com/shorts/ZToZiqqyO6o"
+  },
   {
    "fastest_s": 328,
    "fastest_model": "gpt-6.2-astra",
