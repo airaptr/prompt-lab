@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-29T00:00:00Z",
- "count": 43,
+ "count": 44,
  "episodes": [
+  {
+   "fastest_s": 188,
+   "fastest_model": "claude-opus-5.5",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/44",
+   "added": "2026-11-29T00:00:00Z",
+   "id": "ep80",
+   "ep": 80,
+   "title": "A 3D solar system",
+   "author": "@slash1sol",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep80.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep80",
+   "short_url": "https://youtube.com/shorts/LeI8I8BPtLY"
+  },
   {
    "fastest_s": 393,
    "fastest_model": "gpt-6.2-astra",
