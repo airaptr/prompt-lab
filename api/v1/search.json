@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-29T00:00:00Z",
- "count": 39,
+ "count": 40,
  "episodes": [
+  {
+   "fastest_s": 543,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/40",
+   "added": "2026-11-29T00:00:00Z",
+   "id": "ep72",
+   "ep": 72,
+   "title": "An AI ad with Clawd",
+   "author": "@rileybrown",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep72.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep72",
+   "short_url": "https://youtube.com/shorts/_frWtGi_oE8"
+  },
   {
    "fastest_s": 297,
    "fastest_model": "gpt-6.2-astra",
