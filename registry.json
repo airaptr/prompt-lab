@@ -2,7 +2,7 @@
  "schema": "rapp-static-api/1.1",
  "name": "prompt-lab",
  "description": "Same prompt, three AI models, one shot each. Flip through every build live.",
- "generated": "2026-11-28T00:00:00Z",
+ "generated": "2026-11-29T00:00:00Z",
  "pages_base": "https://airaptr.github.io/prompt-lab/",
  "raw_base": "https://raw.githubusercontent.com/airaptr/prompt-lab/main",
  "data_repo": {
@@ -11,8 +11,8 @@
   "pages": false
  },
  "summary": {
-  "episodes": 25,
-  "builds": 75,
+  "episodes": 26,
+  "builds": 78,
   "models": 3
  },
  "index": "https://airaptr.github.io/prompt-lab/api/v1/index.json",
@@ -45,10 +45,10 @@
   {
    "name": "episodes",
    "description": "Everything about one prompt (api/v1/episodes/<id>.json).",
-   "url": "api/v1/episodes/ep50.json",
+   "url": "api/v1/episodes/ep53.json",
    "raw_base": "https://raw.githubusercontent.com/airaptr/prompt-lab/main",
    "pages_base": "https://airaptr.github.io/prompt-lab/",
-   "registry": "https://airaptr.github.io/prompt-lab/api/v1/episodes/ep50.json",
+   "registry": "https://airaptr.github.io/prompt-lab/api/v1/episodes/ep53.json",
    "status": "https://airaptr.github.io/prompt-lab/api/v1/status.json",
    "badge": "https://airaptr.github.io/prompt-lab/api/v1/badge.json"
   },

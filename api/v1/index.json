@@ -1,15 +1,15 @@
 {
  "schema": "prompt-lab-index/1.0",
  "title": "Prompt Lab API",
- "generated": "2026-11-28T00:00:00Z",
+ "generated": "2026-11-29T00:00:00Z",
  "description": "Same prompt, three AI models, one shot each. Flip through every build live.",
  "summary": {
-  "episodes": 25,
-  "builds": 75,
+  "episodes": 26,
+  "builds": 78,
   "models": 3
  },
  "first": "ep17",
- "last": "ep50",
+ "last": "ep53",
  "models": [
   {
    "model": "claude-opus-5.5",
