@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep65",
+ "ep": 65,
+ "slug": "horse-astronaut",
+ "title": "A horse riding an astronaut",
+ "hook_title": "a horse riding an astronaut in clay, three AIs",
+ "prompt": "Build a single self-contained HTML file with a 3D scene made in Three.js (you may load Three.js from a CDN).\n\nThe scene: A horse riding an astronaut, in a claymation style.\n\nRules:\n- The animation starts on its own and loops forever. No interaction, no controls, no buttons.\n- No text, labels or UI on screen.\n- The scene fills the whole browser window and is framed for a square viewport, with the subject clearly visible in the middle.\n- Everything is built in code. No external images, models or textures.",
+ "credit": "Prompt by @mmmarcus_ai",
+ "author": "@mmmarcus_ai",
+ "source_url": "https://x.com/mmmarcus_ai/status/2123763552750010830",
+ "short_url": "https://youtube.com/shorts/2kdNpfO-f28",
+ "video_id": "2kdNpfO-f28",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep65.html",
+ "verdict": "All three put the horse on top, in space",
+ "added": "2026-11-29T00:00:00Z",
+ "vote_number": 35,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/35",
+ "seq": 35,
+ "link": "https://airaptr.github.io/prompt-lab/#ep65",
+ "prev": "ep64",
+ "next": "ep66",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep65.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep65.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "9m 19s",
+   "credits": "123.24",
+   "look": "Horse in a cowboy hat rides a crawling astronaut on the moon, Earth and Saturn behind",
+   "bytes": 23472,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "https://unpkg.com/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "db5cb97c1aab",
+   "sha256": "db5cb97c1aab687deada24ae008b96536368c1bf0a51316bbe0a4f922deddfde",
+   "path": "versions/ep65/claude-opus-5.5/db5cb97c1aab.html",
+   "commit": "9396dabe4378ad9221841e10908044d3d3f97e16",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/9396dabe4378ad9221841e10908044d3d3f97e16/versions/ep65/claude-opus-5.5/db5cb97c1aab.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep65/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "5m 28s",
+   "credits": "60.76",
+   "look": "Smiling horse in a teal saddle on an astronaut on all fours, on a floating rock",
+   "bytes": 681863,
+   "remote_assets": [],
+   "sha8": "a6f389000255",
+   "sha256": "a6f3890002550be70cb8f1153fec5bf4b73cf7f902919ce4562e81c26541875b",
+   "path": "versions/ep65/gpt-6.2-astra/a6f389000255.html",
+   "commit": "9396dabe4378ad9221841e10908044d3d3f97e16",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/9396dabe4378ad9221841e10908044d3d3f97e16/versions/ep65/gpt-6.2-astra/a6f389000255.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep65/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "16m 7s",
+   "credits": "316.25",
+   "look": "Blocky grumpy horse rides a white-suited astronaut with a gold visor on a small moon",
+   "bytes": 45927,
+   "remote_assets": [
+    "https://unpkg.com/three@0.169.0/build/three.module.js"
+   ],
+   "sha8": "a26f3e791218",
+   "sha256": "a26f3e7912181ec212716b530772c07c3b47e31f7668c06b2d687065a2286df6",
+   "path": "versions/ep65/gemini-4-neon/a26f3e791218.html",
+   "commit": "9396dabe4378ad9221841e10908044d3d3f97e16",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/9396dabe4378ad9221841e10908044d3d3f97e16/versions/ep65/gemini-4-neon/a26f3e791218.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep65/gemini-4-neon"
+  }
+ ]
+}

@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-29T00:00:00Z",
- "count": 35,
+ "count": 36,
  "episodes": [
+  {
+   "fastest_s": 245,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/36",
+   "added": "2026-11-29T00:00:00Z",
+   "id": "ep66",
+   "ep": 66,
+   "title": "A logging truck downhill",
+   "author": "@0xSatoshiv",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep66.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep66",
+   "short_url": "https://youtube.com/shorts/UQymlGp1XGI"
+  },
   {
    "fastest_s": 328,
    "fastest_model": "gpt-6.2-astra",

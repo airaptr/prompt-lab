@@ -1973,6 +1973,59 @@
    ],
    "vote_number": 35,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/35"
+  },
+  {
+   "id": "ep66",
+   "ep": 66,
+   "slug": "logging-truck",
+   "title": "A logging truck downhill",
+   "hook_title": "a loaded logging truck down a mountain road, three AIs",
+   "prompt": "a loaded logging truck coming down a mountain road",
+   "credit": "Prompt by @0xSatoshiv",
+   "author": "@0xSatoshiv",
+   "source_url": "https://x.com/0xSatoshiv/status/2125683094019772805",
+   "short_url": "https://youtube.com/shorts/UQymlGp1XGI",
+   "video_id": "UQymlGp1XGI",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep66.html",
+   "verdict": "Two cartoon trucks roll downhill; one is a still painting",
+   "added": "2026-11-29T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "10m 20s",
+     "credits": "138.96",
+     "look": "Flat cartoon red truck at purple dusk, smoke trailing, pines going by",
+     "bytes": 26419,
+     "remote_assets": [],
+     "sha256": "d7124423e09615e4762d0bbfc2c1262d3e8284a78171a641542d31151e964d8f",
+     "commit": "e86f0626ff5c2e0d9188e2f656f58e0083dc520c"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "4m 5s",
+     "credits": "54.13",
+     "look": "Detailed painted truck on a dirt road, a still picture that never moves",
+     "bytes": 4894413,
+     "remote_assets": [],
+     "sha256": "fe1c2576d8cf2bf9ee93715fdc2e7889b70b443920f410c49d12d06d493bdd34",
+     "commit": "e86f0626ff5c2e0d9188e2f656f58e0083dc520c"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "7m 14s",
+     "credits": "206.95",
+     "look": "Red truck under a full moon, road signs and headlights, night hills",
+     "bytes": 62594,
+     "remote_assets": [],
+     "sha256": "eda7e496d94176ec2ecd0b5ca1c058b19cc4388372a8a9a8d93b0594ba3a200d",
+     "commit": "e86f0626ff5c2e0d9188e2f656f58e0083dc520c"
+    }
+   ],
+   "vote_number": 36,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/36"
   }
  ]
 }
