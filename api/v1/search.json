@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-29T00:00:00Z",
- "count": 42,
+ "count": 43,
  "episodes": [
+  {
+   "fastest_s": 393,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/43",
+   "added": "2026-11-29T00:00:00Z",
+   "id": "ep78",
+   "ep": 78,
+   "title": "A live warehouse control room",
+   "author": "@adamgrag",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep78.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep78",
+   "short_url": "https://youtube.com/shorts/P2kLM1L9MWc"
+  },
   {
    "fastest_s": 358,
    "fastest_model": "gpt-6.2-astra",

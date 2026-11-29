@@ -2350,6 +2350,66 @@
    ],
    "vote_number": 42,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/42"
+  },
+  {
+   "id": "ep78",
+   "ep": 78,
+   "slug": "warehouse-room",
+   "title": "A live warehouse control room",
+   "hook_title": "a live warehouse control room, three AIs",
+   "prompt": "task: live warehouse control room, ONE self-contained index.html, three.js from a CDN, no other files.\n\nrole: senior full-stack engineer and 3D UI designer\ngoal: one screen where the owner sees every warehouse live\nstyle: isometric low-poly scene, light theme\n\ndata: generated in code, a mock live feed that updates every 2 seconds. Three sites: Reno, Columbus, Savannah, each with 12 docks, 6 forklifts, racks and 40 stock items.\n\nscene:\n  sites switchable from the top bar, each showing % full and docks in use\n  trucks animated driving in from the gate; click a truck to see shipment, cargo, bay and ETA\n  forklifts move pallets between racks and docks\n  the route from gate to assigned bay highlights when a truck is selected\n\npanels:\n  KPIs: trucks on site, on-time delivery %, stock on hand, as rolling counters\n  inventory per site, low stock in amber\n  tracking: loaded, in transit, unloading, delivered\n  tabs: docks, forklifts, trucks\n\nalerts:\n  late truck flagged 15 minutes before its ETA slips\n  low stock notice when an item drops below its threshold\n\nmotion: within 12 seconds of load, at least 3 trucks arrive, a forklift unloads one, and one alert fires.\nship: responsive, works on a phone.",
+   "credit": "Our prompt, idea from @adamgrag",
+   "author": "@adamgrag",
+   "source_url": "https://x.com/adamgrag/status/2122451477054820760",
+   "short_url": "https://youtube.com/shorts/P2kLM1L9MWc",
+   "video_id": "P2kLM1L9MWc",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep78.html",
+   "verdict": "Opus and Neon fired alerts; Astra built the calm dashboard",
+   "added": "2026-11-29T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "18m 11s",
+     "credits": "344.27",
+     "look": "Isometric Reno yard, trucks at docks, late-truck and low-stock cards",
+     "bytes": 73865,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+     ],
+     "sha256": "0444c80d6e5ab4133f28befd257491fbca1204c3bfe1be991d195c4dd75624f3",
+     "commit": "3b09e8979e57998010942ec06ca4b9a854f98d7d"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "6m 33s",
+     "credits": "158.26",
+     "look": "Green dashboard with a small yard, site cards, KPIs and sparklines",
+     "bytes": 30820,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js"
+     ],
+     "sha256": "1b8cf7feff550585286e04086b2d1a4827fb170418aa9a22066ac726c724ce1e",
+     "commit": "3b09e8979e57998010942ec06ca4b9a854f98d7d"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "7m 21s",
+     "credits": "118.37",
+     "look": "Full-screen yard, trucks pulling in, late and low-stock alerts",
+     "bytes": 104543,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "114507e6192543c47cd074f280a9104541c1cb4e44c9f955f082a4215c98e0ac",
+     "commit": "3b09e8979e57998010942ec06ca4b9a854f98d7d"
+    }
+   ],
+   "vote_number": 43,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/43"
   }
  ]
 }
