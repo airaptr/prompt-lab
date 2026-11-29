@@ -1,0 +1,83 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep53",
+ "ep": 53,
+ "slug": "car-engine",
+ "title": "A car engine, explained in 3D",
+ "hook_title": "a 3D car engine explainer, three AIs",
+ "prompt": "Build a single-page interactive 3D explainer called \"How a car engine turns fuel into motion\" with three.js (vanilla JS, no framework, no build step).\n\nThe engine: a cutaway inline-4, four-stroke petrol engine with crankshaft, connecting rods, pistons, two camshafts, valves with springs, spark plugs, timing belt, intake manifold with throttle, exhaust manifold, flywheel, and a dashed see-through casing. One crank angle drives everything with real slider-crank motion, firing order 1-3-4-2, cams at half crank speed, and valves opening on their lobes. Show the gas in each cylinder coloured by stroke (blue intake, ochre compression, red power, grey exhaust), a spark flash just before top dead centre, flow particles, and exhaust pipes that glow red as they heat up.\n\nThe look: a white engineering drawing sheet. Pale grid paper, an ink border with zone numbers and letters, and a title block. The 3D parts are light grey toon-shaded with dark ink outlines. Use Instrument Serif for headings, with an italic red \"car engine\", Geist for body text and Geist Mono for labels and numbers. Use open sections with a heavy top rule, not cards.\n\nLayout: the engine in the centre with numbered drafting-balloon labels on both sides.\n\nLeft: the followed cylinder's current stroke (big number, name, nickname \"suck / squeeze / bang / blow\", a short explanation, clickable stroke list) and live readouts (crank angle, valves, spark, pressure).\nRight: a tachometer, an accelerator slider that changes rpm with inertia, slow-motion buttons (1/200, 1/60, 1/12), a pressure-volume loop, and back / play / next buttons.\nBottom: a firing chart of the four cylinders across 720 degrees that you can drag to scrub, and click a row to follow that cylinder.\nTop bar: toggles for Casing, Gas flow, Labels and Orbit. Drag to orbit the camera.\nIt must work on desktop and phone.\n\nBonus: a script that records a silent 60 fps 1080p walkthrough video of the page with a visible cursor clicking through the controls. Then add an engine sound generated in code from the recorded rpm, so the pitch follows the tachometer.",
+ "credit": "Prompt by @exploraX_",
+ "author": "@exploraX_",
+ "source_url": "https://x.com/exploraX_/status/2125210946209558620",
+ "short_url": "https://youtube.com/shorts/6I4-tzIW4VQ",
+ "video_id": "6I4-tzIW4VQ",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep53.html",
+ "verdict": "Same engine, three very different dashboards",
+ "added": "2026-11-29T00:00:00Z",
+ "vote_number": 26,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/26",
+ "seq": 26,
+ "link": "https://airaptr.github.io/prompt-lab/#ep53",
+ "prev": "ep50",
+ "next": "ep54",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep53.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep53.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "56m 18s",
+   "credits": "679.76",
+   "look": "Big cutaway engine with 14 numbered balloons and coloured gas, no side panels",
+   "bytes": 62968,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
+    "https://fonts.googleapis.com",
+    "https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap",
+    "https://fonts.gstatic.com"
+   ],
+   "sha8": "47be5c6ce2f9",
+   "sha256": "47be5c6ce2f9363bbd778a20f0a614de09142076baf216a1d6436ed046e866d9",
+   "path": "versions/ep53/claude-opus-5.5/47be5c6ce2f9.html",
+   "commit": "8907c6d042f717a6e1a5a23b767988230a17788d",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/8907c6d042f717a6e1a5a23b767988230a17788d/versions/ep53/claude-opus-5.5/47be5c6ce2f9.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep53/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "16m 52s",
+   "credits": "215.24",
+   "look": "Engine plate with stroke card, tachometer and P-V loop beside it",
+   "bytes": 1181768,
+   "remote_assets": [],
+   "sha8": "7dce0be63df1",
+   "sha256": "7dce0be63df1b972790da36ce09181c75b5a925efc5f29a587a83d20de6a0fee",
+   "path": "versions/ep53/gpt-6.2-astra/7dce0be63df1.html",
+   "commit": "8907c6d042f717a6e1a5a23b767988230a17788d",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/8907c6d042f717a6e1a5a23b767988230a17788d/versions/ep53/gpt-6.2-astra/7dce0be63df1.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep53/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "23m 20s",
+   "credits": "229.77",
+   "look": "Full dashboard: small engine, tachometer, P-V loop and a firing chart",
+   "bytes": 96225,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "https://fonts.googleapis.com",
+    "https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap",
+    "https://fonts.gstatic.com"
+   ],
+   "sha8": "de69ffe23767",
+   "sha256": "de69ffe2376774ba55904ece133ae10c19bf41ac9a559952f71b79c6b5fa41a8",
+   "path": "versions/ep53/gemini-4-neon/de69ffe23767.html",
+   "commit": "8907c6d042f717a6e1a5a23b767988230a17788d",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/8907c6d042f717a6e1a5a23b767988230a17788d/versions/ep53/gemini-4-neon/de69ffe23767.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep53/gemini-4-neon"
+  }
+ ]
+}
