@@ -1,0 +1,345 @@
+{
+ "schema": "prompt-lab-leaderboard/1.0",
+ "generated": "2026-11-29T17:46:15Z",
+ "how": "React on an episode's discussion: rocket = Claude Opus 5.5, party = GPT 6.2 Astra, heart = Gemini 4 Neon.",
+ "reactions": {
+  "ROCKET": "claude-opus-5.5",
+  "HOORAY": "gpt-6.2-astra",
+  "HEART": "gemini-4-neon"
+ },
+ "human_wins": {
+  "claude-opus-5.5": 0,
+  "gpt-6.2-astra": 0,
+  "gemini-4-neon": 0
+ },
+ "episodes": {
+  "ep17": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep18": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep19": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep20": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep21": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep22": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep23": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep24": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep25": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep29": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep30": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep31": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep34": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep35": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep36": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep37": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep38": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep39": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep42": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep43": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep44": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep45": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep46": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep49": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep50": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep53": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep54": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep57": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep58": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep59": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep61": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep62": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep63": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep64": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep65": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep66": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep67": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep68": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep71": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep72": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep74": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  }
+ }
+}
