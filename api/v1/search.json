@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-29T00:00:00Z",
- "count": 38,
+ "count": 39,
  "episodes": [
+  {
+   "fastest_s": 297,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/39",
+   "added": "2026-11-29T00:00:00Z",
+   "id": "ep71",
+   "ep": 71,
+   "title": "A second brain app",
+   "author": "@Zephyr_hg (Zephyr)",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep71.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep71",
+   "short_url": "https://youtube.com/shorts/UplICXU-_qQ"
+  },
   {
    "fastest_s": 256,
    "fastest_model": "gpt-6.2-astra",

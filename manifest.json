@@ -2138,6 +2138,59 @@
    ],
    "vote_number": 38,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/38"
+  },
+  {
+   "id": "ep71",
+   "ep": 71,
+   "slug": "second-brain",
+   "title": "A second brain app",
+   "hook_title": "a personal second brain app, three AIs",
+   "prompt": "Build a working demo of a personal second brain as ONE self-contained index.html, no build step, data saved in localStorage.\n\nGoal: everything I read, watch and think becomes small linked notes I can search, and every answer names its source.\n\nStructure: six folders in a left rail: inbox, notes, people, projects, sources, daily. An index view lists every topic on one line, linked to its notes.\n\nCapture: a single paste box. Anything pasted (a link, a quote, a stray idea) lands in inbox first, then is sorted into a note with a clear title, a 3-line summary, key facts, the source and the date, and the page says where it went.\n\nLinking: every new note links to at least 2 existing notes with a one-line reason. Show the notes as a live force-directed graph that grows as notes are added; new notes fly in and connect.\n\nAsk: a question box answers only from the notes by simple keyword match, quoting and linking the matching notes, and says plainly when the notes do not cover it.\n\nDaily: a button writes a daily note for today with 3 lines: what was filed, one connection, one promise.\n\nSeed it with 12 realistic sample notes about learning to bake sourdough bread, 2 people (a baking teacher named Mara Lind, a neighbour named Ben Okafor) and 1 project (open a weekend bread stall), so the graph is alive on first load. On load, animate 5 notes being filed and linked over 12 seconds. Calm, paper-like design, one accent color.",
+   "credit": "Our prompt, idea from @Zephyr_hg (Zephyr)",
+   "author": "@Zephyr_hg (Zephyr)",
+   "source_url": "https://x.com/Zephyr_hg/status/2120632162965971295",
+   "short_url": "https://youtube.com/shorts/UplICXU-_qQ",
+   "video_id": "UplICXU-_qQ",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep71.html",
+   "verdict": "Only Astra drew the growing graph",
+   "added": "2026-11-29T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "9m 53s",
+     "credits": "166.94",
+     "look": "Paper page logging each filed note and its links, no graph on screen",
+     "bytes": 49289,
+     "remote_assets": [],
+     "sha256": "732ff7763b19e78fcc79d87a2b5d9724b3f8465b14ff802a1c61f7d86bf3db44",
+     "commit": "450fb830c8288aa017c970461243cc52e119aec8"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "4m 57s",
+     "credits": "114.24",
+     "look": "Green atlas whose connection map grows from 11 to 15 entries",
+     "bytes": 30525,
+     "remote_assets": [],
+     "sha256": "352ebf09fffce6584b7d1355a7a4120b2e87a528cf56509e762472989037e49c",
+     "commit": "450fb830c8288aa017c970461243cc52e119aec8"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "6m 18s",
+     "credits": "266.8",
+     "look": "Topic index with folder counts ticking up, no graph on screen",
+     "bytes": 96791,
+     "remote_assets": [],
+     "sha256": "ef7ea7ddfe2840128bef83fd6576b23c313ad62b9c34ddf8b95cef3d8cb834c9",
+     "commit": "450fb830c8288aa017c970461243cc52e119aec8"
+    }
+   ],
+   "vote_number": 39,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/39"
   }
  ]
 }
