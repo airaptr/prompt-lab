@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-29T00:00:00Z",
- "count": 27,
+ "count": 28,
  "episodes": [
+  {
+   "fastest_s": 528,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/28",
+   "added": "2026-11-29T00:00:00Z",
+   "id": "ep57",
+   "ep": 57,
+   "title": "A Miami-style city on a new planet",
+   "author": "Jad M.H | AI Automation (@JadM.H)",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep57.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep57",
+   "short_url": "https://youtube.com/shorts/LHTbvRiv6CA"
+  },
   {
    "fastest_s": 4374,
    "fastest_model": "gemini-4-neon",
