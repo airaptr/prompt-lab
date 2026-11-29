@@ -1,8 +1,44 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-29T00:00:00Z",
- "count": 29,
+ "count": 31,
  "episodes": [
+  {
+   "fastest_s": 571,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/31",
+   "added": "2026-11-29T00:00:00Z",
+   "id": "ep61",
+   "ep": 61,
+   "title": "A scene worth leaving open",
+   "author": "@kloss_xyz (klöss)",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep61.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep61",
+   "short_url": "https://youtube.com/shorts/uE1Z-uTlRW4"
+  },
+  {
+   "fastest_s": 1041,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/30",
+   "added": "2026-11-29T00:00:00Z",
+   "id": "ep59",
+   "ep": 59,
+   "title": "A pixel-art gunship at dusk",
+   "author": "@vib3coded (Vib3Coded)",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep59.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep59",
+   "short_url": "https://youtube.com/shorts/PpBP5PZa4HA"
+  },
   {
    "fastest_s": 289,
    "fastest_model": "claude-opus-5.5",

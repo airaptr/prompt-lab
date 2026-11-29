@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run it yourself · EP 59</title>
+<meta name="description" content="Step by step: run the Prompt Lab EP 59 prompt (A pixel-art gunship at dusk) on three AI models yourself.">
+<link rel="alternate" type="text/markdown" href="ep59.md"><style>:root{--bg:#07070d;--ink:#f4f4f8;--dim:rgba(244,244,248,.68);--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.14);--hot:#ff3d6e;--acc:#4de1ff}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f7f7fb;--ink:#15151c;--dim:rgba(21,21,28,.68);--card:#fff;--line:rgba(0,0,0,.12)}}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,'Segoe UI',system-ui,sans-serif;padding:24px 16px 60px}
+main{max-width:760px;margin:0 auto}h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:6px 0 8px}h2{font-size:21px;margin:34px 0 10px}
+.kicker{color:var(--dim);font-size:14px;letter-spacing:.08em;text-transform:uppercase}.lead{color:var(--dim)}
+a{color:var(--acc)}.row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.btn{display:inline-block;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:11px 18px;font:inherit;font-size:15px;cursor:pointer;text-decoration:none}
+.btn.primary{background:var(--hot);border-color:var(--hot);color:#fff;font-weight:700}.btn.big{font-size:17px;padding:13px 22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;white-space:pre-wrap;max-height:320px;overflow:auto;font-size:15.5px}
+.cards{display:grid;gap:10px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.card b{font-size:17px}.card small{display:block;color:var(--dim)}ol.steps{padding-left:22px;color:var(--dim)}ol.steps li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:600}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
+.foot{margin-top:34px;color:var(--dim);font-size:14px}</style></head>
+<body><main>
+<div class="kicker">Prompt Lab · EP 59 · run it yourself</div>
+<h1>A pixel-art gunship at dusk</h1>
+<p class="lead">Same prompt, three AIs, one shot each. Here is how to do it on your own computer.</p>
+<div class="row"><a class="btn primary big" href="https://airaptr.github.io/prompt-lab/#ep59">Play the three builds</a><a class="btn" href="https://youtube.com/shorts/PpBP5PZa4HA">Watch the Short</a></div>
+<h2>1. Copy the prompt</h2>
+<div class="box">Build &quot;Dusk Rotor&quot;: a pixel-art gunship helicopter flying toy that runs in the browser as one self-contained HTML file. No libraries and no image assets: raw WebGL2 for the world, Canvas 2D for the cockpit, everything drawn by code. Google Fonts are the only external resource (a pixel display face for the title, a monospace face for hints). This should feel like a polished indie game demo, not a tech test, so spend your effort on how it looks and how it feels to fly.
+
+LOOK
+- Render at a low internal resolution (about 340 px tall) and upscale with nearest-neighbour so pixels stay crisp. Limited palette, ordered 4x4 Bayer dithering between tones, no anti-aliasing, no smooth gradients. Keep large flat faces in a single tone; dither only at transitions.
+- Setting: a harbour city at the last light of day. Warm low sun, violet shadows, peach clouds, lit windows, haze toward the horizon.
+
+WORLD
+- Generate a seamlessly tiling height field at load (use web workers and show a progress bar), then ray-march it per pixel in a fragment shader so any camera angle works.
+- Water with depth bands from turquoise shallows to navy, shore foam, short white glints and sky reflection at low angles. Hills around the city with autumn forest, grey-violet rock and snow on the peaks. Puffy cumulus casting shadows, a sunset sky with a large sun disc.
+
+CITY
+- Lay the city out as a grid of square lots on levelled low ground beside the water, one building per lot, grouped into districts: small houses with tiled roofs at the fringe, mid-rise blocks, and a core of towers. Leave some lots as parks and squares.
+- Draw buildings in the same shader by stepping through the lot grid and intersecting each lot&#x27;s box. Four facade styles: stone, brick, glass, dark steel.
+- Details: windows lit in warm and cool tones, shop fronts at street level, dark glass that throws the sunset back on sunlit faces, a few neon signs, parapets and rooftop plant, helipads on tall roofs, blinking red beacons.
+- Streets run along the lot lines with dashed centre lines, pavements, street lamps whose pools of light are stronger in shadow, and traffic with headlights and tail lights keeping to its side.
+- Buildings cast long shadows across streets and onto each other. In the distance they reduce to scattered lights.
+
+HELICOPTER
+- An original tandem-seat attack helicopter: chin gun, shoulder-mounted engines with glowing exhausts, stub wings carrying rocket pods and tip missiles, skids, a tail boom with fin and tail rotor, a gold-tinted stepped canopy, grey and slate splinter camouflage. Low-poly mesh, flat-shaded in three tones, with a one-pixel dark outline.
+- Main and tail rotors spin as dithered blades the world shows through. Its shadow falls on ground and roofs, with the rotor disc as a fainter circle.
+
+FLIGHT AND CONTROLS
+- Mouse steers, and the cursor&#x27;s distance from the centre of the screen sets the speed: at the centre the helicopter hovers. In the top view it flies toward the cursor at a fixed height; in chase and cockpit views horizontal offset turns and vertical offset climbs or descends, which also works in a hover.
+- Click: barrel roll. Hold: boost. Right click or F: fire. Left and right buttons must work together. Add touch controls with on-screen buttons.
+- The airframe leans into acceleration and banks in turns. It cannot pass through walls: it rises over obstacles ahead and stops against a wall it cannot clear. At low speed it can set down on roofs and streets. Flying low raises dust from the ground and spray from water.
+
+CAMERAS
+- Three views cycled with Space, blending smoothly over about a second: top-down (north up), chase, and cockpit. The chase camera shortens its boom when a building would block the view.
+
+COCKPIT
+- A hand-plotted pixel instrument panel where every reading is real: airspeed, artificial horizon, altimeter with digits, turn and slip, heading, vertical speed, an amber ground-mapping radar that shows the buildings, engine gauges, a clock showing local time, warning lamps, a collective lever.
+- A head-up display whose pitch ladder sits exactly on the real horizon outside, with heading tape, speed, altitude, G, radar height, rocket count and warnings.
+
+ROCKETS
+- Eight unguided rockets in two pods of four; each tube reloads a few seconds after firing. Rockets fly with a flame and a thin smoke trail to where the nose points, or to the ground ahead when flying level.
+- They burst on walls, roofs, ground and water: flash, fireball, lingering smoke and an expanding shock ring; a scorch with embers on land, spray and foam on water. Buildings are not destroyed.
+
+INTERFACE
+- All text in English: a title card, one quiet strip of control hints with a rocket counter, and a sound toggle. Sound is synthesised with Web Audio (engine with rotor beat, launches, explosions) and off by default.
+
+QUALITY BAR
+- Smooth on an integrated GPU; drop internal resolution automatically if frames get slow.
+- Before you call it done, run it in a headless browser, screenshot all three views plus a rocket strike, and fix whatever looks wrong. Simulate ten minutes of random low flying and confirm the helicopter never ends up inside a building and nothing throws errors.</div>
+<div class="row"><button class="btn primary" data-copy="Build &quot;Dusk Rotor&quot;: a pixel-art gunship helicopter flying toy that runs in the browser as one self-contained HTML file. No libraries and no image assets: raw WebGL2 for the world, Canvas 2D for the cockpit, everything drawn by code. Google Fonts are the only external resource (a pixel display face for the title, a monospace face for hints). This should feel like a polished indie game demo, not a tech test, so spend your effort on how it looks and how it feels to fly.
+
+LOOK
+- Render at a low internal resolution (about 340 px tall) and upscale with nearest-neighbour so pixels stay crisp. Limited palette, ordered 4x4 Bayer dithering between tones, no anti-aliasing, no smooth gradients. Keep large flat faces in a single tone; dither only at transitions.
+- Setting: a harbour city at the last light of day. Warm low sun, violet shadows, peach clouds, lit windows, haze toward the horizon.
+
+WORLD
+- Generate a seamlessly tiling height field at load (use web workers and show a progress bar), then ray-march it per pixel in a fragment shader so any camera angle works.
+- Water with depth bands from turquoise shallows to navy, shore foam, short white glints and sky reflection at low angles. Hills around the city with autumn forest, grey-violet rock and snow on the peaks. Puffy cumulus casting shadows, a sunset sky with a large sun disc.
+
+CITY
+- Lay the city out as a grid of square lots on levelled low ground beside the water, one building per lot, grouped into districts: small houses with tiled roofs at the fringe, mid-rise blocks, and a core of towers. Leave some lots as parks and squares.
+- Draw buildings in the same shader by stepping through the lot grid and intersecting each lot&#x27;s box. Four facade styles: stone, brick, glass, dark steel.
+- Details: windows lit in warm and cool tones, shop fronts at street level, dark glass that throws the sunset back on sunlit faces, a few neon signs, parapets and rooftop plant, helipads on tall roofs, blinking red beacons.
+- Streets run along the lot lines with dashed centre lines, pavements, street lamps whose pools of light are stronger in shadow, and traffic with headlights and tail lights keeping to its side.
+- Buildings cast long shadows across streets and onto each other. In the distance they reduce to scattered lights.
+
+HELICOPTER
+- An original tandem-seat attack helicopter: chin gun, shoulder-mounted engines with glowing exhausts, stub wings carrying rocket pods and tip missiles, skids, a tail boom with fin and tail rotor, a gold-tinted stepped canopy, grey and slate splinter camouflage. Low-poly mesh, flat-shaded in three tones, with a one-pixel dark outline.
+- Main and tail rotors spin as dithered blades the world shows through. Its shadow falls on ground and roofs, with the rotor disc as a fainter circle.
+
+FLIGHT AND CONTROLS
+- Mouse steers, and the cursor&#x27;s distance from the centre of the screen sets the speed: at the centre the helicopter hovers. In the top view it flies toward the cursor at a fixed height; in chase and cockpit views horizontal offset turns and vertical offset climbs or descends, which also works in a hover.
+- Click: barrel roll. Hold: boost. Right click or F: fire. Left and right buttons must work together. Add touch controls with on-screen buttons.
+- The airframe leans into acceleration and banks in turns. It cannot pass through walls: it rises over obstacles ahead and stops against a wall it cannot clear. At low speed it can set down on roofs and streets. Flying low raises dust from the ground and spray from water.
+
+CAMERAS
+- Three views cycled with Space, blending smoothly over about a second: top-down (north up), chase, and cockpit. The chase camera shortens its boom when a building would block the view.
+
+COCKPIT
+- A hand-plotted pixel instrument panel where every reading is real: airspeed, artificial horizon, altimeter with digits, turn and slip, heading, vertical speed, an amber ground-mapping radar that shows the buildings, engine gauges, a clock showing local time, warning lamps, a collective lever.
+- A head-up display whose pitch ladder sits exactly on the real horizon outside, with heading tape, speed, altitude, G, radar height, rocket count and warnings.
+
+ROCKETS
+- Eight unguided rockets in two pods of four; each tube reloads a few seconds after firing. Rockets fly with a flame and a thin smoke trail to where the nose points, or to the ground ahead when flying level.
+- They burst on walls, roofs, ground and water: flash, fireball, lingering smoke and an expanding shock ring; a scorch with embers on land, spray and foam on water. Buildings are not destroyed.
+
+INTERFACE
+- All text in English: a title card, one quiet strip of control hints with a rocket counter, and a sound toggle. Sound is synthesised with Web Audio (engine with rotor beat, launches, explosions) and off by default.
+
+QUALITY BAR
+- Smooth on an integrated GPU; drop internal resolution automatically if frames get slow.
+- Before you call it done, run it in a headless browser, screenshot all three views plus a rocket strike, and fix whatever looks wrong. Simulate ten minutes of random low flying and confirm the helicopter never ends up inside a building and nothing throws errors." data-ok="Prompt copied">Copy the prompt</button></div>
+<p class="lead">Prompt by @vib3coded (Vib3Coded): <a href="https://x.com/vib3coded/status/2122640890309050820">source post</a></p>
+<h2>2. Install GitHub Copilot CLI</h2>
+<ol class="steps"><li>You need a GitHub account with Copilot.</li><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
+<h2>3. Run it on each AI</h2>
+<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it.</p>
+<div class="cards"><div class="card"><div><b>Claude Opus 5.5</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model claude-opus-5.5 --allow-all-tools --no-ask-user -p &#x27;Build &quot;Dusk Rotor&quot;: a pixel-art gunship helicopter flying toy that runs in the browser as one self-contained HTML file. No libraries and no image assets: raw WebGL2 for the world, Canvas 2D for the cockpit, everything drawn by code. Google Fonts are the only external resource (a pixel display face for the title, a monospace face for hints). This should feel like a polished indie game demo, not a tech test, so spend your effort on how it looks and how it feels to fly.
+
+LOOK
+- Render at a low internal resolution (about 340 px tall) and upscale with nearest-neighbour so pixels stay crisp. Limited palette, ordered 4x4 Bayer dithering between tones, no anti-aliasing, no smooth gradients. Keep large flat faces in a single tone; dither only at transitions.
+- Setting: a harbour city at the last light of day. Warm low sun, violet shadows, peach clouds, lit windows, haze toward the horizon.
+
+WORLD
+- Generate a seamlessly tiling height field at load (use web workers and show a progress bar), then ray-march it per pixel in a fragment shader so any camera angle works.
+- Water with depth bands from turquoise shallows to navy, shore foam, short white glints and sky reflection at low angles. Hills around the city with autumn forest, grey-violet rock and snow on the peaks. Puffy cumulus casting shadows, a sunset sky with a large sun disc.
+
+CITY
+- Lay the city out as a grid of square lots on levelled low ground beside the water, one building per lot, grouped into districts: small houses with tiled roofs at the fringe, mid-rise blocks, and a core of towers. Leave some lots as parks and squares.
+- Draw buildings in the same shader by stepping through the lot grid and intersecting each lot&#x27;&quot;&#x27;&quot;&#x27;s box. Four facade styles: stone, brick, glass, dark steel.
+- Details: windows lit in warm and cool tones, shop fronts at street level, dark glass that throws the sunset back on sunlit faces, a few neon signs, parapets and rooftop plant, helipads on tall roofs, blinking red beacons.
+- Streets run along the lot lines with dashed centre lines, pavements, street lamps whose pools of light are stronger in shadow, and traffic with headlights and tail lights keeping to its side.
+- Buildings cast long shadows across streets and onto each other. In the distance they reduce to scattered lights.
+
+HELICOPTER
+- An original tandem-seat attack helicopter: chin gun, shoulder-mounted engines with glowing exhausts, stub wings carrying rocket pods and tip missiles, skids, a tail boom with fin and tail rotor, a gold-tinted stepped canopy, grey and slate splinter camouflage. Low-poly mesh, flat-shaded in three tones, with a one-pixel dark outline.
+- Main and tail rotors spin as dithered blades the world shows through. Its shadow falls on ground and roofs, with the rotor disc as a fainter circle.
+
+FLIGHT AND CONTROLS
+- Mouse steers, and the cursor&#x27;&quot;&#x27;&quot;&#x27;s distance from the centre of the screen sets the speed: at the centre the helicopter hovers. In the top view it flies toward the cursor at a fixed height; in chase and cockpit views horizontal offset turns and vertical offset climbs or descends, which also works in a hover.
+- Click: barrel roll. Hold: boost. Right click or F: fire. Left and right buttons must work together. Add touch controls with on-screen buttons.
+- The airframe leans into acceleration and banks in turns. It cannot pass through walls: it rises over obstacles ahead and stops against a wall it cannot clear. At low speed it can set down on roofs and streets. Flying low raises dust from the ground and spray from water.
+
+CAMERAS
+- Three views cycled with Space, blending smoothly over about a second: top-down (north up), chase, and cockpit. The chase camera shortens its boom when a building would block the view.
+
+COCKPIT
+- A hand-plotted pixel instrument panel where every reading is real: airspeed, artificial horizon, altimeter with digits, turn and slip, heading, vertical speed, an amber ground-mapping radar that shows the buildings, engine gauges, a clock showing local time, warning lamps, a collective lever.
+- A head-up display whose pitch ladder sits exactly on the real horizon outside, with heading tape, speed, altitude, G, radar height, rocket count and warnings.
+
+ROCKETS
+- Eight unguided rockets in two pods of four; each tube reloads a few seconds after firing. Rockets fly with a flame and a thin smoke trail to where the nose points, or to the ground ahead when flying level.
+- They burst on walls, roofs, ground and water: flash, fireball, lingering smoke and an expanding shock ring; a scorch with embers on land, spray and foam on water. Buildings are not destroyed.
+
+INTERFACE
+- All text in English: a title card, one quiet strip of control hints with a rocket counter, and a sound toggle. Sound is synthesised with Web Audio (engine with rotor beat, launches, explosions) and off by default.
+
+QUALITY BAR
+- Smooth on an integrated GPU; drop internal resolution automatically if frames get slow.
+- Before you call it done, run it in a headless browser, screenshot all three views plus a rocket strike, and fix whatever looks wrong. Simulate ten minutes of random low flying and confirm the helicopter never ends up inside a building and nothing throws errors.
+
+Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for Claude Opus 5.5 copied">Copy the command</button></div><div class="card"><div><b>GPT 6.2 Astra</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model gpt-6.2-astra --allow-all-tools --no-ask-user -p &#x27;Build &quot;Dusk Rotor&quot;: a pixel-art gunship helicopter flying toy that runs in the browser as one self-contained HTML file. No libraries and no image assets: raw WebGL2 for the world, Canvas 2D for the cockpit, everything drawn by code. Google Fonts are the only external resource (a pixel display face for the title, a monospace face for hints). This should feel like a polished indie game demo, not a tech test, so spend your effort on how it looks and how it feels to fly.
+
+LOOK
+- Render at a low internal resolution (about 340 px tall) and upscale with nearest-neighbour so pixels stay crisp. Limited palette, ordered 4x4 Bayer dithering between tones, no anti-aliasing, no smooth gradients. Keep large flat faces in a single tone; dither only at transitions.
+- Setting: a harbour city at the last light of day. Warm low sun, violet shadows, peach clouds, lit windows, haze toward the horizon.
+
+WORLD
+- Generate a seamlessly tiling height field at load (use web workers and show a progress bar), then ray-march it per pixel in a fragment shader so any camera angle works.
+- Water with depth bands from turquoise shallows to navy, shore foam, short white glints and sky reflection at low angles. Hills around the city with autumn forest, grey-violet rock and snow on the peaks. Puffy cumulus casting shadows, a sunset sky with a large sun disc.
+
+CITY
+- Lay the city out as a grid of square lots on levelled low ground beside the water, one building per lot, grouped into districts: small houses with tiled roofs at the fringe, mid-rise blocks, and a core of towers. Leave some lots as parks and squares.
+- Draw buildings in the same shader by stepping through the lot grid and intersecting each lot&#x27;&quot;&#x27;&quot;&#x27;s box. Four facade styles: stone, brick, glass, dark steel.
+- Details: windows lit in warm and cool tones, shop fronts at street level, dark glass that throws the sunset back on sunlit faces, a few neon signs, parapets and rooftop plant, helipads on tall roofs, blinking red beacons.
+- Streets run along the lot lines with dashed centre lines, pavements, street lamps whose pools of light are stronger in shadow, and traffic with headlights and tail lights keeping to its side.
+- Buildings cast long shadows across streets and onto each other. In the distance they reduce to scattered lights.
+
+HELICOPTER
+- An original tandem-seat attack helicopter: chin gun, shoulder-mounted engines with glowing exhausts, stub wings carrying rocket pods and tip missiles, skids, a tail boom with fin and tail rotor, a gold-tinted stepped canopy, grey and slate splinter camouflage. Low-poly mesh, flat-shaded in three tones, with a one-pixel dark outline.
+- Main and tail rotors spin as dithered blades the world shows through. Its shadow falls on ground and roofs, with the rotor disc as a fainter circle.
+
+FLIGHT AND CONTROLS
+- Mouse steers, and the cursor&#x27;&quot;&#x27;&quot;&#x27;s distance from the centre of the screen sets the speed: at the centre the helicopter hovers. In the top view it flies toward the cursor at a fixed height; in chase and cockpit views horizontal offset turns and vertical offset climbs or descends, which also works in a hover.
+- Click: barrel roll. Hold: boost. Right click or F: fire. Left and right buttons must work together. Add touch controls with on-screen buttons.
+- The airframe leans into acceleration and banks in turns. It cannot pass through walls: it rises over obstacles ahead and stops against a wall it cannot clear. At low speed it can set down on roofs and streets. Flying low raises dust from the ground and spray from water.
+
+CAMERAS
+- Three views cycled with Space, blending smoothly over about a second: top-down (north up), chase, and cockpit. The chase camera shortens its boom when a building would block the view.
+
+COCKPIT
+- A hand-plotted pixel instrument panel where every reading is real: airspeed, artificial horizon, altimeter with digits, turn and slip, heading, vertical speed, an amber ground-mapping radar that shows the buildings, engine gauges, a clock showing local time, warning lamps, a collective lever.
+- A head-up display whose pitch ladder sits exactly on the real horizon outside, with heading tape, speed, altitude, G, radar height, rocket count and warnings.
+
+ROCKETS
+- Eight unguided rockets in two pods of four; each tube reloads a few seconds after firing. Rockets fly with a flame and a thin smoke trail to where the nose points, or to the ground ahead when flying level.
+- They burst on walls, roofs, ground and water: flash, fireball, lingering smoke and an expanding shock ring; a scorch with embers on land, spray and foam on water. Buildings are not destroyed.
+
+INTERFACE
+- All text in English: a title card, one quiet strip of control hints with a rocket counter, and a sound toggle. Sound is synthesised with Web Audio (engine with rotor beat, launches, explosions) and off by default.
+
+QUALITY BAR
+- Smooth on an integrated GPU; drop internal resolution automatically if frames get slow.
+- Before you call it done, run it in a headless browser, screenshot all three views plus a rocket strike, and fix whatever looks wrong. Simulate ten minutes of random low flying and confirm the helicopter never ends up inside a building and nothing throws errors.
+
+Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for GPT 6.2 Astra copied">Copy the command</button></div><div class="card"><div><b>Gemini 4 Neon</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model gemini-4-neon --allow-all-tools --no-ask-user -p &#x27;Build &quot;Dusk Rotor&quot;: a pixel-art gunship helicopter flying toy that runs in the browser as one self-contained HTML file. No libraries and no image assets: raw WebGL2 for the world, Canvas 2D for the cockpit, everything drawn by code. Google Fonts are the only external resource (a pixel display face for the title, a monospace face for hints). This should feel like a polished indie game demo, not a tech test, so spend your effort on how it looks and how it feels to fly.
+
+LOOK
+- Render at a low internal resolution (about 340 px tall) and upscale with nearest-neighbour so pixels stay crisp. Limited palette, ordered 4x4 Bayer dithering between tones, no anti-aliasing, no smooth gradients. Keep large flat faces in a single tone; dither only at transitions.
+- Setting: a harbour city at the last light of day. Warm low sun, violet shadows, peach clouds, lit windows, haze toward the horizon.
+
+WORLD
+- Generate a seamlessly tiling height field at load (use web workers and show a progress bar), then ray-march it per pixel in a fragment shader so any camera angle works.
+- Water with depth bands from turquoise shallows to navy, shore foam, short white glints and sky reflection at low angles. Hills around the city with autumn forest, grey-violet rock and snow on the peaks. Puffy cumulus casting shadows, a sunset sky with a large sun disc.
+
+CITY
+- Lay the city out as a grid of square lots on levelled low ground beside the water, one building per lot, grouped into districts: small houses with tiled roofs at the fringe, mid-rise blocks, and a core of towers. Leave some lots as parks and squares.
+- Draw buildings in the same shader by stepping through the lot grid and intersecting each lot&#x27;&quot;&#x27;&quot;&#x27;s box. Four facade styles: stone, brick, glass, dark steel.
+- Details: windows lit in warm and cool tones, shop fronts at street level, dark glass that throws the sunset back on sunlit faces, a few neon signs, parapets and rooftop plant, helipads on tall roofs, blinking red beacons.
+- Streets run along the lot lines with dashed centre lines, pavements, street lamps whose pools of light are stronger in shadow, and traffic with headlights and tail lights keeping to its side.
+- Buildings cast long shadows across streets and onto each other. In the distance they reduce to scattered lights.
+
+HELICOPTER
+- An original tandem-seat attack helicopter: chin gun, shoulder-mounted engines with glowing exhausts, stub wings carrying rocket pods and tip missiles, skids, a tail boom with fin and tail rotor, a gold-tinted stepped canopy, grey and slate splinter camouflage. Low-poly mesh, flat-shaded in three tones, with a one-pixel dark outline.
+- Main and tail rotors spin as dithered blades the world shows through. Its shadow falls on ground and roofs, with the rotor disc as a fainter circle.
+
+FLIGHT AND CONTROLS
+- Mouse steers, and the cursor&#x27;&quot;&#x27;&quot;&#x27;s distance from the centre of the screen sets the speed: at the centre the helicopter hovers. In the top view it flies toward the cursor at a fixed height; in chase and cockpit views horizontal offset turns and vertical offset climbs or descends, which also works in a hover.
+- Click: barrel roll. Hold: boost. Right click or F: fire. Left and right buttons must work together. Add touch controls with on-screen buttons.
+- The airframe leans into acceleration and banks in turns. It cannot pass through walls: it rises over obstacles ahead and stops against a wall it cannot clear. At low speed it can set down on roofs and streets. Flying low raises dust from the ground and spray from water.
+
+CAMERAS
+- Three views cycled with Space, blending smoothly over about a second: top-down (north up), chase, and cockpit. The chase camera shortens its boom when a building would block the view.
+
+COCKPIT
+- A hand-plotted pixel instrument panel where every reading is real: airspeed, artificial horizon, altimeter with digits, turn and slip, heading, vertical speed, an amber ground-mapping radar that shows the buildings, engine gauges, a clock showing local time, warning lamps, a collective lever.
+- A head-up display whose pitch ladder sits exactly on the real horizon outside, with heading tape, speed, altitude, G, radar height, rocket count and warnings.
+
+ROCKETS
+- Eight unguided rockets in two pods of four; each tube reloads a few seconds after firing. Rockets fly with a flame and a thin smoke trail to where the nose points, or to the ground ahead when flying level.
+- They burst on walls, roofs, ground and water: flash, fireball, lingering smoke and an expanding shock ring; a scorch with embers on land, spray and foam on water. Buildings are not destroyed.
+
+INTERFACE
+- All text in English: a title card, one quiet strip of control hints with a rocket counter, and a sound toggle. Sound is synthesised with Web Audio (engine with rotor beat, launches, explosions) and off by default.
+
+QUALITY BAR
+- Smooth on an integrated GPU; drop internal resolution automatically if frames get slow.
+- Before you call it done, run it in a headless browser, screenshot all three views plus a rocket strike, and fix whatever looks wrong. Simulate ten minutes of random low flying and confirm the helicopter never ends up inside a building and nothing throws errors.
+
+Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for Gemini 4 Neon copied">Copy the command</button></div></div>
+<p class="lead" style="margin-top:10px">We add one short note to the end of the prompt, the same for every AI: &ldquo;Work in the current folder, don&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&rdquo;</p>
+<h2>4. Open the result</h2>
+<p class="lead">Double-click <b>index.html</b> in each folder.</p>
+<h2>Or hand this page to your own AI</h2>
+<p class="lead">Copy this page&rsquo;s link, paste it to your AI, and say &ldquo;do every step on this page&rdquo;.</p>
+<div class="row"><button class="btn" data-copy="https://airaptr.github.io/prompt-lab/guide/ep59.html" data-ok="Link copied">Copy this page&rsquo;s link</button></div>
+<h2>What we got</h2>
+<p class="lead">One run each; yours will differ.</p>
+<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr><tr><td>Claude Opus 5.5</td><td>1h 2m 39s</td><td>891.99</td><td>Title card over a dithered harbour city, waiting for a click</td></tr><tr><td>GPT 6.2 Astra</td><td>18m 9s</td><td>347.11</td><td>Sun, tower, gunship and pier on a &#x27;Take Flight&#x27; title screen</td></tr><tr><td>Gemini 4 Neon</td><td>17m 21s</td><td>362.09</td><td>Gunship flying low over the bay past lit towers and peaks</td></tr></table>
+<div class="row"><a class="btn primary" href="https://airaptr.github.io/prompt-lab/#ep59">Play the three builds</a></div>
+<p class="foot"><a href="https://airaptr.github.io/prompt-lab/">All prompts</a> · <a href="ep59.md">Plain text version for AIs</a> · <a href="https://airaptr.github.io/prompt-lab/api/v1/episodes/ep59.json">Data</a></p>
+</main><div id="toast"></div>
+<script>
+document.addEventListener('click', async function (e) {
+  var b = e.target.closest('[data-copy]'); if (!b) return;
+  var t = b.getAttribute('data-copy');
+  try { await navigator.clipboard.writeText(t); } catch (_) { var a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); }
+  var s = document.getElementById('toast'); s.textContent = b.getAttribute('data-ok'); s.style.opacity = 1; clearTimeout(s.h); s.h = setTimeout(function () { s.style.opacity = 0; }, 1500);
+  try { window.goatcounter && window.goatcounter.count({ path: 'guide-copy/ep59', title: b.getAttribute('data-ok'), event: true }); } catch (_) {}
+});
+</script>
+<script data-goatcounter="https://airaptr.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
