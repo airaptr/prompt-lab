@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-29T00:00:00Z",
- "count": 32,
+ "count": 33,
  "episodes": [
+  {
+   "fastest_s": 350,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/33",
+   "added": "2026-11-29T00:00:00Z",
+   "id": "ep63",
+   "ep": 63,
+   "title": "Mirror shards over a desert",
+   "author": "@kloss_xyz",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep63.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep63",
+   "short_url": "https://youtube.com/shorts/XpGRZa45VWY"
+  },
   {
    "fastest_s": 226,
    "fastest_model": "gpt-6.2-astra",
