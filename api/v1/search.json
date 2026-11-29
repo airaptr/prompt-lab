@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-29T00:00:00Z",
- "count": 37,
+ "count": 38,
  "episodes": [
+  {
+   "fastest_s": 256,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/38",
+   "added": "2026-11-29T00:00:00Z",
+   "id": "ep68",
+   "ep": 68,
+   "title": "A landing page with an AI-look ban",
+   "author": "@PrajwalTomar_",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep68.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep68",
+   "short_url": "https://youtube.com/shorts/mTQGG_ZDmbQ"
+  },
   {
    "fastest_s": 615,
    "fastest_model": "gemini-4-neon",
