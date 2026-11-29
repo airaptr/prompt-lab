@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-29T00:00:00Z",
- "count": 36,
+ "count": 37,
  "episodes": [
+  {
+   "fastest_s": 615,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/37",
+   "added": "2026-11-29T00:00:00Z",
+   "id": "ep67",
+   "ep": 67,
+   "title": "A dungeon that plays itself",
+   "author": "@loktar00",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep67.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep67",
+   "short_url": "https://youtube.com/shorts/_TFNLRYUSAQ"
+  },
   {
    "fastest_s": 245,
    "fastest_model": "gpt-6.2-astra",
