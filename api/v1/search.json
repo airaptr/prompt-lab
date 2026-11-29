@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-29T00:00:00Z",
- "count": 34,
+ "count": 35,
  "episodes": [
+  {
+   "fastest_s": 328,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/35",
+   "added": "2026-11-29T00:00:00Z",
+   "id": "ep65",
+   "ep": 65,
+   "title": "A horse riding an astronaut",
+   "author": "@mmmarcus_ai",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep65.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep65",
+   "short_url": "https://youtube.com/shorts/2kdNpfO-f28"
+  },
   {
    "fastest_s": 242,
    "fastest_model": "gpt-6.2-astra",
