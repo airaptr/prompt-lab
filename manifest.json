@@ -2525,6 +2525,59 @@
    ],
    "vote_number": 45,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/45"
+  },
+  {
+   "id": "ep85",
+   "ep": 85,
+   "slug": "breaking-through",
+   "title": "A 1950s music video plan",
+   "hook_title": "a 1950s music video shot list, three AIs",
+   "prompt": "You are a music video director. I'll give you a song title and mood. Write a full music video and turn it into prompts for an AI video model.\n\nSong: \"Breaking Through\", 1950s Americana ballad about a small-town girl who dreams of singing on a big stage.\n\nRules:\n- 14 shots, 5-8 seconds each, story in 3 acts: leaving home, working in a diner, singing on stage\n- ONE main character: describe her once in detail (red curly hair, freckles, blue 1950s dress) and repeat that exact description in every shot for consistency\n- warm Kodachrome film look, soft halation, period-accurate sets, natural window light\n- for every shot: location, action, camera move, lens, emotion, and a ready video prompt under 70 words\n- mark which shots hit the chorus\n\nOutput as a numbered table.",
+   "credit": "Prompt by @ikowwy",
+   "author": "@ikowwy",
+   "source_url": "https://x.com/ikowwy/status/2121358986863583611",
+   "short_url": "https://youtube.com/shorts/MvSGX9J-S-s",
+   "video_id": "MvSGX9J-S-s",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep85.html",
+   "verdict": "Three treatments, three different chorus picks",
+   "added": "2026-11-30T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "3m 40s",
+     "credits": "47.8",
+     "look": "Red title page, Act tags, chorus on 7 shots, a Character Bible for Ruby",
+     "bytes": 19584,
+     "remote_assets": [],
+     "sha256": "e708d94de6d97e65ffe8a29e30385f6686e37e6c9c226a1188091a92942a036a",
+     "commit": "28a7aabe99a29ee07cd3bebf50e6c1f17d6c1427"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "3m 17s",
+     "credits": "56.25",
+     "look": "Typewriter shot sheet, Missouri 1956, 14 setups in a table with prompts",
+     "bytes": 11212,
+     "remote_assets": [],
+     "sha256": "bf4f3d90bfad0479e9d1ed6980ee3b0eddf9883733d4efe0da381e15332404a7",
+     "commit": "28a7aabe99a29ee07cd3bebf50e6c1f17d6c1427"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "5m 30s",
+     "credits": "160.89",
+     "look": "Film-strip header, stat chips, chorus on shots 4, 8, 12, 13",
+     "bytes": 38833,
+     "remote_assets": [],
+     "sha256": "0fa9f34ca971c99bf60383a2f25acd1a1ebc3be16a9e73d58db4340b65c6e7eb",
+     "commit": "28a7aabe99a29ee07cd3bebf50e6c1f17d6c1427"
+    }
+   ],
+   "vote_number": 46,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/46"
   }
  ]
 }

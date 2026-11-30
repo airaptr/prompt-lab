@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-30T00:00:00Z",
- "count": 45,
+ "count": 46,
  "episodes": [
+  {
+   "fastest_s": 197,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/46",
+   "added": "2026-11-30T00:00:00Z",
+   "id": "ep85",
+   "ep": 85,
+   "title": "A 1950s music video plan",
+   "author": "@ikowwy",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep85.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep85",
+   "short_url": "https://youtube.com/shorts/MvSGX9J-S-s"
+  },
   {
    "fastest_s": 814,
    "fastest_model": "gpt-6.2-astra",
