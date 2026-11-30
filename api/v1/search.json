@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-30T00:00:00Z",
- "count": 47,
+ "count": 48,
  "episodes": [
+  {
+   "fastest_s": 257,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/48",
+   "added": "2026-11-30T00:00:00Z",
+   "id": "ep88",
+   "ep": 88,
+   "title": "A masterpiece in JavaScript",
+   "author": "@kevin_t_ngo (Kevin Ngo)",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep88.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep88",
+   "short_url": "https://youtube.com/shorts/6TnHga6nhy8"
+  },
   {
    "fastest_s": 197,
    "fastest_model": "gpt-6.2-astra",
