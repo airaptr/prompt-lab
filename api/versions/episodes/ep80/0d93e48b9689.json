@@ -1,0 +1,81 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep80",
+ "ep": 80,
+ "slug": "solar-system",
+ "title": "A 3D solar system",
+ "hook_title": "a 3D solar system in one HTML file, three AIs",
+ "prompt": "Build a single file named solar.html: an interactive 3D model of the Solar System.\n\nTech: one self-contained HTML file. \n\nLoad Three.js r160 and OrbitControls as ES modules from unpkg through an importmap. \n\nNo build step, no other libraries, no external images or textures.\n\nData (use exactly these values):\n\n> Mercury | radius 2440 km | 0.39 AU | 88 days | rocky.\n> Venus | radius 6052 km | 0.72 AU | 225 days | rocky.\n> Earth | radius 6371 km | 1.00 AU | 365 days | rocky.\n> Mars | radius 3390 km | 1.52 AU | 687 days | rocky.\n> Jupiter | radius 69911 km | 5.20 AU | 4333 days | gas giant.\n> Saturn | radius 58232 km | 9.58 AU | 10759 days | gas giant.\n> Uranus | radius 25362 km | 19.2 AU | 30687 days | ice giant.\n> Neptune | radius 24622 km | 30.05 AU | 60190 days | ice giant.\n\nScene:\n\n- Black background with about 3000 small stars.\n- A glowing Sun in the center that lights the planets.\n- Each planet is a sphere with its own color, moving on a circular orbit with a thin visible orbit line.\n- Orbital speed must follow the real periods, so Mercury is clearly the fastest and Neptune the slowest.\n- Compress distances and sizes with a square root scale so all 8 planets fit on screen and stay visible.\n- Saturn has a ring.\n- A small text label with the planet name follows each planet.\n\nInteraction:\n\n- Drag to rotate the camera, scroll to zoom.\n- A speed slider from 0x to 50x, default 5x, with the current value shown next to it.\n- A Pause / Play button.\n- Click a planet: the camera moves smoothly to it and an info card opens with name, type, radius in km, distance in AU and orbital period in days. A Close button returns to the full view.\n\nLayout:\n\n- Full-window canvas.\n- Title \"Solar System\" in the top-left corner.\n- Controls in a compact panel at the bottom-left.\n- Info card on the right side.\n- Dark UI, monospace font, thin borders, no emojis.\n- Handle window resize.\n\nWhen you are done, check the file yourself for errors, fix anything broken, and reply with one short summary line.",
+ "credit": "Prompt by @slash1sol",
+ "author": "@slash1sol",
+ "source_url": "https://x.com/slash1sol/status/2125193542658126323",
+ "short_url": "https://youtube.com/shorts/LeI8I8BPtLY",
+ "video_id": "LeI8I8BPtLY",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep80.html",
+ "verdict": "Same sky, three styles: Astra adds banded planets",
+ "added": "2026-11-29T00:00:00Z",
+ "vote_number": 44,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/44",
+ "seq": 44,
+ "link": "https://airaptr.github.io/prompt-lab/#ep80",
+ "prev": "ep78",
+ "next": "ep84",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep80.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep80.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "3m 8s",
+   "credits": "53.8",
+   "look": "Glowing Sun, thin rings, inner planets whip round, Saturn's ring",
+   "bytes": 13369,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "https://unpkg.com/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "b2d377f8b084",
+   "sha256": "b2d377f8b084b3186bafb6e178ae11abfd78ec284e14103f1c85078e98af90b9",
+   "path": "versions/ep80/claude-opus-5.5/b2d377f8b084.html",
+   "commit": "1e0d22b93562beab198896dbcfdf95f5bbe3e1a8",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/1e0d22b93562beab198896dbcfdf95f5bbe3e1a8/versions/ep80/claude-opus-5.5/b2d377f8b084.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep80/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "3m 56s",
+   "credits": "110.46",
+   "look": "Fiery textured Sun, striped giants, big ringed Saturn",
+   "bytes": 15536,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "https://unpkg.com/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "fb9ab58a8de1",
+   "sha256": "fb9ab58a8de106db10b625b69930f3675c68ea1a1d2157b4893ccefa1cee3946",
+   "path": "versions/ep80/gpt-6.2-astra/fb9ab58a8de1.html",
+   "commit": "1e0d22b93562beab198896dbcfdf95f5bbe3e1a8",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/1e0d22b93562beab198896dbcfdf95f5bbe3e1a8/versions/ep80/gpt-6.2-astra/fb9ab58a8de1.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep80/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "4m 22s",
+   "credits": "101.13",
+   "look": "Wide dark view, pale Sun, planets lit half in shadow",
+   "bytes": 29790,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "https://unpkg.com/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "229d63aa7344",
+   "sha256": "229d63aa73441d462f938d099b1bd49805e98beed68fcd125850129a7350ff66",
+   "path": "versions/ep80/gemini-4-neon/229d63aa7344.html",
+   "commit": "1e0d22b93562beab198896dbcfdf95f5bbe3e1a8",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/1e0d22b93562beab198896dbcfdf95f5bbe3e1a8/versions/ep80/gemini-4-neon/229d63aa7344.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep80/gemini-4-neon"
+  }
+ ]
+}

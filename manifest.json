@@ -2472,6 +2472,59 @@
    ],
    "vote_number": 44,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/44"
+  },
+  {
+   "id": "ep84",
+   "ep": 84,
+   "slug": "unreal-forest",
+   "title": "A procedural nature scene",
+   "hook_title": "a procedural nature environment from one prompt, three AIs",
+   "prompt": "Build a photorealistic, procedurally generated nature environment in Unreal. Make the trees, grass and rocks yourself, keep everything reusable, and show me in-engine renders.",
+   "credit": "Prompt by @RezAIT00",
+   "author": "@RezAIT00",
+   "source_url": "https://www.youtube.com/watch?v=cspxeHGEk9Y&t=1168s",
+   "short_url": "https://youtube.com/shorts/PAbJbzXl0_U",
+   "video_id": "PAbJbzXl0_U",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep84.html",
+   "verdict": "Leafy close-up, snowy lake basin, misty river",
+   "added": "2026-11-30T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "26m 29s",
+     "credits": "386.7",
+     "look": "Big leaves fill the view over a grassy forest floor; a note says not Unreal",
+     "bytes": 100313,
+     "remote_assets": [],
+     "sha256": "d4fac9d9f7d9f400870d9ddf659811420feb7f6353c9e01c21bbeec29f61f12a",
+     "commit": "495c8512274997817cf30dca327f4651f17e407a"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "13m 34s",
+     "credits": "251.68",
+     "look": "Pine-lined glacial lake under snowy peaks, a still scene preview",
+     "bytes": 1688446,
+     "remote_assets": [],
+     "sha256": "2272040d3be523a1c46a29d37b35149c80237449a7445c05a1edac3558cf5443",
+     "commit": "495c8512274997817cf30dca327f4651f17e407a"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "19m 51s",
+     "credits": "281.13",
+     "look": "Misty river between conifers, grassy banks and mossy rocks",
+     "bytes": 113658,
+     "remote_assets": [],
+     "sha256": "29a5c3d0d5f9ef7c7d0d5152067b87f6f14843f4f43d57b5607d63c45e5626f0",
+     "commit": "495c8512274997817cf30dca327f4651f17e407a"
+    }
+   ],
+   "vote_number": 45,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/45"
   }
  ]
 }
