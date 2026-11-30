@@ -1,7 +1,7 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-30T00:00:00Z",
- "count": 48,
+ "count": 49,
  "episodes": [
   {
    "fastest_s": 257,
@@ -56,6 +56,24 @@
    "doc": "api/v1/episodes/ep84.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep84",
    "short_url": "https://youtube.com/shorts/PAbJbzXl0_U"
+  },
+  {
+   "fastest_s": 518,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/49",
+   "added": "2026-11-30T00:00:00Z",
+   "id": "ep82",
+   "ep": 82,
+   "title": "A robot relights its lighthouse",
+   "author": "@kloss_xyz",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep82.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep82",
+   "short_url": "https://youtube.com/shorts/gb-Qm-4xVNI"
   },
   {
    "fastest_s": 188,
