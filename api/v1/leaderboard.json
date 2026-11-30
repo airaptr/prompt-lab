@@ -1,6 +1,6 @@
 {
  "schema": "prompt-lab-leaderboard/1.0",
- "generated": "2026-11-30T00:07:02Z",
+ "generated": "2026-11-30T08:10:47Z",
  "how": "React on an episode's discussion: rocket = Claude Opus 5.5, party = GPT 6.2 Astra, heart = Gemini 4 Neon.",
  "reactions": {
   "ROCKET": "claude-opus-5.5",
@@ -253,6 +253,14 @@
    },
    "winner": null
   },
+  "ep60": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
   "ep61": {
    "votes": {
     "claude-opus-5.5": 0,
@@ -358,6 +366,30 @@
    "winner": null
   },
   "ep80": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep84": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep85": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep88": {
    "votes": {
     "claude-opus-5.5": 0,
     "gpt-6.2-astra": 0,
