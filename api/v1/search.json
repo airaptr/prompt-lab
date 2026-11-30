@@ -1,7 +1,7 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-30T00:00:00Z",
- "count": 46,
+ "count": 47,
  "episodes": [
   {
    "fastest_s": 197,
@@ -290,6 +290,24 @@
    "doc": "api/v1/episodes/ep61.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep61",
    "short_url": "https://youtube.com/shorts/uE1Z-uTlRW4"
+  },
+  {
+   "fastest_s": 672,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/47",
+   "added": "2026-11-30T00:00:00Z",
+   "id": "ep60",
+   "ep": 60,
+   "title": "A train window in the Alps",
+   "author": "@diegocabezas01",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep60.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep60",
+   "short_url": "https://youtube.com/shorts/sJa2fbYB5cQ"
   },
   {
    "fastest_s": 1041,
