@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-30T00:00:00Z",
- "count": 50,
+ "count": 51,
  "episodes": [
+  {
+   "fastest_s": 240,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/51",
+   "added": "2026-11-30T00:00:00Z",
+   "id": "ep90",
+   "ep": 90,
+   "title": "A metroidvania drawn in code",
+   "author": "@xikhar",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep90.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep90",
+   "short_url": "https://youtube.com/shorts/FuRTRa4dNmw"
+  },
   {
    "fastest_s": 553,
    "fastest_model": "gpt-6.2-astra",
