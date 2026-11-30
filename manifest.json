@@ -2744,6 +2744,65 @@
    ],
    "vote_number": 48,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/48"
+  },
+  {
+   "id": "ep89",
+   "ep": 89,
+   "slug": "reef-lagoon",
+   "title": "A reef lagoon full of sea creatures",
+   "hook_title": "a top-down reef lagoon with swimming sea creatures, three AIs",
+   "prompt": "Build a single self-contained HTML file (inline CSS and JS; the only external script is Three.js r128 from https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js) called \"Reef Lagoon\": an interactive top-down view of a sunlit Maldives-style lagoon where the user throws sea creatures into the water and watches them swim. Output the complete file, no placeholders, no omitted sections.\n\nCAMERA AND LAYOUT:\n- Perspective camera straight overhead at (0, 26, 0), up vector (0, 0, -1), looking at (0, 0, 0).\n- Fit vertical FOV dynamically so the visible water is about ±8.4 units in the short screen direction; recompute on resize.\n- Scale: dolphin ~2.4, white shark ~3.3, hammerhead ~3.1, orca ~4.5, humpback ~6.0, turtle ~1.35, manta ~1.6 length / 3.2 wingspan.\n\nWATER SIMULATION:\n- GPU ripple height field using ping-pong float render targets (~440 texels on long side, stepped at 90 Hz).\n- Wave equation: velocity += (avg - h) * 1.8; velocity *= 0.9935; h += velocity; h *= 0.9993.\n- Absorbing sponge edges on all boundaries so waves do not reflect.\n- Drops queued with smooth cosine bump; foam channel diffuses and fades.\n\n5-PASS RENDERING ORDER:\n1. Animated tileable caustics texture (512x512, mipmapped).\n2. Shadow pass: creature geometry projected along the sun vector onto the floor, rendered into a half-res target with MAX blending.\n3. Underwater scene target: alpha stores depth * 0.22. Sloping lagoon floor (depth 1.35m at bottom to 4.3m at top). Warm ochre, purple, and gold coral heads with rubble rings. Water absorption T = exp(-(0.30, 0.058, 0.04) * path), blending from shallow turquoise to deep sapphire.\n4. Full-screen water surface pass: raycast to y=0 plane. Normal from ripple field + scrolling wind noise + swell. Refraction with chromatic split and depth blur. Fresnel reflection, sky clouds, sun glints, foam, analytic splash craters (brighten, never dark), and optional whirlpool funnel with spiral foam arms.\n5. Overlay pass (depth-tested): creatures above water, point-sprite droplets (gravity 20), soft mist sprites, rain streaks, expanding ring quads, and drop-target marker.\n\nPROCEDURAL CREATURES (No external 3D models):\n- 7 species: Great White Shark, Great Hammerhead, Humpback Whale, Orca, Bottlenose Dolphin, Green Sea Turtle, Manta Ray.\n- Lofted elliptical cross-sections along X (u in [0, 1]) with Catmull-Rom width/height/center offset curves, flat belly, and bilinear patch fins.\n- InstancedBufferGeometry per species with vertex swimming body waves (lateral for sharks, up/down for cetaceans, flipper stroke for turtle, transverse wave |z|^1.45 for manta ray).\n- 3 passes: underwater (tinted by water absorption), above-water (wet specular and sun diffuse), shadow (projected to floor).\n\nBALLISTIC ENTRY CHOREOGRAPHY:\n- Tapping a card throws creature along a ballistic trajectory with species-specific gravity and flight duration.\n- Scripted aerial orientations: Shark knife dive, Hammerhead 2-roll corkscrew, Humpback backflop breach (2.75 rad roll), Orca side-roll, Dolphin clean arc dive, Turtle belly plop, Manta somersault wing-slap.\n- Custom entry splash: crater, shockwave rings, mist column, droplet fountain, deceleration, bubble trail, and slerp back to swimming over 2 seconds.\n- Interactive grabbing: pick any creature from the water by distance to its body axis, drag, and fling. Tapping water makes ripples (attracts dolphins/sharks, scares turtles/mantas).\n\nAUDIO & UI:\n- Synthesized Web Audio API: ocean surf rumble, splashes, low-frequency breach booms, whale songs, dolphin chirp whistles, rain patter.\n- Frosted-glass dock with 7 rendered 3D thumbnail cards, Tool buttons (Rain, Whirlpool, Calm, Clear, Sound, Record 30s MP4, Hide UI), and keyboard hotkeys (1-7, R, W, C, M, H).",
+   "credit": "Prompt by @sristhi_saha",
+   "author": "@sristhi_saha",
+   "source_url": "https://x.com/sristhi_saha/status/2127253607955492966",
+   "short_url": "https://youtube.com/shorts/e_zfe8rM8fo",
+   "video_id": "e_zfe8rM8fo",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep89.html",
+   "verdict": "Bright caustics, a whale with an orca, a ring of coral",
+   "added": "2026-11-30T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "37m 35s",
+     "credits": "578.43",
+     "look": "Rippling turquoise water, a manta and a turtle, seven cards and tool buttons",
+     "bytes": 84536,
+     "remote_assets": [
+      "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+     ],
+     "sha256": "ca0aa200ca865ba31ec17cc7450f0515724af5190783a50d745b75247fd52258",
+     "commit": "6198a0b32605602380813daf4b329a59c39c79dc"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "9m 13s",
+     "credits": "189.69",
+     "look": "\"Pelagic\": a humpback, an orca, dolphins and a turtle, a labeled species deck",
+     "bytes": 41319,
+     "remote_assets": [
+      "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+     ],
+     "sha256": "ab791f56672dd2585a911cee66a210741961a7e5cca906fc554e7607942590f2",
+     "commit": "6198a0b32605602380813daf4b329a59c39c79dc"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "11m 49s",
+     "credits": "369.3",
+     "look": "A ring of coral, an orca, sharks and a turtle swimming inside it",
+     "bytes": 130416,
+     "remote_assets": [
+      "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+     ],
+     "sha256": "a42a2a2ae416ca3c0dff111488b72c448cf2e36fe139c0dbd0a981acbd712827",
+     "commit": "6198a0b32605602380813daf4b329a59c39c79dc"
+    }
+   ],
+   "vote_number": 50,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/50"
   }
  ]
 }

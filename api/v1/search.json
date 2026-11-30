@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-30T00:00:00Z",
- "count": 49,
+ "count": 50,
  "episodes": [
+  {
+   "fastest_s": 553,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/50",
+   "added": "2026-11-30T00:00:00Z",
+   "id": "ep89",
+   "ep": 89,
+   "title": "A reef lagoon full of sea creatures",
+   "author": "@sristhi_saha",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep89.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep89",
+   "short_url": "https://youtube.com/shorts/e_zfe8rM8fo"
+  },
   {
    "fastest_s": 257,
    "fastest_model": "gpt-6.2-astra",
