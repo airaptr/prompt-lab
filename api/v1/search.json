@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-11-30T00:00:00Z",
- "count": 51,
+ "count": 52,
  "episodes": [
+  {
+   "fastest_s": 310,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/52",
+   "added": "2026-11-30T00:00:00Z",
+   "id": "ep91",
+   "ep": 91,
+   "title": "A glowing nanobot swarm",
+   "author": "@chrisjdimarco",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep91.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep91",
+   "short_url": "https://youtube.com/shorts/DldW1qmTe4I"
+  },
   {
    "fastest_s": 240,
    "fastest_model": "gpt-6.2-astra",
