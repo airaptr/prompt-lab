@@ -1,0 +1,78 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep100",
+ "ep": 100,
+ "slug": "voxel-island-city",
+ "title": "A voxel city that builds itself",
+ "hook_title": "a self-building voxel island city, three AIs",
+ "prompt": "Build a self-building voxel city in ONE self-contained HTML file named game.html using Three.js r128 loaded from https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js (no other libraries, no external images, models, or fonts).\n\nWORLD & ARCHITECTURE\n- Create a twin-island voxel archipelago split by a winding river channel, surrounded by gently animated faceted water, sandy beaches, terraced grass hills, a wooden pier, drifting voxel clouds, and scattered oak, pine, and cherry-blossom voxel trees.\n- Lay out a clean east-west Main Avenue (Z = 0) connecting the West Island to the Main East Island across an iconic vermilion-red voxel arch/suspension bridge with stone piers and cables, plus secondary avenues and cross-streets forming closed road loops.\n- Include at least 7 distinct colorful voxel building types built piece-by-piece along the roads:\n  1. Cozy pitched-roof cottages with chimneys\n  2. Corner shops/cafes with striped awnings and glowing shopfronts\n  3. Mid-rise apartments with projecting balconies and rooftop gardens\n  4. Modern glass office towers with horizontal window bands and rooftop antennas\n  5. Art-deco limestone high-rises with stepped golden setbacks\n  6. A civic clock tower / cultural hall with a colonnade and copper dome\n  7. A centerpiece Landmark Tower at the eastern end of Main Avenue with a stepped podium, tapering shaft, corner gold ribs, observation deck, and radiant golden-and-cyan spire finished near the end of the sequence.\n- Add two voxel parks (a Central Plaza Park with a tiered animated water fountain, flowers, and benches, plus a Waterfront Pavilion Park).\n\nCONSTRUCTION & LIVING CITY\n- At t = 0 s, the land is mostly green and empty, with the first road hub, starter buildings, and yellow tower cranes already actively under construction.\n- Build roads outward first, then the arch bridge, then buildings from small houses to tall skyscrapers, and finally top out the Landmark Tower.\n- Make construction clearly visible: blocks drop from above with springy ease-out bounce, animated yellow tower cranes rise/swing/lower loads and retract upon completion, and expanding voxel dust puffs burst on block landings.\n- Populate finished roads with colorful voxel cars and a bus (with glowing headlights and red taillights at dusk) staying strictly on closed road loops and rising smoothly over the arch bridge; add bobbing voxel pedestrians on sidewalks/parks and sailboats/ferries cruising the water and passing under the bridge.\n\nATMOSPHERE, LIGHTING & HUD\n- Transition smoothly from bright daytime (0–4 s) to golden-hour sunset (4–7.5 s) to starry twilight evening (7.5–12 s) using a custom procedural GLSL sky dome, twinkling stars, a voxel crescent moon, shifting sun/hemisphere lighting, staggered glowing building windows, street lamps with procedural canvas-generated additive glow halos, and evening street/landmark point lights.\n- Place a compact translucent dark-glass HUD in the top-left corner displaying YEAR, PEOPLE, BUILDINGS, and CARS, dynamically synced to what is currently built and active on screen. No titles, buttons, or captions; keep the top-right and bottom-left corners clear.\n\nCAMERA & DETERMINISTIC TIMING (12-SECOND LOOP)\n- 0–7 s: Elevated 3/4 aerial orbit keeping the entire twin-island city and cranes comfortably in frame.\n- 7–9 s: Smooth curved Bezier swoop descending over the water and arch bridge onto Main Avenue.\n- 9–12 s: Low flight straight down evening Main Avenue through glowing streetlights, cars, and skyscraper canyons, tilting up to frame the entire illuminated Landmark Tower and starry sky.\n- Expose window.setTime(t) for t in [0, 12] using a seeded PRNG (mulberry32) and pure deterministic math with zero dependence on real time so any t always renders the exact same frame (and works cleanly when stepped by 1/30 s). Auto-play and loop smoothly when setTime is not called.",
+ "credit": "Prompt by @sonuv_dev",
+ "author": "@sonuv_dev",
+ "source_url": "https://x.com/sonuv_dev/status/2127245344522322125",
+ "short_url": "https://youtube.com/shorts/WhgR3Y_4tc8",
+ "video_id": "WhgR3Y_4tc8",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep100.html",
+ "verdict": "Cranes, towers and a red bridge in all three",
+ "added": "2026-12-01T00:00:00Z",
+ "vote_number": 59,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/59",
+ "seq": 59,
+ "link": "https://airaptr.github.io/prompt-lab/#ep100",
+ "prev": "ep98",
+ "next": null,
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep100.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep100.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "22m 55s",
+   "credits": "394.11",
+   "look": "Red arch bridge, yellow cranes, a sunset skyline, a lamp-lit street",
+   "bytes": 53252,
+   "remote_assets": [
+    "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+   ],
+   "sha8": "214dae0bb7b6",
+   "sha256": "214dae0bb7b6b1687d8a03e33fe61d818849cd9a3870dc2867451d82318e36cd",
+   "path": "versions/ep100/claude-opus-5.5/214dae0bb7b6.html",
+   "commit": "7157247835281625a8e7371142bcf71640057d9c",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/7157247835281625a8e7371142bcf71640057d9c/versions/ep100/claude-opus-5.5/214dae0bb7b6.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep100/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "12m 11s",
+   "credits": "203.24",
+   "look": "Year and people counter, red suspension bridge, a bus on a night avenue",
+   "bytes": 33289,
+   "remote_assets": [
+    "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+   ],
+   "sha8": "f5d331819dca",
+   "sha256": "f5d331819dcabaf32d2d9f4b8a26d191c79832bda976f8ebcaf2c560bcc31bd4",
+   "path": "versions/ep100/gpt-6.2-astra/f5d331819dca.html",
+   "commit": "7157247835281625a8e7371142bcf71640057d9c",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/7157247835281625a8e7371142bcf71640057d9c/versions/ep100/gpt-6.2-astra/f5d331819dca.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep100/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "10m 5s",
+   "credits": "308.49",
+   "look": "Close views of cranes and a red bridge, glowing towers at night",
+   "bytes": 85817,
+   "remote_assets": [
+    "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+   ],
+   "sha8": "8e8f965903b7",
+   "sha256": "8e8f965903b75b11e0357d5e42bfd058f7ef2a0e2eb35cced8b7a86bdbf2813a",
+   "path": "versions/ep100/gemini-4-neon/8e8f965903b7.html",
+   "commit": "7157247835281625a8e7371142bcf71640057d9c",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/7157247835281625a8e7371142bcf71640057d9c/versions/ep100/gemini-4-neon/8e8f965903b7.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep100/gemini-4-neon"
+  }
+ ]
+}

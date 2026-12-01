@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-01T00:00:00Z",
- "count": 58,
+ "count": 59,
  "episodes": [
+  {
+   "fastest_s": 605,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/59",
+   "added": "2026-12-01T00:00:00Z",
+   "id": "ep100",
+   "ep": 100,
+   "title": "A voxel city that builds itself",
+   "author": "@sonuv_dev",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep100.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep100",
+   "short_url": "https://youtube.com/shorts/WhgR3Y_4tc8"
+  },
   {
    "fastest_s": 378,
    "fastest_model": "gpt-6.2-astra",
