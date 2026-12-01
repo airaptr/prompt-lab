@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-01T00:00:00Z",
- "count": 70,
+ "count": 71,
  "episodes": [
+  {
+   "fastest_s": 272,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/71",
+   "added": "2026-12-01T00:00:00Z",
+   "id": "ep114",
+   "ep": 114,
+   "title": "Leviathan: Omniverse",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep114.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep114",
+   "short_url": "https://youtube.com/shorts/Rg6JmfEyIQ8"
+  },
   {
    "fastest_s": 402,
    "fastest_model": "gpt-6.2-astra",
