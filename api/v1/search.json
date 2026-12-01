@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-01T00:00:00Z",
- "count": 53,
+ "count": 54,
  "episodes": [
+  {
+   "fastest_s": 224,
+   "fastest_model": "claude-opus-5.5",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/54",
+   "added": "2026-12-01T00:00:00Z",
+   "id": "ep94",
+   "ep": 94,
+   "title": "An empty office at 11:14 PM",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep94.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep94",
+   "short_url": "https://youtube.com/shorts/zH9Ch5Dqj5k"
+  },
   {
    "fastest_s": 221,
    "fastest_model": "gpt-6.2-astra",
