@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
- "generated": "2026-11-30T00:00:00Z",
- "count": 52,
+ "generated": "2026-12-01T00:00:00Z",
+ "count": 53,
  "episodes": [
+  {
+   "fastest_s": 221,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/53",
+   "added": "2026-12-01T00:00:00Z",
+   "id": "ep93",
+   "ep": 93,
+   "title": "An aquarium after closing",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep93.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep93",
+   "short_url": "https://youtube.com/shorts/y0Z5L87-7H8"
+  },
   {
    "fastest_s": 310,
    "fastest_model": "gpt-6.2-astra",
