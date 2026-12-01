@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-01T00:00:00Z",
- "count": 55,
+ "count": 56,
  "episodes": [
+  {
+   "fastest_s": 214,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/56",
+   "added": "2026-12-01T00:00:00Z",
+   "id": "ep96",
+   "ep": 96,
+   "title": "Widgets inside a chat",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep96.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep96",
+   "short_url": "https://youtube.com/shorts/kEK9-dGwCVw"
+  },
   {
    "fastest_s": 455,
    "fastest_model": "gemini-4-neon",

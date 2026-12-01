@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep96",
+ "ep": 96,
+ "slug": "chat-widgets",
+ "title": "Widgets inside a chat",
+ "hook_title": "a chat with live widgets, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A local-first reinterpretation of Skybridge: define a tool, get an interactive widget rendered inline in a chat conversation, with widget-to-model state sync (data-llm), widget-initiated tool calls, and inline/fullscreen display modes. One self-contained HTML file. In-browser WebLLM, pluggable endpoint, or an offline scripted backend.",
+ "credit": "Prompt by localFirstTools",
+ "author": "localFirstTools",
+ "source_url": "https://kody-w.github.io/localFirstTools/skybridge-local.html",
+ "short_url": "https://youtube.com/shorts/kEK9-dGwCVw",
+ "video_id": "kEK9-dGwCVw",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep96.html",
+ "verdict": "Flight widget goes fullscreen and books a seat",
+ "added": "2026-12-01T00:00:00Z",
+ "vote_number": 56,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/56",
+ "seq": 56,
+ "link": "https://airaptr.github.io/prompt-lab/#ep96",
+ "prev": "ep95",
+ "next": null,
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep96.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep96.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "21m 13s",
+   "credits": "237.31",
+   "look": "Flight list widget in a chat, then answers from the picked flight",
+   "bytes": 63998,
+   "remote_assets": [
+    "https://esm.run/@mlc-ai/web-llm",
+    "https://unpkg.com/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "8fd40edabe13",
+   "sha256": "8fd40edabe136dd977b298e7ca5b3fe45a06c80b3f89e869ce02b593b1663c33",
+   "path": "versions/ep96/claude-opus-5.5/8fd40edabe13.html",
+   "commit": "b005af328fc5025ee2cfe079e86151ae9ace12cc",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/b005af328fc5025ee2cfe079e86151ae9ace12cc/versions/ep96/claude-opus-5.5/8fd40edabe13.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep96/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "3m 34s",
+   "credits": "81.47",
+   "look": "Orange terrain widget beside a live data-llm panel",
+   "bytes": 17774,
+   "remote_assets": [],
+   "sha8": "ea5c5a619813",
+   "sha256": "ea5c5a619813d10a28440ee6aa07e6d9f34bad66e38f47967ad3db136454e3fc",
+   "path": "versions/ep96/gpt-6.2-astra/ea5c5a619813.html",
+   "commit": "b005af328fc5025ee2cfe079e86151ae9ace12cc",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/b005af328fc5025ee2cfe079e86151ae9ace12cc/versions/ep96/gpt-6.2-astra/ea5c5a619813.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep96/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "5m 53s",
+   "credits": "278.76",
+   "look": "Fullscreen flight and seat picker, widget calls logged",
+   "bytes": 86715,
+   "remote_assets": [
+    "https://esm.run/@mlc-ai/web-llm"
+   ],
+   "sha8": "722cd7f3ae06",
+   "sha256": "722cd7f3ae0675ee1439d6f0e38fa8d31f271e26a6fe1a75f732facba71c69b5",
+   "path": "versions/ep96/gemini-4-neon/722cd7f3ae06.html",
+   "commit": "b005af328fc5025ee2cfe079e86151ae9ace12cc",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/b005af328fc5025ee2cfe079e86151ae9ace12cc/versions/ep96/gemini-4-neon/722cd7f3ae06.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep96/gemini-4-neon"
+  }
+ ]
+}
