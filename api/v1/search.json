@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-01T00:00:00Z",
- "count": 61,
+ "count": 62,
  "episodes": [
+  {
+   "fastest_s": 345,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/62",
+   "added": "2026-12-01T00:00:00Z",
+   "id": "ep105",
+   "ep": 105,
+   "title": "A phase-shift space shooter",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep105.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep105",
+   "short_url": "https://youtube.com/shorts/-RputBvCNRY"
+  },
   {
    "fastest_s": 448,
    "fastest_model": "gemini-4-neon",
