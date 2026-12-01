@@ -3312,6 +3312,67 @@
    ],
    "vote_number": 59,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/59"
+  },
+  {
+   "id": "ep101",
+   "ep": 101,
+   "slug": "life-levels",
+   "title": "Game of Life as 3D levels",
+   "hook_title": "Conway's Game of Life as a 3D level challenge, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: Conway's Game of Life as a 3D level-based challenge. Build gliders, blinkers, beacons, and stable blocks to clear objectives. Click cells to seed life, then watch the rules play out. Score and best-level persist locally; broadcasts on the telepathy 'score' channel.",
+   "credit": "Prompt by localFirstTools",
+   "author": "localFirstTools",
+   "source_url": "https://kody-w.github.io/localFirstTools/gameoflife.html",
+   "short_url": "https://youtube.com/shorts/_l_W2Fzm9Fg",
+   "video_id": "_l_W2Fzm9Fg",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep101.html",
+   "verdict": "Neon clears levels on autoplay; Opus shows an empty board",
+   "added": "2026-12-01T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "1h 15m 19s",
+     "credits": "1646.76",
+     "look": "A glowing empty grid on a dark board; no cells, no score",
+     "bytes": 140650,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net",
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js",
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/",
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/environments/RoomEnvironment.js",
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/geometries/RoundedBoxGeometry.js"
+     ],
+     "sha256": "4abfb690bb65583acf45bd2cfaa8f21945770054b0a0d28cc49643390bbb99de",
+     "commit": "efd00f5fba7e663db85460f407f1fa934d992531"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "22m 7s",
+     "credits": "340.02",
+     "look": "'Lattice': green, orange and purple cubes on a 24 × 24 isometric field",
+     "bytes": 61195,
+     "remote_assets": [],
+     "sha256": "cf4b39e9020d5a7a2f550b493a24e46bd698a13111f16c99064bf894bf0ee2bb",
+     "commit": "efd00f5fba7e663db85460f407f1fa934d992531"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "6m 23s",
+     "credits": "72.92",
+     "look": "'Cella 3D': cyan cubes on autoplay, Blinker, Beacon, then Glider Strike",
+     "bytes": 62174,
+     "remote_assets": [
+      "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+     ],
+     "sha256": "e0fda7972dec1b421b806dfd32ac9a40180c82fb8059b3b3b8e3e67c0ab81262",
+     "commit": "efd00f5fba7e663db85460f407f1fa934d992531"
+    }
+   ],
+   "vote_number": 60,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/60"
   }
  ]
 }
