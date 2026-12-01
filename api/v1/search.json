@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-01T00:00:00Z",
- "count": 57,
+ "count": 58,
  "episodes": [
+  {
+   "fastest_s": 378,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/58",
+   "added": "2026-12-01T00:00:00Z",
+   "id": "ep98",
+   "ep": 98,
+   "title": "An ocean survival game",
+   "author": "@TokenGremlin",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep98.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep98",
+   "short_url": "https://youtube.com/shorts/5SMwHCDtUJ8"
+  },
   {
    "fastest_s": 272,
    "fastest_model": "gpt-6.2-astra",

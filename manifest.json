@@ -3196,6 +3196,63 @@
    ],
    "vote_number": 57,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/57"
+  },
+  {
+   "id": "ep98",
+   "ep": 98,
+   "slug": "storm-survival",
+   "title": "An ocean survival game",
+   "hook_title": "an ocean survival game that plays itself, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: An ocean survival game built with GPT-6.2 Astra and packed into one self-contained HTML file with Three.js. The player rides out storms and rogue waves on the open sea, with everything simulated in-game.",
+   "credit": "Our prompt, idea from @TokenGremlin",
+   "author": "@TokenGremlin",
+   "source_url": "https://x.com/TokenGremlin/status/2123973599488798865",
+   "short_url": "https://youtube.com/shorts/5SMwHCDtUJ8",
+   "video_id": "5SMwHCDtUJ8",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep98.html",
+   "verdict": "Three boats riding out a storm on their own",
+   "added": "2026-12-01T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "25m 40s",
+     "credits": "312.54",
+     "look": "3D fishing boat in heavy rain and grey swell, radar in the corner",
+     "bytes": 50312,
+     "remote_assets": [
+      "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+     ],
+     "sha256": "7f365fa81907865ce1eef42138ce97b5a4b9d66715d6231fbd873af2e7160732",
+     "commit": "715cf928699669b8feb513dc373dcebf03a32fb8"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "6m 18s",
+     "credits": "114.78",
+     "look": "'Stormwake': pixel-art orange tug under a moon, Heavy swell turns Squall",
+     "bytes": 850452,
+     "remote_assets": [],
+     "sha256": "53812b27447b3c306e33ec0a7a7a99446436929f53e2b26c3c4e7e73e727bc74",
+     "commit": "715cf928699669b8feb513dc373dcebf03a32fb8"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "6m 43s",
+     "credits": "143.81",
+     "look": "'Rogue Swell': boat on autopilot, storm goes to hurricane, sea turns red",
+     "bytes": 74177,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+     ],
+     "sha256": "66fabc08a34009b2d2d3fddb52c780261d29dcda707ef776ac61b7574722768c",
+     "commit": "715cf928699669b8feb513dc373dcebf03a32fb8"
+    }
+   ],
+   "vote_number": 58,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/58"
   }
  ]
 }
