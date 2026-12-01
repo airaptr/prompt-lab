@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-01T00:00:00Z",
- "count": 54,
+ "count": 55,
  "episodes": [
+  {
+   "fastest_s": 455,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/55",
+   "added": "2026-12-01T00:00:00Z",
+   "id": "ep95",
+   "ep": 95,
+   "title": "A lone cellist in an empty hall",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep95.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep95",
+   "short_url": "https://youtube.com/shorts/b1ZM0BSHz4c"
+  },
   {
    "fastest_s": 224,
    "fastest_model": "claude-opus-5.5",

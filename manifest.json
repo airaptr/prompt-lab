@@ -3028,6 +3028,63 @@
    ],
    "vote_number": 54,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/54"
+  },
+  {
+   "id": "ep95",
+   "ep": 95,
+   "slug": "cellist-stage",
+   "title": "A lone cellist in an empty hall",
+   "hook_title": "a lone cellist in an empty Vienna hall, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: An empty Vienna-style concert hall, a single warm spotlight, a lone cellist playing Bach's Cello Suite No. 1 Prelude. You are the only witness.",
+   "credit": "Prompt by localFirstTools",
+   "author": "localFirstTools",
+   "source_url": "https://kody-w.github.io/localFirstTools/cellist-stage.html",
+   "short_url": "https://youtube.com/shorts/b1ZM0BSHz4c",
+   "video_id": "b1ZM0BSHz4c",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep95.html",
+   "verdict": "A tiny figure in a vast hall, a storybook stage, a close red cello",
+   "added": "2026-12-01T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "12m 48s",
+     "credits": "203.96",
+     "look": "Tiny cellist in a dusty light beam, organ pipes and rows of seats",
+     "bytes": 44914,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "dfb81b1ebe3fd8c9acd5fb933586ef2a58dfe898e18a54ff8f374e0374d3ff92",
+     "commit": "dbf9ab7484347348a8cb75ccc0184a5a71ff96ae"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "9m 19s",
+     "credits": "155.82",
+     "look": "Drawn stage with red curtains, gold balconies and empty seats",
+     "bytes": 22691,
+     "remote_assets": [],
+     "sha256": "a8b3b66f00d1b2b6d638ae2fb0b88f983640b37a484474dc7056a058e1a4b069",
+     "commit": "dbf9ab7484347348a8cb75ccc0184a5a71ff96ae"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "7m 35s",
+     "credits": "290.62",
+     "look": "Red cello beside a music stand, the camera pushing in close",
+     "bytes": 70984,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "7b4c2500e7948c7e386228ef9b408478fb42792ab01132e35380f07cc1665387",
+     "commit": "dbf9ab7484347348a8cb75ccc0184a5a71ff96ae"
+    }
+   ],
+   "vote_number": 55,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/55"
   }
  ]
 }
