@@ -1,0 +1,76 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep111",
+ "ep": 111,
+ "slug": "submarine-240m",
+ "title": "A submarine at 240 m",
+ "hook_title": "a 1950s submarine at 240 m, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A 1950s diesel-electric submarine at 240m. Hull groans, sonar pings, bioluminescence in the abyss.",
+ "credit": "Prompt by localFirstTools",
+ "author": "localFirstTools",
+ "source_url": "https://kody-w.github.io/localFirstTools/submarine-240m.html",
+ "short_url": "https://youtube.com/shorts/9zKsqW_gZ3A",
+ "video_id": "9zKsqW_gZ3A",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep111.html",
+ "verdict": "Glowing jellyfish in all three; radar sweeps in Opus and Neon",
+ "added": "2026-12-01T00:00:00Z",
+ "vote_number": 68,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/68",
+ "seq": 68,
+ "link": "https://airaptr.github.io/prompt-lab/#ep111",
+ "prev": "ep110",
+ "next": null,
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep111.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep111.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "5m 2s",
+   "credits": "91.13",
+   "look": "Dark sub S-271 with a searchlight, glowing jellyfish, radar sweep",
+   "bytes": 30764,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "f381560926a8",
+   "sha256": "f381560926a8a66f6a39bec7814019ca55093c8ff85ea42a00c55f88d1af6905",
+   "path": "versions/ep111/claude-opus-5.5/f381560926a8.html",
+   "commit": "95e7dfa3093ff2f616ea88d0f7e468045bafa238",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/95e7dfa3093ff2f616ea88d0f7e468045bafa238/versions/ep111/claude-opus-5.5/f381560926a8.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep111/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "4m 52s",
+   "credits": "100.65",
+   "look": "Illustrated sub 217 over rocky ridges, jellyfish, a signal line",
+   "bytes": 17615,
+   "remote_assets": [],
+   "sha8": "ee40c418a653",
+   "sha256": "ee40c418a653b77c6f687514041c61e656b166ee0bbb6a0755f851371f93e7dd",
+   "path": "versions/ep111/gpt-6.2-astra/ee40c418a653.html",
+   "commit": "95e7dfa3093ff2f616ea88d0f7e468045bafa238",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/95e7dfa3093ff2f616ea88d0f7e468045bafa238/versions/ep111/gpt-6.2-astra/ee40c418a653.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep111/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "4m 48s",
+   "credits": "315.79",
+   "look": "Sub 563 at about 240 m, depth readout, green sonar ring",
+   "bytes": 54333,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "62e2f05a42ac",
+   "sha256": "62e2f05a42ac919e19747b491e0e3a4fb54968caaeedfa0df08f47c42bae572c",
+   "path": "versions/ep111/gemini-4-neon/62e2f05a42ac.html",
+   "commit": "95e7dfa3093ff2f616ea88d0f7e468045bafa238",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/95e7dfa3093ff2f616ea88d0f7e468045bafa238/versions/ep111/gemini-4-neon/62e2f05a42ac.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep111/gemini-4-neon"
+  }
+ ]
+}
