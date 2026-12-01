@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep105",
+ "ep": 105,
+ "slug": "phase-shift",
+ "title": "A phase-shift space shooter",
+ "hook_title": "a 3D rail shooter with a phase-shift mechanic, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A 3D rail shooter inspired by Star Fox 64. Master the Phase Shift mechanic to switch between physical and spectral realms, dodging asteroids and energy barriers.",
+ "credit": "Prompt by localFirstTools",
+ "author": "localFirstTools",
+ "source_url": "https://kody-w.github.io/localFirstTools/sky-realms-game.html",
+ "short_url": "https://youtube.com/shorts/-RputBvCNRY",
+ "video_id": "-RputBvCNRY",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep105.html",
+ "verdict": "Astra labels its Spectral realm on screen",
+ "added": "2026-12-01T00:00:00Z",
+ "vote_number": 62,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/62",
+ "seq": 62,
+ "link": "https://airaptr.github.io/prompt-lab/#ep105",
+ "prev": "ep104",
+ "next": "ep106",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep105.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep105.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "1h 26m 17s",
+   "credits": "1613.62",
+   "look": "Jet over sunset clouds and floating islands, an Energy Barrier ring",
+   "bytes": 130360,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://unpkg.com/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "1966891d21ea",
+   "sha256": "1966891d21ea09ddb7e355e11c2186ae9ab5a5453a6940096ac861336f9d78b6",
+   "path": "versions/ep105/claude-opus-5.5/1966891d21ea.html",
+   "commit": "76362a97e634e0d1e883aadb6aae66f3580fcbc6",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/76362a97e634e0d1e883aadb6aae66f3580fcbc6/versions/ep105/claude-opus-5.5/1966891d21ea.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep105/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "27m 49s",
+   "credits": "407.54",
+   "look": "Rift Runner: purple-striped ship, orange gate, Spectral realm label",
+   "bytes": 72634,
+   "remote_assets": [],
+   "sha8": "0a8d5905fd5f",
+   "sha256": "0a8d5905fd5fc39f55164fd8465d4bf3936ef832656b2b608ca1216762981e46",
+   "path": "versions/ep105/gpt-6.2-astra/0a8d5905fd5f.html",
+   "commit": "76362a97e634e0d1e883aadb6aae66f3580fcbc6",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/76362a97e634e0d1e883aadb6aae66f3580fcbc6/versions/ep105/gpt-6.2-astra/0a8d5905fd5f.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep105/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "5m 45s",
+   "credits": "78.81",
+   "look": "Sky Realms: white jet, blue-gray arch gates and a score",
+   "bytes": 70823,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"
+   ],
+   "sha8": "45761e6b0243",
+   "sha256": "45761e6b024318e47f1b81ffdecc273f26210d764268538711f530d9a8b6d342",
+   "path": "versions/ep105/gemini-4-neon/45761e6b0243.html",
+   "commit": "76362a97e634e0d1e883aadb6aae66f3580fcbc6",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/76362a97e634e0d1e883aadb6aae66f3580fcbc6/versions/ep105/gemini-4-neon/45761e6b0243.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep105/gemini-4-neon"
+  }
+ ]
+}

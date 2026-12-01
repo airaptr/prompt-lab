@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-01T00:00:00Z",
- "count": 62,
+ "count": 63,
  "episodes": [
+  {
+   "fastest_s": 500,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/63",
+   "added": "2026-12-01T00:00:00Z",
+   "id": "ep106",
+   "ep": 106,
+   "title": "A realistic 3D car",
+   "author": "@analogalok",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep106.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep106",
+   "short_url": "https://youtube.com/shorts/sA1KMuu9cyk"
+  },
   {
    "fastest_s": 345,
    "fastest_model": "gemini-4-neon",
