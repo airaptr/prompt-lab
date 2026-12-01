@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-01T00:00:00Z",
- "count": 65,
+ "count": 66,
  "episodes": [
+  {
+   "fastest_s": 325,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/66",
+   "added": "2026-12-01T00:00:00Z",
+   "id": "ep109",
+   "ep": 109,
+   "title": "Fusion inside a young star",
+   "author": "@SidraMiconi",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep109.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep109",
+   "short_url": "https://youtube.com/shorts/zZmWUX5DSbg"
+  },
   {
    "fastest_s": 438,
    "fastest_model": "gpt-6.2-astra",

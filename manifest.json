@@ -3666,6 +3666,59 @@
    ],
    "vote_number": 65,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/65"
+  },
+  {
+   "id": "ep109",
+   "ep": 109,
+   "slug": "star-core-fusion",
+   "title": "Fusion inside a young star",
+   "hook_title": "a proton fusion game inside a young star, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A browser game set inside a young star at 15 million kelvin, where you push protons together hard enough to fuse. Each step of the real proton-proton chain shows its energy until helium forms and the core starts to glow. Made by Gemini 4 Hydrogen from one prompt in 78 seconds.",
+   "credit": "Our prompt, idea from @SidraMiconi",
+   "author": "@SidraMiconi",
+   "source_url": "https://x.com/SidraMiconi/status/2120948703095820743",
+   "short_url": "https://youtube.com/shorts/zZmWUX5DSbg",
+   "video_id": "zZmWUX5DSbg",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep109.html",
+   "verdict": "Neon forms helium and lights up the core",
+   "added": "2026-12-01T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "10m 6s",
+     "credits": "126.94",
+     "look": "Orange plasma: two protons at a Coulomb barrier, then ²H and +1.02 MeV",
+     "bytes": 29988,
+     "remote_assets": [],
+     "sha256": "089b934c9909afa281907f0404b3a06bed9d4d2af2e58d62a0ec89737f10643e",
+     "commit": "b12f17a1934f4eb6515e90ce7a387db0c87a9644"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "5m 25s",
+     "credits": "104.76",
+     "look": "Swirling chamber at 15,000,000 K beside a three-step chain with MeV values",
+     "bytes": 17811,
+     "remote_assets": [],
+     "sha256": "9e3bc0edac27a4610e4b7905d2ed2772130ec69fd7f3d8c56251e20f253631a8",
+     "commit": "b12f17a1934f4eb6515e90ce7a387db0c87a9644"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "7m 1s",
+     "credits": "105.51",
+     "look": "Protons around a blazing core, '⁴He FORMED!' and a bar at 100% ignited",
+     "bytes": 58446,
+     "remote_assets": [],
+     "sha256": "b741c4f7f92930548698037ad62a06e67226fb04d6d843c45f5e0a0344ce8201",
+     "commit": "b12f17a1934f4eb6515e90ce7a387db0c87a9644"
+    }
+   ],
+   "vote_number": 66,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/66"
   }
  ]
 }
