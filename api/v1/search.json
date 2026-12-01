@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-01T00:00:00Z",
- "count": 63,
+ "count": 64,
  "episodes": [
+  {
+   "fastest_s": 394,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/64",
+   "added": "2026-12-01T00:00:00Z",
+   "id": "ep107",
+   "ep": 107,
+   "title": "A watch that comes apart",
+   "author": "@dravenip",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep107.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep107",
+   "short_url": "https://youtube.com/shorts/cEgJVOPhXzg"
+  },
   {
    "fastest_s": 500,
    "fastest_model": "gemini-4-neon",
