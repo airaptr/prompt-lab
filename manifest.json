@@ -3373,6 +3373,64 @@
    ],
    "vote_number": 60,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/60"
+  },
+  {
+   "id": "ep104",
+   "ep": 104,
+   "slug": "empty-loft",
+   "title": "An empty loft at 7:52 AM",
+   "hook_title": "an empty Bushwick loft at 7:52 AM, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A nearly empty north-facing Bushwick loft at 7:52 AM. Sunbeams across painted wood stripes, a sleeping cat, a houseplant, one coffee cup. The potential-energy of a just-moved-in empty room.",
+   "credit": "Prompt by localFirstTools",
+   "author": "localFirstTools",
+   "source_url": "https://kody-w.github.io/localFirstTools/empty-loft-morning.html",
+   "short_url": "https://youtube.com/shorts/GGSJAb5GX8o",
+   "video_id": "GGSJAb5GX8o",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep104.html",
+   "verdict": "Three sunlit lofts, each with a curled-up orange cat",
+   "added": "2026-12-01T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "1h 1m 5s",
+     "credits": "1108.46",
+     "look": "Brick wall, sun patches, an orange cat, a plant and BOOKS / KITCHEN boxes",
+     "bytes": 91918,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js",
+      "https://unpkg.com/three@0.160.0/build/three.module.min.js"
+     ],
+     "sha256": "0319fa8515cf6a35913ac5d9fb9bf8cc77bbb87a93a36bc28f52c6e090362485",
+     "commit": "b7d5fd16a09458460aa57da1f159d1ea65d055c5"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "26m 19s",
+     "credits": "409.78",
+     "look": "Drawn plate: tabby asleep, coffee on a KITCHEN box, '7:52 AM' caption",
+     "bytes": 53708,
+     "remote_assets": [],
+     "sha256": "2e46be99ba8137762bdf824a518325bdaa9ab81407680c2f4ae96f1452fadcdb",
+     "commit": "b7d5fd16a09458460aa57da1f159d1ea65d055c5"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "7m 28s",
+     "credits": "88.64",
+     "look": "Bright white loft: orange cat, mug, plant and an empty frame",
+     "bytes": 48115,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.module.js"
+     ],
+     "sha256": "69356601bbd072969de7df5e531d3aa4b421c16cf1feabe6d0e00dce55c1defd",
+     "commit": "b7d5fd16a09458460aa57da1f159d1ea65d055c5"
+    }
+   ],
+   "vote_number": 61,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/61"
   }
  ]
 }

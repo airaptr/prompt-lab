@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-01T00:00:00Z",
- "count": 60,
+ "count": 61,
  "episodes": [
+  {
+   "fastest_s": 448,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/61",
+   "added": "2026-12-01T00:00:00Z",
+   "id": "ep104",
+   "ep": 104,
+   "title": "An empty loft at 7:52 AM",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep104.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep104",
+   "short_url": "https://youtube.com/shorts/GGSJAb5GX8o"
+  },
   {
    "fastest_s": 383,
    "fastest_model": "gemini-4-neon",
