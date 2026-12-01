@@ -1,0 +1,78 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep108",
+ "ep": 108,
+ "slug": "goat-unicycle",
+ "title": "A goat on a unicycle",
+ "hook_title": "a goat on a unicycle crashes into a fruit stall, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A Three.js scene where a goat riding a unicycle crashes into a fruit stall. The post compares two coding harnesses on the same model and prompt, but the prompt itself is only described in one line.",
+ "credit": "Our prompt, idea from @LatentOperatorX",
+ "author": "@LatentOperatorX",
+ "source_url": "https://x.com/LatentOperatorX/status/2124957328973635888",
+ "short_url": "https://youtube.com/shorts/hW1UQzLg7ds",
+ "video_id": "hW1UQzLg7ds",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep108.html",
+ "verdict": "All three goats hit the stall and fruit flies",
+ "added": "2026-12-01T00:00:00Z",
+ "vote_number": 65,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/65",
+ "seq": 65,
+ "link": "https://airaptr.github.io/prompt-lab/#ep108",
+ "prev": "ep107",
+ "next": null,
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep108.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep108.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "10m 57s",
+   "credits": "155.97",
+   "look": "Goat rides up to a Fresh Fruit stand, a SPLAT! burst, fruit everywhere",
+   "bytes": 28750,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "860a48b3a966",
+   "sha256": "860a48b3a966de446cbd1da7f894a3e5bb9c22001e6a833c93bfd01f56366de2",
+   "path": "versions/ep108/claude-opus-5.5/860a48b3a966.html",
+   "commit": "a398ae3f64c107616f5d1fa8a5641ca71b7a95e9",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/a398ae3f64c107616f5d1fa8a5641ca71b7a95e9/versions/ep108/claude-opus-5.5/860a48b3a966.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep108/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "7m 18s",
+   "credits": "115.21",
+   "look": "Tiny diorama: goat tumbles at a Farm Fresh stall, fruit rolls off the edge",
+   "bytes": 18198,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"
+   ],
+   "sha8": "e5184edb966b",
+   "sha256": "e5184edb966b995c75075b78805c2846e2cb2f49239a6a9919a127175c29df2b",
+   "path": "versions/ep108/gpt-6.2-astra/e5184edb966b.html",
+   "commit": "a398ae3f64c107616f5d1fa8a5641ca71b7a95e9",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/a398ae3f64c107616f5d1fa8a5641ca71b7a95e9/versions/ep108/gpt-6.2-astra/e5184edb966b.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep108/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "7m 32s",
+   "credits": "134.32",
+   "look": "Stall tilts and comes apart, sign and fruit flying, goat sits dazed",
+   "bytes": 63156,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js"
+   ],
+   "sha8": "cab913a7855d",
+   "sha256": "cab913a7855d3492852281a3d34bdbf7f9a95f329595086d6e3f0dbc4dd806c6",
+   "path": "versions/ep108/gemini-4-neon/cab913a7855d.html",
+   "commit": "a398ae3f64c107616f5d1fa8a5641ca71b7a95e9",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/a398ae3f64c107616f5d1fa8a5641ca71b7a95e9/versions/ep108/gemini-4-neon/cab913a7855d.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep108/gemini-4-neon"
+  }
+ ]
+}
