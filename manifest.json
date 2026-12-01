@@ -3829,6 +3829,59 @@
    ],
    "vote_number": 68,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/68"
+  },
+  {
+   "id": "ep112",
+   "ep": 112,
+   "slug": "photobooth-fx",
+   "title": "A webcam photobooth with 20 filters",
+   "hook_title": "a webcam photobooth with 20 shader filters, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: Live webcam with 20 fragment-shader filters: edge, ASCII, oil paint, kaleidoscope, glitch, VHS, deepdream, pixel sort, halftone, CRT and more. GIF + WebM export.",
+   "credit": "Prompt by localFirstTools",
+   "author": "localFirstTools",
+   "source_url": "https://kody-w.github.io/localFirstTools/photobooth-fx.html",
+   "short_url": "https://youtube.com/shorts/6NMPUgp_0Yo",
+   "video_id": "6NMPUgp_0Yo",
+   "guide": "https://airaptr.com/prompt-lab/guide/ep112.html",
+   "verdict": "Two cartoon faces through the filters, one chrome knot",
+   "added": "2026-12-01T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "9m 16s",
+     "credits": "179.96",
+     "look": "Cartoon face over a neon grid: ASCII, then oil paint",
+     "bytes": 33461,
+     "remote_assets": [],
+     "sha256": "125e1bbc60108ad3bb4ef49277af5786edda1aaac15568262d07ff4c4bf86e46",
+     "commit": "297aae79a5034214a9dbf18fb13250945b93dd28"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "4m 34s",
+     "credits": "80.71",
+     "look": "Chrome knot on pink, a 20-tile effect bank beside it",
+     "bytes": 24736,
+     "remote_assets": [],
+     "sha256": "96517928c5e44245e949d05dab1bb1c8fce99a4a1398eaa4df7a3c135e39764c",
+     "commit": "297aae79a5034214a9dbf18fb13250945b93dd28"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "6m 51s",
+     "credits": "98.95",
+     "look": "Cartoon portrait in ASCII art, a 20-filter strip below",
+     "bytes": 78514,
+     "remote_assets": [],
+     "sha256": "ba9076f4268c42f80debb6abbf9483ea335adfad52b4259f27da75d5c8c90dbd",
+     "commit": "297aae79a5034214a9dbf18fb13250945b93dd28"
+    }
+   ],
+   "vote_number": 69,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/69"
   }
  ]
 }
