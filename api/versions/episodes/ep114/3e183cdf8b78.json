@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep114",
+ "ep": 114,
+ "slug": "leviathan-omniverse",
+ "title": "Leviathan: Omniverse",
+ "hook_title": "Leviathan: Omniverse, one canonical build, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: The definitive Leviathan: Omniverse — every version, every feature, every hidden mechanic, fused into one canonical build. Merged from v8.94 desktop, v9.24 master, v10.9 mobile-optimized, and v11.0 polish. ~427 prior copies condensed.",
+ "credit": "Prompt by localFirstTools",
+ "author": "localFirstTools",
+ "source_url": "https://kody-w.github.io/localFirstTools/leviGOLD.html",
+ "short_url": "https://youtube.com/shorts/Rg6JmfEyIQ8",
+ "video_id": "Rg6JmfEyIQ8",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep114.html",
+ "verdict": "Three spiked serpents, three very different looks",
+ "added": "2026-12-01T00:00:00Z",
+ "vote_number": 71,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/71",
+ "seq": 71,
+ "link": "https://airaptr.github.io/prompt-lab/#ep114",
+ "prev": "ep113",
+ "next": "ep115",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep114.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep114.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "9m 11s",
+   "credits": "161.86",
+   "look": "Spiky teal serpent winding past pale light shafts, radar in the corner",
+   "bytes": 45109,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "https://unpkg.com/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "c00128728211",
+   "sha256": "c001287282110f04164cec357cbe496eb05dd2077c21bfd2e04a897462559904",
+   "path": "versions/ep114/claude-opus-5.5/c00128728211.html",
+   "commit": "4b44fbe69a51f713246150e954251dc250a95d93",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/4b44fbe69a51f713246150e954251dc250a95d93/versions/ep114/claude-opus-5.5/c00128728211.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep114/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "4m 32s",
+   "credits": "93.81",
+   "look": "Drawn green leviathan with teeth over dark ridges, four realm cards below",
+   "bytes": 19774,
+   "remote_assets": [],
+   "sha8": "13c73174501d",
+   "sha256": "13c73174501d6c1181b0fe9f36ba72219a008ec88f6f5a58a9b9dad1b1d12cd8",
+   "path": "versions/ep114/gpt-6.2-astra/13c73174501d.html",
+   "commit": "4b44fbe69a51f713246150e954251dc250a95d93",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/4b44fbe69a51f713246150e954251dc250a95d93/versions/ep114/gpt-6.2-astra/13c73174501d.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep114/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "6m 7s",
+   "credits": "224.41",
+   "look": "Dark spiked serpent in a cloud of ice shards, glowing rings, stats panel",
+   "bytes": 68182,
+   "remote_assets": [
+    "https://unpkg.com/three@0.128.0/build/three.min.js"
+   ],
+   "sha8": "71c2889e6187",
+   "sha256": "71c2889e61875bd10934462856c44cb46815eb761329c46722729b9fb3b7202a",
+   "path": "versions/ep114/gemini-4-neon/71c2889e6187.html",
+   "commit": "4b44fbe69a51f713246150e954251dc250a95d93",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/4b44fbe69a51f713246150e954251dc250a95d93/versions/ep114/gemini-4-neon/71c2889e6187.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep114/gemini-4-neon"
+  }
+ ]
+}

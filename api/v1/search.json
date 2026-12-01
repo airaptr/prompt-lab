@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-01T00:00:00Z",
- "count": 71,
+ "count": 72,
  "episodes": [
+  {
+   "fastest_s": 298,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/72",
+   "added": "2026-12-01T00:00:00Z",
+   "id": "ep115",
+   "ep": 115,
+   "title": "A positioning blueprint tool",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep115.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep115",
+   "short_url": "https://youtube.com/shorts/YsRp5PGLzaA"
+  },
   {
    "fastest_s": 272,
    "fastest_model": "gpt-6.2-astra",
