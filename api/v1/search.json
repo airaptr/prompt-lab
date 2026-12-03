@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
- "generated": "2026-12-01T00:00:00Z",
- "count": 72,
+ "generated": "2026-12-03T00:00:00Z",
+ "count": 73,
  "episodes": [
+  {
+   "fastest_s": 365,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/73",
+   "added": "2026-12-03T00:00:00Z",
+   "id": "ep117",
+   "ep": 117,
+   "title": "An empty Gothic cathedral",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep117.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep117",
+   "short_url": "https://youtube.com/shorts/S8qqtdyqXSM"
+  },
   {
    "fastest_s": 298,
    "fastest_model": "gpt-6.2-astra",
@@ -22,8 +40,8 @@
    "short_url": "https://youtube.com/shorts/YsRp5PGLzaA"
   },
   {
-   "fastest_s": 272,
-   "fastest_model": "gpt-6.2-astra",
+   "fastest_s": 487,
+   "fastest_model": "gemini-4-neon",
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/71",
    "added": "2026-12-01T00:00:00Z",
    "id": "ep114",
@@ -37,7 +55,7 @@
    ],
    "doc": "api/v1/episodes/ep114.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep114",
-   "short_url": "https://youtube.com/shorts/Rg6JmfEyIQ8"
+   "short_url": "https://youtube.com/shorts/6H3CizGWVxw"
   },
   {
    "fastest_s": 402,

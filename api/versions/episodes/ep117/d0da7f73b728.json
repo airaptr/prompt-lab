@@ -1,0 +1,75 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep117",
+ "ep": 117,
+ "slug": "empty-cathedral",
+ "title": "An empty Gothic cathedral",
+ "hook_title": "an empty Gothic cathedral on a quiet afternoon, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: Stand alone inside a Gothic cathedral on a quiet afternoon. Stained glass, light shafts, dust motes, distant chant, 8-minute sun cycle, candle lighting.",
+ "credit": "Prompt by localFirstTools",
+ "author": "localFirstTools",
+ "source_url": "https://kody-w.github.io/localFirstTools/empty-cathedral.html",
+ "short_url": "https://youtube.com/shorts/S8qqtdyqXSM",
+ "video_id": "S8qqtdyqXSM",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep117.html",
+ "verdict": "Astra and Neon: rose window, light shafts, candles",
+ "added": "2026-12-03T00:00:00Z",
+ "seq": 73,
+ "link": "https://airaptr.github.io/prompt-lab/#ep117",
+ "prev": "ep115",
+ "next": null,
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep117.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep117.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "11m 3s",
+   "credits": "228.48",
+   "look": "Mostly black screen; a corner of stone and red glass draws in",
+   "bytes": 46201,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "2a2c8a1fc569",
+   "sha256": "2a2c8a1fc5695cdb360cdba5d065214536bc96c91ba0fc902e1680cc1110cef3",
+   "path": "versions/ep117/claude-opus-5.5/2a2c8a1fc569.html",
+   "commit": "03d03a4ced2b1cf7a1788157af21bb9b2f5532b7",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/03d03a4ced2b1cf7a1788157af21bb9b2f5532b7/versions/ep117/claude-opus-5.5/2a2c8a1fc569.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep117/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "6m 5s",
+   "credits": "96.82",
+   "look": "Flat painted nave: rose window, pale light shafts, candles by pews",
+   "bytes": 21276,
+   "remote_assets": [],
+   "sha8": "50f2feb8e7e5",
+   "sha256": "50f2feb8e7e55f95a76c3f8affdf27412249e5340a452c2c6f80bef488b70787",
+   "path": "versions/ep117/gpt-6.2-astra/50f2feb8e7e5.html",
+   "commit": "03d03a4ced2b1cf7a1788157af21bb9b2f5532b7",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/03d03a4ced2b1cf7a1788157af21bb9b2f5532b7/versions/ep117/gpt-6.2-astra/50f2feb8e7e5.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep117/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "6m 19s",
+   "credits": "77.75",
+   "look": "3D nave in a blazing gold sunbeam, rose window, candles, a timer",
+   "bytes": 71471,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "8e4850205ffe",
+   "sha256": "8e4850205ffec77bdc75d9a9e261221e9e5a6cd1771e56e9c87c1a6864bd38c7",
+   "path": "versions/ep117/gemini-4-neon/8e4850205ffe.html",
+   "commit": "03d03a4ced2b1cf7a1788157af21bb9b2f5532b7",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/03d03a4ced2b1cf7a1788157af21bb9b2f5532b7/versions/ep117/gemini-4-neon/8e4850205ffe.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep117/gemini-4-neon"
+  }
+ ]
+}

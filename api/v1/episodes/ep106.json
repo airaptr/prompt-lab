@@ -12,7 +12,7 @@
  "short_url": "https://youtube.com/shorts/sA1KMuu9cyk",
  "video_id": "sA1KMuu9cyk",
  "guide": "https://airaptr.com/prompt-lab/guide/ep106.html",
- "verdict": "Astra: blue #27 racer; Neon: red coupe; Opus: blank",
+ "verdict": "Opus: red GT sedan; Astra: blue #27 racer; Neon: red coupe",
  "added": "2026-12-01T00:00:00Z",
  "vote_number": 63,
  "vote_url": "https://github.com/airaptr/prompt-lab/discussions/63",
@@ -26,19 +26,19 @@
   {
    "model": "claude-opus-5.5",
    "name": "Claude Opus 5.5",
-   "time": "12m 50s",
-   "credits": "220.99",
-   "look": "A blank dark page: the build hit an error and drew nothing",
-   "bytes": 41767,
+   "time": "29m 54s",
+   "credits": "577.45",
+   "look": "Glossy red GT sedan with black roof and red brake calipers on a studio floor",
+   "bytes": 53893,
    "remote_assets": [
-    "https://unpkg.com/three@0.160.0/build/three.module.js",
-    "https://unpkg.com/three@0.160.0/examples/jsm/"
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
    ],
-   "sha8": "441623a9b52e",
-   "sha256": "441623a9b52e348d31fd3078adf037739d13886f864a04234206792f8d01df3d",
-   "path": "versions/ep106/claude-opus-5.5/441623a9b52e.html",
-   "commit": "264541bd6aefa0632e65c42b2e5957fde4a9e636",
-   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/264541bd6aefa0632e65c42b2e5957fde4a9e636/versions/ep106/claude-opus-5.5/441623a9b52e.html",
+   "sha8": "db2b55d1b32e",
+   "sha256": "db2b55d1b32ea36a4c1bd05455dc94a82964db8340d0c9c1a1ad2453f688cd9e",
+   "path": "versions/ep106/claude-opus-5.5/db2b55d1b32e.html",
+   "commit": "03d03a4ced2b1cf7a1788157af21bb9b2f5532b7",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/03d03a4ced2b1cf7a1788157af21bb9b2f5532b7/versions/ep106/claude-opus-5.5/db2b55d1b32e.html",
    "deep_link": "https://airaptr.github.io/prompt-lab/#ep106/claude-opus-5.5"
   },
   {

@@ -1,0 +1,78 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep106",
+ "ep": 106,
+ "slug": "realistic-car",
+ "title": "A realistic 3D car",
+ "hook_title": "a realistic 3D car in Three.js, three AIs",
+ "prompt": "Create a realistic car in a single HTML file using Three.js. Make sure everything is detailed. Can use CDN.",
+ "credit": "Prompt by @analogalok",
+ "author": "@analogalok",
+ "source_url": "https://x.com/analogalok/status/2124085745216528769",
+ "short_url": "https://youtube.com/shorts/sA1KMuu9cyk",
+ "video_id": "sA1KMuu9cyk",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep106.html",
+ "verdict": "Opus: red GT sedan; Astra: blue #27 racer; Neon: red coupe",
+ "added": "2026-12-01T00:00:00Z",
+ "vote_number": 63,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/63",
+ "seq": 63,
+ "link": "https://airaptr.github.io/prompt-lab/#ep106",
+ "prev": "ep105",
+ "next": "ep107",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep106.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep106.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "29m 54s",
+   "credits": "577.45",
+   "look": "Glossy red GT sedan with black roof and red brake calipers on a studio floor",
+   "bytes": 53893,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "db2b55d1b32e",
+   "sha256": "db2b55d1b32ea36a4c1bd05455dc94a82964db8340d0c9c1a1ad2453f688cd9e",
+   "path": "versions/ep106/claude-opus-5.5/db2b55d1b32e.html",
+   "commit": "03d03a4ced2b1cf7a1788157af21bb9b2f5532b7",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/03d03a4ced2b1cf7a1788157af21bb9b2f5532b7/versions/ep106/claude-opus-5.5/db2b55d1b32e.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep106/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "9m 36s",
+   "credits": "147.4",
+   "look": "Pale blue racer #27 with an orange stripe and gold wheels, plus camera view buttons",
+   "bytes": 694310,
+   "remote_assets": [],
+   "sha8": "363f511df0a3",
+   "sha256": "363f511df0a39695ba19c7e27d33bdf6cbca7aa8d75e9b3aa4e284203e7f3254",
+   "path": "versions/ep106/gpt-6.2-astra/363f511df0a3.html",
+   "commit": "264541bd6aefa0632e65c42b2e5957fde4a9e636",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/264541bd6aefa0632e65c42b2e5957fde4a9e636/versions/ep106/gpt-6.2-astra/363f511df0a3.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep106/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "8m 20s",
+   "credits": "316.34",
+   "look": "Red coupe with a rear wing and black trim on a dark studio floor",
+   "bytes": 85250,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+   ],
+   "sha8": "3f038c17b922",
+   "sha256": "3f038c17b9226ccd77e89d7c2a72d7cdead8d0f99807669b68042a474fdac092",
+   "path": "versions/ep106/gemini-4-neon/3f038c17b922.html",
+   "commit": "264541bd6aefa0632e65c42b2e5957fde4a9e636",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/264541bd6aefa0632e65c42b2e5957fde4a9e636/versions/ep106/gemini-4-neon/3f038c17b922.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep106/gemini-4-neon"
+  }
+ ]
+}
