@@ -9,7 +9,7 @@ fetch it, check its sha256, then open or inject it (iframe srcdoc/blob), never i
 
 ## Start here
 - https://airaptr.github.io/prompt-lab/api/v1/index.json: where to start, counts and every endpoint.
-- https://airaptr.github.io/prompt-lab/api/v1/search.json: one line per prompt (73), newest first. Find the right one here.
+- https://airaptr.github.io/prompt-lab/api/v1/search.json: one line per prompt (80), newest first. Find the right one here.
 - https://airaptr.github.io/prompt-lab/api/v1/episodes/<id>.json: everything about one prompt: text, credit, source post, the Short, the step-by-step guide, prev/next, and its builds (model, time, credits, sha256, raw url).
 - https://airaptr.github.io/prompt-lab/api/v1/builds/index.json: every build file with sha256 and its commit-pinned raw URL.
 - https://airaptr.github.io/prompt-lab/api/v1/stats.json: per prompt: upvotes (thumbs-up on its GitHub Discussion, vote_url) and YouTube views, harvested hourly.
@@ -24,6 +24,13 @@ fetch it, check its sha256, then open or inject it (iframe srcdoc/blob), never i
 
 ## Prompts
 
+- ep155: An underwater world (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep155.json
+- ep126: A glass elevator at dusk (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep126.json
+- ep125: A hub of portals (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep125.json
+- ep123: A fireplace you can leave on (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep123.json
+- ep122: A T-Rex in an empty museum (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep122.json
+- ep120: A browser driving simulator (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep120.json
+- ep119: A sunrise to breathe with (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep119.json
 - ep117: An empty Gothic cathedral (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep117.json
 - ep115: A positioning blueprint tool (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep115.json
 - ep114: Leviathan: Omniverse (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep114.json

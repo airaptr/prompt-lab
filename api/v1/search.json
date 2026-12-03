@@ -1,8 +1,134 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-03T00:00:00Z",
- "count": 73,
+ "count": 80,
  "episodes": [
+  {
+   "fastest_s": 314,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/80",
+   "added": "2026-12-03T00:00:00Z",
+   "id": "ep155",
+   "ep": 155,
+   "title": "An underwater world",
+   "author": "@sashikantsingh_",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep155.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep155",
+   "short_url": "https://youtube.com/shorts/kFrcS4QNISo"
+  },
+  {
+   "fastest_s": 452,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/79",
+   "added": "2026-12-03T00:00:00Z",
+   "id": "ep126",
+   "ep": 126,
+   "title": "A glass elevator at dusk",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep126.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep126",
+   "short_url": "https://youtube.com/shorts/s3omZjyIvIc"
+  },
+  {
+   "fastest_s": 242,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/78",
+   "added": "2026-12-03T00:00:00Z",
+   "id": "ep125",
+   "ep": 125,
+   "title": "A hub of portals",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep125.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep125",
+   "short_url": "https://youtube.com/shorts/wewBN179Y0I"
+  },
+  {
+   "fastest_s": 280,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/77",
+   "added": "2026-12-03T00:00:00Z",
+   "id": "ep123",
+   "ep": 123,
+   "title": "A fireplace you can leave on",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep123.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep123",
+   "short_url": "https://youtube.com/shorts/rjWQn1h6Q1k"
+  },
+  {
+   "fastest_s": 369,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/76",
+   "added": "2026-12-03T00:00:00Z",
+   "id": "ep122",
+   "ep": 122,
+   "title": "A T-Rex in an empty museum",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep122.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep122",
+   "short_url": "https://youtube.com/shorts/Zm1aFw48S5s"
+  },
+  {
+   "fastest_s": 627,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/75",
+   "added": "2026-12-03T00:00:00Z",
+   "id": "ep120",
+   "ep": 120,
+   "title": "A browser driving simulator",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep120.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep120",
+   "short_url": "https://youtube.com/shorts/12ZzxJHDMEk"
+  },
+  {
+   "fastest_s": 167,
+   "fastest_model": "claude-opus-5.5",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/74",
+   "added": "2026-12-03T00:00:00Z",
+   "id": "ep119",
+   "ep": 119,
+   "title": "A sunrise to breathe with",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep119.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep119",
+   "short_url": "https://youtube.com/shorts/kLc_yiAKV2w"
+  },
   {
    "fastest_s": 365,
    "fastest_model": "gpt-6.2-astra",
