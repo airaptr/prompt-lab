@@ -16,10 +16,10 @@
  "added": "2026-12-03T00:00:00Z",
  "vote_number": 80,
  "vote_url": "https://github.com/airaptr/prompt-lab/discussions/80",
- "seq": 80,
+ "seq": 84,
  "link": "https://airaptr.github.io/prompt-lab/#ep155",
- "prev": "ep126",
- "next": null,
+ "prev": "ep144",
+ "next": "ep163",
  "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep155.html",
  "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep155.md",
  "builds": [
