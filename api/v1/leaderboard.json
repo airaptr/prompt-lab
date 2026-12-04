@@ -1,6 +1,6 @@
 {
  "schema": "prompt-lab-leaderboard/1.0",
- "generated": "2026-12-03T11:29:20Z",
+ "generated": "2026-12-04T07:52:15Z",
  "how": "React on an episode's discussion: rocket = Claude Opus 5.5, party = GPT 6.2 Astra, heart = Gemini 4 Neon.",
  "reactions": {
   "ROCKET": "claude-opus-5.5",
@@ -590,6 +590,102 @@
    "winner": null
   },
   "ep117": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep119": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep120": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep122": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep123": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep125": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep126": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep130": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep140": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep143": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep144": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep155": {
+   "votes": {
+    "claude-opus-5.5": 0,
+    "gpt-6.2-astra": 0,
+    "gemini-4-neon": 0
+   },
+   "winner": null
+  },
+  "ep163": {
    "votes": {
     "claude-opus-5.5": 0,
     "gpt-6.2-astra": 0,
