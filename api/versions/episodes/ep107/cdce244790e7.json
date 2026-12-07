@@ -1,0 +1,78 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep107",
+ "ep": 107,
+ "slug": "exploding-watch",
+ "title": "A watch that comes apart",
+ "hook_title": "a mechanical watch that explodes into layers, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A three.js mechanical wristwatch in one HTML file, synced to the computer clock to the second, with a ticking (not sweeping) seconds hand and correct gear ratios. One button explodes it into 19 floating layers and every gear keeps turning while it is in pieces.",
+ "credit": "Our prompt, idea from @dravenip",
+ "author": "@dravenip",
+ "source_url": "https://x.com/dravenip/status/2120561606124007454",
+ "short_url": "https://youtube.com/shorts/cEgJVOPhXzg",
+ "video_id": "cEgJVOPhXzg",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep107.html",
+ "verdict": "Opus floats its gears apart; Astra and Neon stay whole",
+ "added": "2026-12-01T00:00:00Z",
+ "vote_number": 64,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/64",
+ "seq": 67,
+ "link": "https://airaptr.github.io/prompt-lab/#ep107",
+ "prev": "ep106",
+ "next": "ep108",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep107.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep107.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "17m 49s",
+   "credits": "307.68",
+   "look": "Blue Meridian dial, then case, gold gears and dial floating apart",
+   "bytes": 37019,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "24f282df45a0",
+   "sha256": "24f282df45a09626c755c95e0edbc4a5dd4bd8934b247bc8342e94a7b6642617",
+   "path": "versions/ep107/claude-opus-5.5/24f282df45a0.html",
+   "commit": "e65abb45c95e2e38eea3d5cb2dd3a1e6990a36a9",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/e65abb45c95e2e38eea3d5cb2dd3a1e6990a36a9/versions/ep107/claude-opus-5.5/24f282df45a0.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep107/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "6m 34s",
+   "credits": "119.33",
+   "look": "Green dial on a steel bracelet, orange seconds hand, Explode view button",
+   "bytes": 688090,
+   "remote_assets": [],
+   "sha8": "952aaa314b0a",
+   "sha256": "952aaa314b0a40c31ae9a99f49354930656b3eb4537e8002e07be46d7e855ff7",
+   "path": "versions/ep107/gpt-6.2-astra/952aaa314b0a.html",
+   "commit": "e65abb45c95e2e38eea3d5cb2dd3a1e6990a36a9",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/e65abb45c95e2e38eea3d5cb2dd3a1e6990a36a9/versions/ep107/gpt-6.2-astra/952aaa314b0a.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep107/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "8m 1s",
+   "credits": "122.06",
+   "look": "Navy Chronometre dial with a window onto a gear, blue seconds hand",
+   "bytes": 65139,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+   ],
+   "sha8": "6a1079b693fc",
+   "sha256": "6a1079b693fc5018c604b2f265df56d8c0c6e1cd284572442c3bc3d5d248c08c",
+   "path": "versions/ep107/gemini-4-neon/6a1079b693fc.html",
+   "commit": "e65abb45c95e2e38eea3d5cb2dd3a1e6990a36a9",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/e65abb45c95e2e38eea3d5cb2dd3a1e6990a36a9/versions/ep107/gemini-4-neon/6a1079b693fc.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep107/gemini-4-neon"
+  }
+ ]
+}

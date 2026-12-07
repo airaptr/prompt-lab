@@ -1,8 +1,206 @@
 {
  "schema": "prompt-lab-search/1.0",
- "generated": "2026-12-03T00:00:00Z",
- "count": 85,
+ "generated": "2026-12-07T00:00:00Z",
+ "count": 103,
  "episodes": [
+  {
+   "fastest_s": 206,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/103",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep192",
+   "ep": 192,
+   "title": "A pool with floating flowers",
+   "author": "@vib3coded",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep192.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep192",
+   "short_url": "https://youtube.com/shorts/YJ0sYVYeRXQ"
+  },
+  {
+   "fastest_s": 404,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/102",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep189",
+   "ep": 189,
+   "title": "A beat-synced vertical edit",
+   "author": "@0xkumaa",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep189.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep189",
+   "short_url": "https://youtube.com/shorts/m5z7POlyiKs"
+  },
+  {
+   "fastest_s": 154,
+   "fastest_model": "claude-opus-5.5",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/101",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep187",
+   "ep": 187,
+   "title": "A black hole shader",
+   "author": "@rezkhere",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep187.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep187",
+   "short_url": "https://youtube.com/shorts/Mu0KDb46Rq4"
+  },
+  {
+   "fastest_s": 222,
+   "fastest_model": "claude-opus-5.5",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/100",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep185",
+   "ep": 185,
+   "title": "An AI agent explainer in 3D",
+   "author": "@dani_avila7",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep185.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep185",
+   "short_url": "https://youtube.com/shorts/Bc0KT5vNMnU"
+  },
+  {
+   "fastest_s": 640,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/99",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep184",
+   "ep": 184,
+   "title": "London on a floating island",
+   "author": "@semichenkko",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep184.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep184",
+   "short_url": "https://youtube.com/shorts/sJMKuCbM6PA"
+  },
+  {
+   "fastest_s": 417,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/98",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep183",
+   "ep": 183,
+   "title": "Hollywood on a floating island",
+   "author": "@semichenkko",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep183.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep183",
+   "short_url": "https://youtube.com/shorts/_SrkETjj_F0"
+  },
+  {
+   "fastest_s": 665,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/97",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep182",
+   "ep": 182,
+   "title": "A voxel New York that assembles",
+   "author": "@semichenkko",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep182.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep182",
+   "short_url": "https://youtube.com/shorts/1HMotT3wQ3k"
+  },
+  {
+   "fastest_s": 260,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/96",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep181",
+   "ep": 181,
+   "title": "A 2D painted landscape",
+   "author": "@loktar00",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep181.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep181",
+   "short_url": "https://youtube.com/shorts/ZNtVHCcvE9E"
+  },
+  {
+   "fastest_s": 287,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/95",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep180",
+   "ep": 180,
+   "title": "A mech race on a train roof",
+   "author": "@vib3coded",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep180.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep180",
+   "short_url": "https://youtube.com/shorts/cP92JnT9BPU"
+  },
+  {
+   "fastest_s": 235,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/94",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep179",
+   "ep": 179,
+   "title": "A fishing boat with gulls",
+   "author": "@loktar00",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep179.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep179",
+   "short_url": "https://youtube.com/shorts/5vP0IEAbifw"
+  },
+  {
+   "fastest_s": 241,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/93",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep176",
+   "ep": 176,
+   "title": "A tiny dino road crossing",
+   "author": "@MadZeen_0x",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep176.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep176",
+   "short_url": "https://youtube.com/shorts/cmiJ0HQF48g"
+  },
   {
    "fastest_s": 464,
    "fastest_model": "gpt-6.2-astra",
@@ -22,6 +220,24 @@
    "short_url": "https://youtube.com/shorts/8aXg7l4kBUg"
   },
   {
+   "fastest_s": 256,
+   "fastest_model": "claude-opus-5.5",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/92",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep161",
+   "ep": 161,
+   "title": "A piano-roll music composer",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep161.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep161",
+   "short_url": "https://youtube.com/shorts/F63dzgAKjCw"
+  },
+  {
    "fastest_s": 314,
    "fastest_model": "gemini-4-neon",
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/80",
@@ -38,6 +254,42 @@
    "doc": "api/v1/episodes/ep155.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep155",
    "short_url": "https://youtube.com/shorts/kFrcS4QNISo"
+  },
+  {
+   "fastest_s": 469,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/91",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep153",
+   "ep": 153,
+   "title": "A pocket civilization game",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep153.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep153",
+   "short_url": "https://youtube.com/shorts/kgwdxXrqLDU"
+  },
+  {
+   "fastest_s": 504,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/90",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep148",
+   "ep": 148,
+   "title": "A robot book factory",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep148.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep148",
+   "short_url": "https://youtube.com/shorts/dfcOnTRnTbQ"
   },
   {
    "fastest_s": 267,
@@ -92,6 +344,24 @@
    "doc": "api/v1/episodes/ep140.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep140",
    "short_url": "https://youtube.com/shorts/YOYn1LZzsG8"
+  },
+  {
+   "fastest_s": 226,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/89",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep139",
+   "ep": 139,
+   "title": "A Game of Life run by a neural net",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep139.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep139",
+   "short_url": "https://youtube.com/shorts/W6vbEv4rB4Y"
   },
   {
    "fastest_s": 309,
@@ -742,6 +1012,24 @@
    "short_url": "https://youtube.com/shorts/LeI8I8BPtLY"
   },
   {
+   "fastest_s": 356,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/88",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep79",
+   "ep": 79,
+   "title": "A plant care dashboard",
+   "author": "@choopyplug1",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep79.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep79",
+   "short_url": "https://youtube.com/shorts/J8UG4yMKxtE"
+  },
+  {
    "fastest_s": 393,
    "fastest_model": "gpt-6.2-astra",
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/43",
@@ -830,6 +1118,42 @@
    "doc": "api/v1/episodes/ep71.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep71",
    "short_url": "https://youtube.com/shorts/UplICXU-_qQ"
+  },
+  {
+   "fastest_s": 767,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/87",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep70",
+   "ep": 70,
+   "title": "A pixel-art fighter jet game",
+   "author": "@vib3coded",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep70.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep70",
+   "short_url": "https://youtube.com/shorts/7HdB5ZyLIvI"
+  },
+  {
+   "fastest_s": 477,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/86",
+   "added": "2026-12-07T00:00:00Z",
+   "id": "ep69",
+   "ep": 69,
+   "title": "A fantasy forest and alpine lake",
+   "author": "@R2Cdev_",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep69.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep69",
+   "short_url": "https://youtube.com/shorts/KANhjbEafaU"
   },
   {
    "fastest_s": 256,

@@ -1,0 +1,78 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep148",
+ "ep": 148,
+ "slug": "book-factory",
+ "title": "A robot book factory",
+ "hook_title": "a robot book factory that runs itself, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: Rebuild the app called Book Factory World - Autonomous Literary Production. What the whole original app does: Book Factory World is a single-page browser simulation. Seven AI \"workers\" appear to write a book together on a 3D factory floor built with Three.js. The overseer is MAGNUS-7. The others are a planner, two writers, an editor, a reviewer and a publisher. Each one has a station card showing its status, current task, speech bubble, and counts of memories and core memories. The main screen has an overseer panel with recent thoughts and the current phase. It also shows a core-memory counter and a book status card with title, genre, words, chapters, quality breakdown and chapter progress bars. Controls: - Play/pause starts or stops production. - Speed cycles through 1x, 2x, 5x and 10x. - A Transcript button shows the worker message log. - Import/Export saves the full world, the book only, or transcripts only as JSON. It can also load a saved world file. - Settings sets theme, genre, word target, chapter count, endpoint and key. - Read Book opens the finished text and also downloads the world JSON. - A timeline slider and clock are included, but seeking does not replay anything yet. Production runs in four phases: setup, planning, writing and finishing. The title and genre are picked at random when needed. The planner gives each chapter a tension level. The writers build paragraphs from templates. The editor and reviewer score coherence, character, pacing, theme and originality. The publisher then compiles the book. Some events create core memories, such as messages saying \"learn this to your long term memory\". Settings are saved in localStorage. No API calls are made.",
+ "credit": "Prompt by localFirstTools",
+ "author": "localFirstTools",
+ "source_url": "https://kody-w.github.io/localFirstTools/apps/games/book-factory-world.html",
+ "short_url": "https://youtube.com/shorts/dfcOnTRnTbQ",
+ "video_id": "dfcOnTRnTbQ",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep148.html",
+ "verdict": "Opus: robots and panels. Astra: a model city. Neon: panels",
+ "added": "2026-12-07T00:00:00Z",
+ "vote_number": 90,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/90",
+ "seq": 88,
+ "link": "https://airaptr.github.io/prompt-lab/#ep148",
+ "prev": "ep144",
+ "next": "ep153",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep148.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep148.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "10m 32s",
+   "credits": "152.88",
+   "look": "A tall yellow robot with panels on both sides",
+   "bytes": 68854,
+   "remote_assets": [
+    "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+   ],
+   "sha8": "ca8398d74fc6",
+   "sha256": "ca8398d74fc6b644ce6cabbbdb5b3d165603549ec243fa765b304a9754b76e51",
+   "path": "versions/ep148/claude-opus-5.5/ca8398d74fc6.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep148/claude-opus-5.5/ca8398d74fc6.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep148/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "9m 40s",
+   "credits": "140.48",
+   "look": "Small isometric robot floor, MAGNUS-7 console and 'The Last Relay' card",
+   "bytes": 41183,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"
+   ],
+   "sha8": "f982362837c3",
+   "sha256": "f982362837c333c0dde1548d045f2454c97cc79be9f8f975d2b13040599aa8f3",
+   "path": "versions/ep148/gpt-6.2-astra/f982362837c3.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep148/gpt-6.2-astra/f982362837c3.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep148/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "8m 24s",
+   "credits": "106.12",
+   "look": "Dark dashboard, 'Chrome & Ash' book; empty middle, 'Three.js CDN not loaded'",
+   "bytes": 98094,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"
+   ],
+   "sha8": "165dfee24780",
+   "sha256": "165dfee247803c71e1f12ab54f1f9b959ba5f9e52a85d89783fb47efad802720",
+   "path": "versions/ep148/gemini-4-neon/165dfee24780.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep148/gemini-4-neon/165dfee24780.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep148/gemini-4-neon"
+  }
+ ]
+}

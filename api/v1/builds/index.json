@@ -1,7 +1,7 @@
 {
  "schema": "prompt-lab-builds/1.0",
- "generated": "2026-12-03T00:00:00Z",
- "count": 255,
+ "generated": "2026-12-07T00:00:00Z",
+ "count": 309,
  "served_from": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/<commit>/ (raw only, never Pages; text/plain, so fetch, check sha256, inject)",
  "builds": [
   {
@@ -824,6 +824,48 @@
    "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/5b8996bc35a147417dbabbba10e244bd6f699a53/versions/ep68/gemini-4-neon/405b62639a3c.html"
   },
   {
+   "episode": "ep69",
+   "model": "claude-opus-5.5",
+   "sha256": "3531e11b18540f8be5aa2efdf65ee86bd42a933ab772cebc71d09e0f46eb8680",
+   "bytes": 67914,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep69/claude-opus-5.5/3531e11b1854.html"
+  },
+  {
+   "episode": "ep69",
+   "model": "gpt-6.2-astra",
+   "sha256": "8dff2da5fd29efb107f5b0760044cf74d9037e1ec92e6251b337be214f464cc0",
+   "bytes": 22129,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep69/gpt-6.2-astra/8dff2da5fd29.html"
+  },
+  {
+   "episode": "ep69",
+   "model": "gemini-4-neon",
+   "sha256": "d9db86cd274824c8ab5518a441e2eb90a8d966a784011c5f7e2dd4f51ecb7e78",
+   "bytes": 82728,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep69/gemini-4-neon/d9db86cd2748.html"
+  },
+  {
+   "episode": "ep70",
+   "model": "claude-opus-5.5",
+   "sha256": "92305af4312565bdc76f73b495a31fe80685beea9e33be064df6ec4396b720c4",
+   "bytes": 89373,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep70/claude-opus-5.5/92305af43125.html"
+  },
+  {
+   "episode": "ep70",
+   "model": "gpt-6.2-astra",
+   "sha256": "75a11e4168797bc9b322b79aa10cdf642e64b65587a10bf1bee74246e4d2811b",
+   "bytes": 41592,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep70/gpt-6.2-astra/75a11e416879.html"
+  },
+  {
+   "episode": "ep70",
+   "model": "gemini-4-neon",
+   "sha256": "5f475150a620f251b317b4db2156845c566c8a456cbeddbb3028799b842cefd9",
+   "bytes": 139851,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep70/gemini-4-neon/5f475150a620.html"
+  },
+  {
    "episode": "ep71",
    "model": "claude-opus-5.5",
    "sha256": "732ff7763b19e78fcc79d87a2b5d9724b3f8465b14ff802a1c61f7d86bf3db44",
@@ -927,6 +969,27 @@
    "sha256": "114507e6192543c47cd074f280a9104541c1cb4e44c9f955f082a4215c98e0ac",
    "bytes": 104543,
    "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/3b09e8979e57998010942ec06ca4b9a854f98d7d/versions/ep78/gemini-4-neon/114507e61925.html"
+  },
+  {
+   "episode": "ep79",
+   "model": "claude-opus-5.5",
+   "sha256": "d7bae333549402dc5517cf6cc877039806819b115ffdce49a49feef825d5a190",
+   "bytes": 32194,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep79/claude-opus-5.5/d7bae3335494.html"
+  },
+  {
+   "episode": "ep79",
+   "model": "gpt-6.2-astra",
+   "sha256": "8574c40272edab23fd6ffb6c159f81d2a2dce32e4ca08e36ca9debb9873132cb",
+   "bytes": 20632,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep79/gpt-6.2-astra/8574c40272ed.html"
+  },
+  {
+   "episode": "ep79",
+   "model": "gemini-4-neon",
+   "sha256": "890a543134b10692c833d01cee448e4babdbdccff7402adf84ee54808fde6662",
+   "bytes": 61534,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep79/gemini-4-neon/890a543134b1.html"
   },
   {
    "episode": "ep80",
@@ -1685,6 +1748,27 @@
    "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/8eccc1412e1e7e05ad67788d16c245e32a8f71f5/versions/ep130/gemini-4-neon/70074511f715.html"
   },
   {
+   "episode": "ep139",
+   "model": "claude-opus-5.5",
+   "sha256": "065a771a97027a973321a1b578cc8c6ea143e0836852c9d021e60a9539609eab",
+   "bytes": 23227,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep139/claude-opus-5.5/065a771a9702.html"
+  },
+  {
+   "episode": "ep139",
+   "model": "gpt-6.2-astra",
+   "sha256": "3f342967409f5f53820e04f5025422891259715ebdf0d5c2c12eea044ae81078",
+   "bytes": 15016,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep139/gpt-6.2-astra/3f342967409f.html"
+  },
+  {
+   "episode": "ep139",
+   "model": "gemini-4-neon",
+   "sha256": "c643856c86d9e19fafa14403e468951da35223535274f3d0b6a9145e688894dc",
+   "bytes": 53270,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep139/gemini-4-neon/c643856c86d9.html"
+  },
+  {
    "episode": "ep140",
    "model": "claude-opus-5.5",
    "sha256": "f0e9f13502b8dd534a5602501652d23a022974299c17a36051bc247ffa0d61d6",
@@ -1748,6 +1832,48 @@
    "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/8eccc1412e1e7e05ad67788d16c245e32a8f71f5/versions/ep144/gemini-4-neon/2d5bdb910973.html"
   },
   {
+   "episode": "ep148",
+   "model": "claude-opus-5.5",
+   "sha256": "ca8398d74fc6b644ce6cabbbdb5b3d165603549ec243fa765b304a9754b76e51",
+   "bytes": 68854,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep148/claude-opus-5.5/ca8398d74fc6.html"
+  },
+  {
+   "episode": "ep148",
+   "model": "gpt-6.2-astra",
+   "sha256": "f982362837c333c0dde1548d045f2454c97cc79be9f8f975d2b13040599aa8f3",
+   "bytes": 41183,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep148/gpt-6.2-astra/f982362837c3.html"
+  },
+  {
+   "episode": "ep148",
+   "model": "gemini-4-neon",
+   "sha256": "165dfee247803c71e1f12ab54f1f9b959ba5f9e52a85d89783fb47efad802720",
+   "bytes": 98094,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep148/gemini-4-neon/165dfee24780.html"
+  },
+  {
+   "episode": "ep153",
+   "model": "claude-opus-5.5",
+   "sha256": "135728028329faa518a5581b309265a8e31464744f389ab2c375b4a0154bc973",
+   "bytes": 68793,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep153/claude-opus-5.5/135728028329.html"
+  },
+  {
+   "episode": "ep153",
+   "model": "gpt-6.2-astra",
+   "sha256": "149b6f20daf5c984db56b8289f9d3b1acf4cc9aa02999093003fcbbdd7e0cd89",
+   "bytes": 37972,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep153/gpt-6.2-astra/149b6f20daf5.html"
+  },
+  {
+   "episode": "ep153",
+   "model": "gemini-4-neon",
+   "sha256": "ea6aee435df55ac4a87b56841ecb9393d530042e211d94abc1c33fef66318eae",
+   "bytes": 102663,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep153/gemini-4-neon/ea6aee435df5.html"
+  },
+  {
    "episode": "ep155",
    "model": "claude-opus-5.5",
    "sha256": "e9a522dc2322ceff3ffbac89de4434c85002c558036bf90e0b4e68be5f07b20e",
@@ -1769,6 +1895,27 @@
    "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep155/gemini-4-neon/191118169339.html"
   },
   {
+   "episode": "ep161",
+   "model": "claude-opus-5.5",
+   "sha256": "574e1ad73f1f10fd3a52cbb8f75286915a266b92942eb6ba8a0b831c93e4c809",
+   "bytes": 20282,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep161/claude-opus-5.5/574e1ad73f1f.html"
+  },
+  {
+   "episode": "ep161",
+   "model": "gpt-6.2-astra",
+   "sha256": "f5a5af764600e48ced14b3032e40d183eaa9cea743fed86e08166f425110749e",
+   "bytes": 18040,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep161/gpt-6.2-astra/f5a5af764600.html"
+  },
+  {
+   "episode": "ep161",
+   "model": "gemini-4-neon",
+   "sha256": "e375fb73c7283fdf5d13f6ed332e396606d7f5de17e7f17a107393a9e3e8e482",
+   "bytes": 54316,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep161/gemini-4-neon/e375fb73c728.html"
+  },
+  {
    "episode": "ep163",
    "model": "claude-opus-5.5",
    "sha256": "162235f9b72c7720a7c1ff1e08f8f8757197ace7398f8819780947a0838a0345",
@@ -1788,6 +1935,237 @@
    "sha256": "f795781614bfd8ecfad65e64f9afe5485bdb122682de5862a280e8ba7a6e885b",
    "bytes": 80311,
    "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/8eccc1412e1e7e05ad67788d16c245e32a8f71f5/versions/ep163/gemini-4-neon/f795781614bf.html"
+  },
+  {
+   "episode": "ep176",
+   "model": "claude-opus-5.5",
+   "sha256": "d02024f6457b8cc46558992b8b6e6098d6003435311cc6581c7a64c38a84cd7d",
+   "bytes": 35473,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep176/claude-opus-5.5/d02024f6457b.html"
+  },
+  {
+   "episode": "ep176",
+   "model": "gpt-6.2-astra",
+   "sha256": "3d60d9da303c00adda32dfb736931c414fed84e117c895c4400dc3c9e9f9000c",
+   "bytes": 17567,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep176/gpt-6.2-astra/3d60d9da303c.html"
+  },
+  {
+   "episode": "ep176",
+   "model": "gemini-4-neon",
+   "sha256": "cc0f8b1e7d5c28edaf1141b2e3fb2b72d4eacf9fa028882f5283cccaf5ca4e29",
+   "bytes": 58874,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep176/gemini-4-neon/cc0f8b1e7d5c.html"
+  },
+  {
+   "episode": "ep179",
+   "model": "claude-opus-5.5",
+   "sha256": "7cb4d1b98aba5a058798113db5bb9423ea8dbf4af550b505362163ad267fb288",
+   "bytes": 44031,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep179/claude-opus-5.5/7cb4d1b98aba.html"
+  },
+  {
+   "episode": "ep179",
+   "model": "gpt-6.2-astra",
+   "sha256": "1753bf444d4409a8f1e559a2c6092fee0f2aedd1c54f3e20f9e3a9ad50fd15ea",
+   "bytes": 15469,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep179/gpt-6.2-astra/1753bf444d44.html"
+  },
+  {
+   "episode": "ep179",
+   "model": "gemini-4-neon",
+   "sha256": "4b57cb058f108a53bfff53f786de826f85dd08041796fcfe55799da1f616c2dc",
+   "bytes": 67909,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep179/gemini-4-neon/4b57cb058f10.html"
+  },
+  {
+   "episode": "ep180",
+   "model": "claude-opus-5.5",
+   "sha256": "bec7bf5ec25178c63435a67642b2cabad0588575c3b0d947a250ff1d9cb5d255",
+   "bytes": 50688,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep180/claude-opus-5.5/bec7bf5ec251.html"
+  },
+  {
+   "episode": "ep180",
+   "model": "gpt-6.2-astra",
+   "sha256": "c53fdc1d54f74325e9f862c7fd7d7e58fe030b95b1caa2284fd374e3b0cd83e4",
+   "bytes": 20545,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep180/gpt-6.2-astra/c53fdc1d54f7.html"
+  },
+  {
+   "episode": "ep180",
+   "model": "gemini-4-neon",
+   "sha256": "eeabf7c578579faae5d084a67e1590b5f8184940230bd97f3a8853a1c9d4cee6",
+   "bytes": 70695,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep180/gemini-4-neon/eeabf7c57857.html"
+  },
+  {
+   "episode": "ep181",
+   "model": "claude-opus-5.5",
+   "sha256": "99e40274daafb8f1d3ca1e0635f97a94f18539233b6d999c4c42134e598b9988",
+   "bytes": 30559,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep181/claude-opus-5.5/99e40274daaf.html"
+  },
+  {
+   "episode": "ep181",
+   "model": "gpt-6.2-astra",
+   "sha256": "982eb3cd11ef27e88c0def6be2b9553b64e6affd03f9f4563282bb487d84397a",
+   "bytes": 18335,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep181/gpt-6.2-astra/982eb3cd11ef.html"
+  },
+  {
+   "episode": "ep181",
+   "model": "gemini-4-neon",
+   "sha256": "34faa5fb8da55bf4c798ddb00cfbd41f2657cf62c4f5f928d542042fc1eca4c0",
+   "bytes": 53590,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep181/gemini-4-neon/34faa5fb8da5.html"
+  },
+  {
+   "episode": "ep182",
+   "model": "claude-opus-5.5",
+   "sha256": "d4890f0dabc85c5d5b2fdee4e4236ce7eef5a1b15439aa732a4d001d902192a7",
+   "bytes": 67778,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep182/claude-opus-5.5/d4890f0dabc8.html"
+  },
+  {
+   "episode": "ep182",
+   "model": "gpt-6.2-astra",
+   "sha256": "2c68fc9e873afa02db41328eda9feee5ee016c20de3d6e493c20ba5c44ef1d53",
+   "bytes": 32310,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep182/gpt-6.2-astra/2c68fc9e873a.html"
+  },
+  {
+   "episode": "ep182",
+   "model": "gemini-4-neon",
+   "sha256": "46ef6659336e3294089799a1103e282ed77308ed62e82ce1ff32f1b43189ac31",
+   "bytes": 85781,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep182/gemini-4-neon/46ef6659336e.html"
+  },
+  {
+   "episode": "ep183",
+   "model": "claude-opus-5.5",
+   "sha256": "9c14f4ce0fc17115125017c9332f8aae2f30e1a00283911e1ef31054e687447d",
+   "bytes": 62911,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep183/claude-opus-5.5/9c14f4ce0fc1.html"
+  },
+  {
+   "episode": "ep183",
+   "model": "gpt-6.2-astra",
+   "sha256": "cc87a5933a9df439b6c16b0d7a50a5c7c8d871145975de6cce16d5894d17c795",
+   "bytes": 697460,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep183/gpt-6.2-astra/cc87a5933a9d.html"
+  },
+  {
+   "episode": "ep183",
+   "model": "gemini-4-neon",
+   "sha256": "5d59af1e66557e0d73a6e7ff8082ee19117cd1592ce2e000c4668d927ff619eb",
+   "bytes": 74994,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep183/gemini-4-neon/5d59af1e6655.html"
+  },
+  {
+   "episode": "ep184",
+   "model": "claude-opus-5.5",
+   "sha256": "bc4622e2acbff1bb1f998a7d9f12b473500e5e2e424fabc7c81d8dc98eebba35",
+   "bytes": 69191,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep184/claude-opus-5.5/bc4622e2acbf.html"
+  },
+  {
+   "episode": "ep184",
+   "model": "gpt-6.2-astra",
+   "sha256": "f128ae049726225ca40aa36d19a77c23d5dd10dddf0041de95169bbe6e1f9b7d",
+   "bytes": 708392,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep184/gpt-6.2-astra/f128ae049726.html"
+  },
+  {
+   "episode": "ep184",
+   "model": "gemini-4-neon",
+   "sha256": "899bbaabe091253a09f3742f24ca20e99605f4647de07691fa374216a262872f",
+   "bytes": 91614,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep184/gemini-4-neon/899bbaabe091.html"
+  },
+  {
+   "episode": "ep185",
+   "model": "claude-opus-5.5",
+   "sha256": "06cc0bdc8df0b1b1512c3af6866888a3699da00c3c907782dbda15ef116e7a73",
+   "bytes": 27413,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep185/claude-opus-5.5/06cc0bdc8df0.html"
+  },
+  {
+   "episode": "ep185",
+   "model": "gpt-6.2-astra",
+   "sha256": "3389e49e76eedf1575269a3b4e2a5bbd4bac44febdf7d604c7f4e04ba5f51724",
+   "bytes": 692897,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep185/gpt-6.2-astra/3389e49e76ee.html"
+  },
+  {
+   "episode": "ep185",
+   "model": "gemini-4-neon",
+   "sha256": "478f8e625acb802c6a2133f0bf33a6c997b304c7791e20db67af6fd23e1a1dbb",
+   "bytes": 85054,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep185/gemini-4-neon/478f8e625acb.html"
+  },
+  {
+   "episode": "ep187",
+   "model": "claude-opus-5.5",
+   "sha256": "6b32d9b0128ef7956dd9c0aa81c59c7b365cd22c00f7966cdde0f484e8ce104b",
+   "bytes": 15414,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep187/claude-opus-5.5/6b32d9b0128e.html"
+  },
+  {
+   "episode": "ep187",
+   "model": "gpt-6.2-astra",
+   "sha256": "046bed962d4edfe48d9dea254f52d58297953e694fbccf7648865cc52eea337a",
+   "bytes": 686060,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep187/gpt-6.2-astra/046bed962d4e.html"
+  },
+  {
+   "episode": "ep187",
+   "model": "gemini-4-neon",
+   "sha256": "6bac8de80556400d22cf023205540bb41b0d6a56e642453e9f80e8e0547d88a7",
+   "bytes": 46123,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep187/gemini-4-neon/6bac8de80556.html"
+  },
+  {
+   "episode": "ep189",
+   "model": "claude-opus-5.5",
+   "sha256": "17f3683b80a66a24ff72fcc14488e982004061cebbae143551a5c82c0fae61a3",
+   "bytes": 44190,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep189/claude-opus-5.5/17f3683b80a6.html"
+  },
+  {
+   "episode": "ep189",
+   "model": "gpt-6.2-astra",
+   "sha256": "b12301a33db487ca1178eabf8902ace473afc9fa4442a5cc3dfe6da45e299326",
+   "bytes": 18282,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep189/gpt-6.2-astra/b12301a33db4.html"
+  },
+  {
+   "episode": "ep189",
+   "model": "gemini-4-neon",
+   "sha256": "4d7c5cac84b2a8654cbd214a4e1975c0d6d5e3c0a0c2ca3b7b3846c1d2f48800",
+   "bytes": 90091,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep189/gemini-4-neon/4d7c5cac84b2.html"
+  },
+  {
+   "episode": "ep192",
+   "model": "claude-opus-5.5",
+   "sha256": "b2e4c30c9b68de6471dac67538efa2af78fca0719ea334049f90791c89d1aa05",
+   "bytes": 25614,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep192/claude-opus-5.5/b2e4c30c9b68.html"
+  },
+  {
+   "episode": "ep192",
+   "model": "gpt-6.2-astra",
+   "sha256": "429f8947c10c9bb3957a2c849608e833268df43f076016f6b74177e3d7328394",
+   "bytes": 19577,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep192/gpt-6.2-astra/429f8947c10c.html"
+  },
+  {
+   "episode": "ep192",
+   "model": "gemini-4-neon",
+   "sha256": "20c0b1f4d98252b80f1c3537df17a6db20ee3505651fff1081c05cce3586e14b",
+   "bytes": 52850,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep192/gemini-4-neon/20c0b1f4d982.html"
   }
  ]
 }

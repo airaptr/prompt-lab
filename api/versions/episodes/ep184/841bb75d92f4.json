@@ -1,0 +1,78 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep184",
+ "ep": 184,
+ "slug": "london-island",
+ "title": "London on a floating island",
+ "hook_title": "London as a voxel island in the sky, one prompt, four AIs",
+ "prompt": "Create a single self-contained HTML file using three.js that renders an ultra-detailed voxel diorama of LONDON on a floating island in the sky. Super high detail, cinematic quality, saturated colors.\n\nISLAND\n- Irregular oval floating island (not a perfect circle), wavy organic coastline.\n- Thick cliff sides with layered rock strata (orange, tan, brown, grey bands), mossy rock outcrops, hanging roots, green vines with small flowers dripping off the rim.\n- Jagged underside tapering into stalactite-like rock spikes.\n- The Thames runs across the whole island in turquoise-blue water with light waves, and pours off both edges as waterfalls with mist at the bottom. Add 3–4 smaller waterfalls off the rim.\n- 6 small floating islets around it, each with a tiny prop: a red phone box, a street lamp, a pond, a cottage with a red roof, a flower bed. One islet has its own mini waterfall.\n\nLANDMARKS (instantly recognizable, the main focus; no generic houses or apartment blocks)\n- Palace of Westminster with gothic spires along the roof, Victoria Tower with a waving Union Jack, and Big Ben (Elizabeth Tower) with 4 working clock faces and moving hands.\n- London Eye: big white wheel with glass pods, slowly rotating.\n- Tower Bridge: two stone towers, blue walkways, bascules slowly lifting and lowering.\n- The Shard (glossy glass pyramid) and the Gherkin (glossy glass bullet with diagonal stripes) on the skyline.\n- St Paul's Cathedral with a dome; Tower of London (White Tower with 4 turrets and curtain walls).\n- Buckingham Palace with the golden Victoria Memorial in front, ringed by red flower beds; Queen's Guards in red tunics and black bearskins marching.\n- Trafalgar Square: Nelson's Column, 4 lions, 2 fountains, the National Gallery behind.\n- Westminster Bridge with lamps.\n\nPARKS & LIFE\n- Everything else is lush parkland: striped lawns, winding gravel paths, varied trees (big round plane trees, slim poplars, pink blossom trees), colorful flower beds, lamp posts and red phone boxes along the embankments.\n- Hundreds of tiny walking people, red double-decker buses and black cabs driving, river boats on the Thames, seagulls flying.\n- 3 hot-air balloons in Union Jack colors drifting around the island; small white voxel clouds.\n\nLIGHTING & RENDER\n- Sunny late morning: warm low sun with long soft shadows, deep blue gradient sky, bright saturated colors, subtle bloom, ACES tone mapping, ambient occlusion, high-quality antialiasing.\n\nCAMERA & ANIMATION\n- 12-second loop at 30 fps, with motion from the very first frame.\n- Smooth slow orbit around the island (about 50°) with a very light zoom-in. No close-ups, the whole island always in frame.\n- Everything animated: wheel turning, bridge lifting, clock hands, buses, boats, people, waterfalls, balloons, islets gently bobbing.",
+ "credit": "Prompt by @semichenkko",
+ "author": "@semichenkko",
+ "source_url": "https://x.com/semichenkko/status/2120914568549470240",
+ "short_url": "https://youtube.com/shorts/sJMKuCbM6PA",
+ "video_id": "sJMKuCbM6PA",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep184.html",
+ "verdict": "All four float London with Big Ben and the Eye",
+ "added": "2026-12-07T00:00:00Z",
+ "vote_number": 99,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/99",
+ "seq": 99,
+ "link": "https://airaptr.github.io/prompt-lab/#ep184",
+ "prev": "ep183",
+ "next": "ep185",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep184.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep184.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "28m 31s",
+   "credits": "526.11",
+   "look": "Big Ben, white Eye, Shard, waterfalls with mist, three balloons",
+   "bytes": 69191,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "bc4622e2acbf",
+   "sha256": "bc4622e2acbff1bb1f998a7d9f12b473500e5e2e424fabc7c81d8dc98eebba35",
+   "path": "versions/ep184/claude-opus-5.5/bc4622e2acbf.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep184/claude-opus-5.5/bc4622e2acbf.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep184/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "10m 40s",
+   "credits": "200.42",
+   "look": "A 'London' title card over Big Ben, the Eye, a Shard and a Gherkin",
+   "bytes": 708392,
+   "remote_assets": [],
+   "sha8": "f128ae049726",
+   "sha256": "f128ae049726225ca40aa36d19a77c23d5dd10dddf0041de95169bbe6e1f9b7d",
+   "path": "versions/ep184/gpt-6.2-astra/f128ae049726.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep184/gpt-6.2-astra/f128ae049726.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep184/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "14m 20s",
+   "credits": "194.56",
+   "look": "Chunky voxels: blocky white Eye, pale blue towers, voxel balloons",
+   "bytes": 91614,
+   "remote_assets": [
+    "https://unpkg.com/three@0.170.0/build/three.module.js",
+    "https://unpkg.com/three@0.170.0/examples/jsm/"
+   ],
+   "sha8": "899bbaabe091",
+   "sha256": "899bbaabe091253a09f3742f24ca20e99605f4647de07691fa374216a262872f",
+   "path": "versions/ep184/gemini-4-neon/899bbaabe091.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep184/gemini-4-neon/899bbaabe091.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep184/gemini-4-neon"
+  }
+ ]
+}

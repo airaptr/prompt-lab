@@ -1,0 +1,76 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep155",
+ "ep": 155,
+ "slug": "underwater-world",
+ "title": "An underwater world",
+ "hook_title": "a first-person underwater world in the browser, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A first-person underwater world you swim through in the browser, all in one 97 KB HTML file made with Fable 5.2. You move freely through the deep sea garden and holding Shift speeds you up.",
+ "credit": "Our prompt, idea from @sashikantsingh_",
+ "author": "@sashikantsingh_",
+ "source_url": "https://x.com/sashikantsingh_/status/2121779423523532836",
+ "short_url": "https://youtube.com/shorts/kFrcS4QNISo",
+ "video_id": "kFrcS4QNISo",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep155.html",
+ "verdict": "Three underwater scenes with coral and plants",
+ "added": "2026-12-03T00:00:00Z",
+ "vote_number": 80,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/80",
+ "seq": 90,
+ "link": "https://airaptr.github.io/prompt-lab/#ep155",
+ "prev": "ep153",
+ "next": "ep161",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep155.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep155.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "9m 29s",
+   "credits": "170.24",
+   "look": "Tall green kelp and colored tube shapes on pale sand, blue water",
+   "bytes": 36914,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "e9a522dc2322",
+   "sha256": "e9a522dc2322ceff3ffbac89de4434c85002c558036bf90e0b4e68be5f07b20e",
+   "path": "versions/ep155/claude-opus-5.5/e9a522dc2322.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep155/claude-opus-5.5/e9a522dc2322.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep155/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "6m 14s",
+   "credits": "123.17",
+   "look": "'The Coral Garden': orange coral, yellow tubes, striped fish",
+   "bytes": 97000,
+   "remote_assets": [],
+   "sha8": "c74330530ef5",
+   "sha256": "c74330530ef5edc4e56803417d6a76c98768a7ae2043f48a2d2e055b6fab1859",
+   "path": "versions/ep155/gpt-6.2-astra/c74330530ef5.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep155/gpt-6.2-astra/c74330530ef5.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep155/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "5m 14s",
+   "credits": "83.54",
+   "look": "Blue seabed with light lines, dark rocks, kelp and jellyfish",
+   "bytes": 63175,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "191118169339",
+   "sha256": "191118169339a07453006a43dd48dd094f151e81c3c5c2d07f453f51bd4bcdba",
+   "path": "versions/ep155/gemini-4-neon/191118169339.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep155/gemini-4-neon/191118169339.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep155/gemini-4-neon"
+  }
+ ]
+}

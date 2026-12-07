@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run it yourself · EP 182</title>
+<meta name="description" content="Step by step: run the Prompt Lab EP 182 prompt (A voxel New York that assembles) on three AI models yourself.">
+<link rel="alternate" type="text/markdown" href="ep182.md"><style>:root{--bg:#07070d;--ink:#f4f4f8;--dim:rgba(244,244,248,.68);--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.14);--hot:#ff3d6e;--acc:#4de1ff}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f7f7fb;--ink:#15151c;--dim:rgba(21,21,28,.68);--card:#fff;--line:rgba(0,0,0,.12)}}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,'Segoe UI',system-ui,sans-serif;padding:24px 16px 60px}
+main{max-width:760px;margin:0 auto}h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:6px 0 8px}h2{font-size:21px;margin:34px 0 10px}
+.kicker{color:var(--dim);font-size:14px;letter-spacing:.08em;text-transform:uppercase}.lead{color:var(--dim)}
+a{color:var(--acc)}.row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.btn{display:inline-block;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:11px 18px;font:inherit;font-size:15px;cursor:pointer;text-decoration:none}
+.btn.primary{background:var(--hot);border-color:var(--hot);color:#fff;font-weight:700}.btn.big{font-size:17px;padding:13px 22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;white-space:pre-wrap;max-height:320px;overflow:auto;font-size:15.5px}
+.cards{display:grid;gap:10px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.card b{font-size:17px}.card small{display:block;color:var(--dim)}ol.steps{padding-left:22px;color:var(--dim)}ol.steps li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:600}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
+.foot{margin-top:34px;color:var(--dim);font-size:14px}.print-only{display:none}
+@media print{:root{--bg:#fff;--ink:#15151c;--dim:#444;--card:#fff;--line:#ccc}body{padding:0}.box{max-height:none;overflow:visible}.row,.card button,#toast{display:none}.print-only{display:block}h2{break-after:avoid}.card{break-inside:avoid}}</style></head>
+<body><main>
+<div class="kicker">Prompt Lab · EP 182 · run it yourself</div>
+<h1>A voxel New York that assembles</h1>
+<p class="lead">Same prompt, three AIs, one shot each. Here is how to do it on your own computer.</p>
+<div class="row"><a class="btn primary big" href="https://airaptr.github.io/prompt-lab/#ep182">Play the three builds</a><a class="btn" href="https://youtube.com/shorts/1HMotT3wQ3k">Watch the Short</a></div>
+<h2>30-second summary</h2>
+<p>One prompt, a voxel New York that assembles, given word for word to 3 AIs, one try each. Gemini 4 Neon finished first (11m 5s); Claude Opus 5.5 took longest (22m 35s). You can run the same thing yourself in about 11m 5s and compare.</p>
+<h2>What you&rsquo;ll build</h2>
+<p class="lead">Four voxel cities, each with a harbor and a statue. One file, <b>index.html</b>, that opens in any browser. Here is what each AI made from the same words:</p>
+<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr><tr><td>Claude Opus 5.5</td><td>22m 35s</td><td>455.65</td><td>Taxi at a crossing, then a city with spired towers, a bay and a statue</td></tr><tr><td>GPT 6.2 Astra</td><td>14m 6s</td><td>199.48</td><td>&#x27;New York&#x27; title over a voxel city with blue bay tiles and a statue</td></tr><tr><td>Gemini 4 Neon</td><td>11m 5s</td><td>239.63</td><td>City on a rocky island; blue bay, statue and waterfalls appear</td></tr></table>
+<h2>What you need</h2>
+<ol class="steps"><li>A computer with a terminal (Mac, Windows or Linux).</li><li>A GitHub account with Copilot; the cheapest run here used 199.48 AI credits (GPT 6.2 Astra).</li><li>About 11m 5s for the fastest AI (Gemini 4 Neon), up to 22m 35s for the slowest.</li><li>No art, no downloads: everything is drawn by code.</li></ol>
+<h2>1. Copy the prompt</h2>
+<div class="box">Build a single self-contained HTML file that plays a ~25-second looping pixel-art voxel animation of a New York diorama. No external assets, everything procedural.
+
+STYLE
+- Voxel / sprite-stacking pixel art, isometric camera (30° elevation, 45° rotation), nearest-neighbor upscale so pixels stay crisp (~3 px per voxel).
+- Flat lighting: top faces brightest, left faces 85%, right faces 60%. 1px dark outline around every object silhouette.
+- Muted realistic palette on a warm cream background (#F1ECE2). Soft round grey shadows under every object.
+
+PART 1 - HERO BUILDS (0-5s), each object alone on the cream background, centered:
+1. Statue of Liberty on its granite pedestal (copper green robe with folds, crown with 7 rays, raised torch with flickering flame, tablet).
+2. NYC yellow taxi (checker stripe, roof sign, dark windows, black wheels).
+3. Classical bank (wide stairs, 6 fluted columns, triangular pediment with a gold emblem, small flag on the roof).
+Build animation for each, like a stack of sprite slices:
+- First only the TOP part appears, lying on the ground, camera looking straight down.
+- The object grows from the bottom up in 4-7 discrete &quot;ladder&quot; steps: the top part pops up, a gap opens, a new chunk of slices is inserted underneath, and the top drops back onto it. One short pop sound per step.
+- During the build the camera lowers from top-down to an almost front view, then the object turns about 30° into 3/4 and the camera settles at isometric 30°. Hard cut to the next object.
+
+PART 2 - CITY ASSEMBLY (5-14s)
+- Cut to the taxi driving through a 4-way intersection next to the bank. Smooth flat roads with lane dashes, double yellow line, zebra crossings, tiled sidewalks.
+- Camera pulls back continuously while the city assembles around it:
+  - traffic lights, lamps, hydrants and trees drop in with an ease-back bounce;
+  - buildings rise out of the ground slice by slice with a dust puff and a tiny camera shake: brick walk-ups with fire escapes and rooftop water towers, brownstone rows with stoops, a corner bodega with a green awning, art-deco mid-rises, glass towers, the Chrysler Building;
+  - last and biggest: the Empire State Building, with a stronger shake.
+- Life everywhere: moving taxis and MTA buses, ~60 walking pedestrians, steam rising from an orange/white street stack.
+- A harbor bay fills in tile by tile; the Statue of Liberty rises on its star-shaped fort island, and a Staten Island ferry crosses with a wake.
+
+PART 3 - FLOATING ISLAND (14-25s)
+- The whole city block turns out to be a floating island with an irregular blocky edge: grass drips over the rim, layered strata of brown dirt, orange clay and grey rock, chunky stalactites underneath.
+- Three waterfalls pour off the harbor edge (particle streams).
+- The background fades from cream to a soft sky-blue gradient. Small floating islets with single trees rise around it, and voxel clouds drift in.
+- Slow zoom out, the island gently bobs, end on the full view.
+
+OUTPUT: 1920x1080, 30fps, plays automatically, plus a button to record it to WebM with MediaRecorder.</div>
+<div class="row"><button class="btn primary" data-copy="Build a single self-contained HTML file that plays a ~25-second looping pixel-art voxel animation of a New York diorama. No external assets, everything procedural.
+
+STYLE
+- Voxel / sprite-stacking pixel art, isometric camera (30° elevation, 45° rotation), nearest-neighbor upscale so pixels stay crisp (~3 px per voxel).
+- Flat lighting: top faces brightest, left faces 85%, right faces 60%. 1px dark outline around every object silhouette.
+- Muted realistic palette on a warm cream background (#F1ECE2). Soft round grey shadows under every object.
+
+PART 1 - HERO BUILDS (0-5s), each object alone on the cream background, centered:
+1. Statue of Liberty on its granite pedestal (copper green robe with folds, crown with 7 rays, raised torch with flickering flame, tablet).
+2. NYC yellow taxi (checker stripe, roof sign, dark windows, black wheels).
+3. Classical bank (wide stairs, 6 fluted columns, triangular pediment with a gold emblem, small flag on the roof).
+Build animation for each, like a stack of sprite slices:
+- First only the TOP part appears, lying on the ground, camera looking straight down.
+- The object grows from the bottom up in 4-7 discrete &quot;ladder&quot; steps: the top part pops up, a gap opens, a new chunk of slices is inserted underneath, and the top drops back onto it. One short pop sound per step.
+- During the build the camera lowers from top-down to an almost front view, then the object turns about 30° into 3/4 and the camera settles at isometric 30°. Hard cut to the next object.
+
+PART 2 - CITY ASSEMBLY (5-14s)
+- Cut to the taxi driving through a 4-way intersection next to the bank. Smooth flat roads with lane dashes, double yellow line, zebra crossings, tiled sidewalks.
+- Camera pulls back continuously while the city assembles around it:
+  - traffic lights, lamps, hydrants and trees drop in with an ease-back bounce;
+  - buildings rise out of the ground slice by slice with a dust puff and a tiny camera shake: brick walk-ups with fire escapes and rooftop water towers, brownstone rows with stoops, a corner bodega with a green awning, art-deco mid-rises, glass towers, the Chrysler Building;
+  - last and biggest: the Empire State Building, with a stronger shake.
+- Life everywhere: moving taxis and MTA buses, ~60 walking pedestrians, steam rising from an orange/white street stack.
+- A harbor bay fills in tile by tile; the Statue of Liberty rises on its star-shaped fort island, and a Staten Island ferry crosses with a wake.
+
+PART 3 - FLOATING ISLAND (14-25s)
+- The whole city block turns out to be a floating island with an irregular blocky edge: grass drips over the rim, layered strata of brown dirt, orange clay and grey rock, chunky stalactites underneath.
+- Three waterfalls pour off the harbor edge (particle streams).
+- The background fades from cream to a soft sky-blue gradient. Small floating islets with single trees rise around it, and voxel clouds drift in.
+- Slow zoom out, the island gently bobs, end on the full view.
+
+OUTPUT: 1920x1080, 30fps, plays automatically, plus a button to record it to WebM with MediaRecorder." data-ok="Prompt copied">Copy the prompt</button></div>
+<p class="lead">Prompt by @semichenkko: <a href="https://x.com/semichenkko/status/2123837890182414567">source post</a></p>
+<h2>2. Install GitHub Copilot CLI</h2>
+<ol class="steps"><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
+<h2>3. Run it on each AI</h2>
+<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it. Short on time? Run only Gemini 4 Neon.</p>
+<div class="cards"><div class="card"><div><b>Claude Opus 5.5</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model claude-opus-5.5 --allow-all-tools --no-ask-user -p &#x27;Build a single self-contained HTML file that plays a ~25-second looping pixel-art voxel animation of a New York diorama. No external assets, everything procedural.
+
+STYLE
+- Voxel / sprite-stacking pixel art, isometric camera (30° elevation, 45° rotation), nearest-neighbor upscale so pixels stay crisp (~3 px per voxel).
+- Flat lighting: top faces brightest, left faces 85%, right faces 60%. 1px dark outline around every object silhouette.
+- Muted realistic palette on a warm cream background (#F1ECE2). Soft round grey shadows under every object.
+
+PART 1 - HERO BUILDS (0-5s), each object alone on the cream background, centered:
+1. Statue of Liberty on its granite pedestal (copper green robe with folds, crown with 7 rays, raised torch with flickering flame, tablet).
+2. NYC yellow taxi (checker stripe, roof sign, dark windows, black wheels).
+3. Classical bank (wide stairs, 6 fluted columns, triangular pediment with a gold emblem, small flag on the roof).
+Build animation for each, like a stack of sprite slices:
+- First only the TOP part appears, lying on the ground, camera looking straight down.
+- The object grows from the bottom up in 4-7 discrete &quot;ladder&quot; steps: the top part pops up, a gap opens, a new chunk of slices is inserted underneath, and the top drops back onto it. One short pop sound per step.
+- During the build the camera lowers from top-down to an almost front view, then the object turns about 30° into 3/4 and the camera settles at isometric 30°. Hard cut to the next object.
+
+PART 2 - CITY ASSEMBLY (5-14s)
+- Cut to the taxi driving through a 4-way intersection next to the bank. Smooth flat roads with lane dashes, double yellow line, zebra crossings, tiled sidewalks.
+- Camera pulls back continuously while the city assembles around it:
+  - traffic lights, lamps, hydrants and trees drop in with an ease-back bounce;
+  - buildings rise out of the ground slice by slice with a dust puff and a tiny camera shake: brick walk-ups with fire escapes and rooftop water towers, brownstone rows with stoops, a corner bodega with a green awning, art-deco mid-rises, glass towers, the Chrysler Building;
+  - last and biggest: the Empire State Building, with a stronger shake.
+- Life everywhere: moving taxis and MTA buses, ~60 walking pedestrians, steam rising from an orange/white street stack.
+- A harbor bay fills in tile by tile; the Statue of Liberty rises on its star-shaped fort island, and a Staten Island ferry crosses with a wake.
+
+PART 3 - FLOATING ISLAND (14-25s)
+- The whole city block turns out to be a floating island with an irregular blocky edge: grass drips over the rim, layered strata of brown dirt, orange clay and grey rock, chunky stalactites underneath.
+- Three waterfalls pour off the harbor edge (particle streams).
+- The background fades from cream to a soft sky-blue gradient. Small floating islets with single trees rise around it, and voxel clouds drift in.
+- Slow zoom out, the island gently bobs, end on the full view.
+
+OUTPUT: 1920x1080, 30fps, plays automatically, plus a button to record it to WebM with MediaRecorder.
+
+Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for Claude Opus 5.5 copied">Copy the command</button></div><div class="card"><div><b>GPT 6.2 Astra</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model gpt-6.2-astra --allow-all-tools --no-ask-user -p &#x27;Build a single self-contained HTML file that plays a ~25-second looping pixel-art voxel animation of a New York diorama. No external assets, everything procedural.
+
+STYLE
+- Voxel / sprite-stacking pixel art, isometric camera (30° elevation, 45° rotation), nearest-neighbor upscale so pixels stay crisp (~3 px per voxel).
+- Flat lighting: top faces brightest, left faces 85%, right faces 60%. 1px dark outline around every object silhouette.
+- Muted realistic palette on a warm cream background (#F1ECE2). Soft round grey shadows under every object.
+
+PART 1 - HERO BUILDS (0-5s), each object alone on the cream background, centered:
+1. Statue of Liberty on its granite pedestal (copper green robe with folds, crown with 7 rays, raised torch with flickering flame, tablet).
+2. NYC yellow taxi (checker stripe, roof sign, dark windows, black wheels).
+3. Classical bank (wide stairs, 6 fluted columns, triangular pediment with a gold emblem, small flag on the roof).
+Build animation for each, like a stack of sprite slices:
+- First only the TOP part appears, lying on the ground, camera looking straight down.
+- The object grows from the bottom up in 4-7 discrete &quot;ladder&quot; steps: the top part pops up, a gap opens, a new chunk of slices is inserted underneath, and the top drops back onto it. One short pop sound per step.
+- During the build the camera lowers from top-down to an almost front view, then the object turns about 30° into 3/4 and the camera settles at isometric 30°. Hard cut to the next object.
+
+PART 2 - CITY ASSEMBLY (5-14s)
+- Cut to the taxi driving through a 4-way intersection next to the bank. Smooth flat roads with lane dashes, double yellow line, zebra crossings, tiled sidewalks.
+- Camera pulls back continuously while the city assembles around it:
+  - traffic lights, lamps, hydrants and trees drop in with an ease-back bounce;
+  - buildings rise out of the ground slice by slice with a dust puff and a tiny camera shake: brick walk-ups with fire escapes and rooftop water towers, brownstone rows with stoops, a corner bodega with a green awning, art-deco mid-rises, glass towers, the Chrysler Building;
+  - last and biggest: the Empire State Building, with a stronger shake.
+- Life everywhere: moving taxis and MTA buses, ~60 walking pedestrians, steam rising from an orange/white street stack.
+- A harbor bay fills in tile by tile; the Statue of Liberty rises on its star-shaped fort island, and a Staten Island ferry crosses with a wake.
+
+PART 3 - FLOATING ISLAND (14-25s)
+- The whole city block turns out to be a floating island with an irregular blocky edge: grass drips over the rim, layered strata of brown dirt, orange clay and grey rock, chunky stalactites underneath.
+- Three waterfalls pour off the harbor edge (particle streams).
+- The background fades from cream to a soft sky-blue gradient. Small floating islets with single trees rise around it, and voxel clouds drift in.
+- Slow zoom out, the island gently bobs, end on the full view.
+
+OUTPUT: 1920x1080, 30fps, plays automatically, plus a button to record it to WebM with MediaRecorder.
+
+Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for GPT 6.2 Astra copied">Copy the command</button></div><div class="card"><div><b>Gemini 4 Neon</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model gemini-4-neon --allow-all-tools --no-ask-user -p &#x27;Build a single self-contained HTML file that plays a ~25-second looping pixel-art voxel animation of a New York diorama. No external assets, everything procedural.
+
+STYLE
+- Voxel / sprite-stacking pixel art, isometric camera (30° elevation, 45° rotation), nearest-neighbor upscale so pixels stay crisp (~3 px per voxel).
+- Flat lighting: top faces brightest, left faces 85%, right faces 60%. 1px dark outline around every object silhouette.
+- Muted realistic palette on a warm cream background (#F1ECE2). Soft round grey shadows under every object.
+
+PART 1 - HERO BUILDS (0-5s), each object alone on the cream background, centered:
+1. Statue of Liberty on its granite pedestal (copper green robe with folds, crown with 7 rays, raised torch with flickering flame, tablet).
+2. NYC yellow taxi (checker stripe, roof sign, dark windows, black wheels).
+3. Classical bank (wide stairs, 6 fluted columns, triangular pediment with a gold emblem, small flag on the roof).
+Build animation for each, like a stack of sprite slices:
+- First only the TOP part appears, lying on the ground, camera looking straight down.
+- The object grows from the bottom up in 4-7 discrete &quot;ladder&quot; steps: the top part pops up, a gap opens, a new chunk of slices is inserted underneath, and the top drops back onto it. One short pop sound per step.
+- During the build the camera lowers from top-down to an almost front view, then the object turns about 30° into 3/4 and the camera settles at isometric 30°. Hard cut to the next object.
+
+PART 2 - CITY ASSEMBLY (5-14s)
+- Cut to the taxi driving through a 4-way intersection next to the bank. Smooth flat roads with lane dashes, double yellow line, zebra crossings, tiled sidewalks.
+- Camera pulls back continuously while the city assembles around it:
+  - traffic lights, lamps, hydrants and trees drop in with an ease-back bounce;
+  - buildings rise out of the ground slice by slice with a dust puff and a tiny camera shake: brick walk-ups with fire escapes and rooftop water towers, brownstone rows with stoops, a corner bodega with a green awning, art-deco mid-rises, glass towers, the Chrysler Building;
+  - last and biggest: the Empire State Building, with a stronger shake.
+- Life everywhere: moving taxis and MTA buses, ~60 walking pedestrians, steam rising from an orange/white street stack.
+- A harbor bay fills in tile by tile; the Statue of Liberty rises on its star-shaped fort island, and a Staten Island ferry crosses with a wake.
+
+PART 3 - FLOATING ISLAND (14-25s)
+- The whole city block turns out to be a floating island with an irregular blocky edge: grass drips over the rim, layered strata of brown dirt, orange clay and grey rock, chunky stalactites underneath.
+- Three waterfalls pour off the harbor edge (particle streams).
+- The background fades from cream to a soft sky-blue gradient. Small floating islets with single trees rise around it, and voxel clouds drift in.
+- Slow zoom out, the island gently bobs, end on the full view.
+
+OUTPUT: 1920x1080, 30fps, plays automatically, plus a button to record it to WebM with MediaRecorder.
+
+Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for Gemini 4 Neon copied">Copy the command</button></div></div>
+<div class="print-only"><p class="lead">In each folder, type: <b>copilot --model MODEL --allow-all-tools --no-ask-user -p</b> followed by the prompt in quotes, where MODEL is claude-opus-5.5, gpt-6.2-astra, gemini-4-neon.</p></div>
+<p class="lead" style="margin-top:10px">We add one short note to the end of the prompt, the same for every AI: &ldquo;Work in the current folder, don&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&rdquo;</p>
+<h2>4. Open the result</h2>
+<p class="lead">Double-click <b>index.html</b> in each folder, then put them side by side.</p>
+<h2>Secret mission</h2>
+<div class="box">Make it yours: change the place, object or style in the prompt to something you know, run it on Gemini 4 Neon, and put your version next to ours.</div>
+<div class="row"><button class="btn" data-copy="Make it yours: change the place, object or style in the prompt to something you know, run it on Gemini 4 Neon, and put your version next to ours." data-ok="Secret mission copied">Copy the secret mission</button></div>
+<h2>Or hand this page to your own AI</h2>
+<p class="lead">Copy this page&rsquo;s link, paste it to your AI, and say &ldquo;do every step on this page&rdquo;.</p>
+<div class="row"><button class="btn" data-copy="https://airaptr.github.io/prompt-lab/guide/ep182.html" data-ok="Link copied">Copy this page&rsquo;s link</button></div>
+<div class="row"><a class="btn primary" href="https://airaptr.github.io/prompt-lab/#ep182">Play the three builds</a></div>
+<p class="foot"><a href="https://airaptr.github.io/prompt-lab/">All prompts</a> · <a href="ep182.md">Plain text version for AIs</a> · <a href="https://airaptr.github.io/prompt-lab/api/v1/episodes/ep182.json">Data</a></p>
+</main><div id="toast"></div>
+<script>
+document.addEventListener('click', async function (e) {
+  var b = e.target.closest('[data-copy]'); if (!b) return;
+  var t = b.getAttribute('data-copy');
+  try { await navigator.clipboard.writeText(t); } catch (_) { var a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); }
+  var s = document.getElementById('toast'); s.textContent = b.getAttribute('data-ok'); s.style.opacity = 1; clearTimeout(s.h); s.h = setTimeout(function () { s.style.opacity = 0; }, 1500);
+  try { window.goatcounter && window.goatcounter.count({ path: 'guide-copy/ep182', title: b.getAttribute('data-ok'), event: true }); } catch (_) {}
+});
+</script>
+<script data-goatcounter="https://airaptr.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

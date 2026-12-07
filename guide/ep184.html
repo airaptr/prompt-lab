@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run it yourself · EP 184</title>
+<meta name="description" content="Step by step: run the Prompt Lab EP 184 prompt (London on a floating island) on three AI models yourself.">
+<link rel="alternate" type="text/markdown" href="ep184.md"><style>:root{--bg:#07070d;--ink:#f4f4f8;--dim:rgba(244,244,248,.68);--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.14);--hot:#ff3d6e;--acc:#4de1ff}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f7f7fb;--ink:#15151c;--dim:rgba(21,21,28,.68);--card:#fff;--line:rgba(0,0,0,.12)}}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,'Segoe UI',system-ui,sans-serif;padding:24px 16px 60px}
+main{max-width:760px;margin:0 auto}h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:6px 0 8px}h2{font-size:21px;margin:34px 0 10px}
+.kicker{color:var(--dim);font-size:14px;letter-spacing:.08em;text-transform:uppercase}.lead{color:var(--dim)}
+a{color:var(--acc)}.row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.btn{display:inline-block;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:11px 18px;font:inherit;font-size:15px;cursor:pointer;text-decoration:none}
+.btn.primary{background:var(--hot);border-color:var(--hot);color:#fff;font-weight:700}.btn.big{font-size:17px;padding:13px 22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;white-space:pre-wrap;max-height:320px;overflow:auto;font-size:15.5px}
+.cards{display:grid;gap:10px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.card b{font-size:17px}.card small{display:block;color:var(--dim)}ol.steps{padding-left:22px;color:var(--dim)}ol.steps li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:600}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
+.foot{margin-top:34px;color:var(--dim);font-size:14px}.print-only{display:none}
+@media print{:root{--bg:#fff;--ink:#15151c;--dim:#444;--card:#fff;--line:#ccc}body{padding:0}.box{max-height:none;overflow:visible}.row,.card button,#toast{display:none}.print-only{display:block}h2{break-after:avoid}.card{break-inside:avoid}}</style></head>
+<body><main>
+<div class="kicker">Prompt Lab · EP 184 · run it yourself</div>
+<h1>London on a floating island</h1>
+<p class="lead">Same prompt, three AIs, one shot each. Here is how to do it on your own computer.</p>
+<div class="row"><a class="btn primary big" href="https://airaptr.github.io/prompt-lab/#ep184">Play the three builds</a><a class="btn" href="https://youtube.com/shorts/sJMKuCbM6PA">Watch the Short</a></div>
+<h2>30-second summary</h2>
+<p>One prompt, london on a floating island, given word for word to 3 AIs, one try each. GPT 6.2 Astra finished first (10m 40s); Claude Opus 5.5 took longest (28m 31s). You can run the same thing yourself in about 10m 40s and compare.</p>
+<h2>What you&rsquo;ll build</h2>
+<p class="lead">All four float London with Big Ben and the Eye. One file, <b>index.html</b>, that opens in any browser. Here is what each AI made from the same words:</p>
+<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr><tr><td>Claude Opus 5.5</td><td>28m 31s</td><td>526.11</td><td>Big Ben, white Eye, Shard, waterfalls with mist, three balloons</td></tr><tr><td>GPT 6.2 Astra</td><td>10m 40s</td><td>200.42</td><td>A &#x27;London&#x27; title card over Big Ben, the Eye, a Shard and a Gherkin</td></tr><tr><td>Gemini 4 Neon</td><td>14m 20s</td><td>194.56</td><td>Chunky voxels: blocky white Eye, pale blue towers, voxel balloons</td></tr></table>
+<h2>What you need</h2>
+<ol class="steps"><li>A computer with a terminal (Mac, Windows or Linux).</li><li>A GitHub account with Copilot; the cheapest run here used 194.56 AI credits (Gemini 4 Neon).</li><li>About 10m 40s for the fastest AI (GPT 6.2 Astra), up to 28m 31s for the slowest.</li><li>No art, no downloads: everything is drawn by code.</li></ol>
+<h2>1. Copy the prompt</h2>
+<div class="box">Create a single self-contained HTML file using three.js that renders an ultra-detailed voxel diorama of LONDON on a floating island in the sky. Super high detail, cinematic quality, saturated colors.
+
+ISLAND
+- Irregular oval floating island (not a perfect circle), wavy organic coastline.
+- Thick cliff sides with layered rock strata (orange, tan, brown, grey bands), mossy rock outcrops, hanging roots, green vines with small flowers dripping off the rim.
+- Jagged underside tapering into stalactite-like rock spikes.
+- The Thames runs across the whole island in turquoise-blue water with light waves, and pours off both edges as waterfalls with mist at the bottom. Add 3–4 smaller waterfalls off the rim.
+- 6 small floating islets around it, each with a tiny prop: a red phone box, a street lamp, a pond, a cottage with a red roof, a flower bed. One islet has its own mini waterfall.
+
+LANDMARKS (instantly recognizable, the main focus; no generic houses or apartment blocks)
+- Palace of Westminster with gothic spires along the roof, Victoria Tower with a waving Union Jack, and Big Ben (Elizabeth Tower) with 4 working clock faces and moving hands.
+- London Eye: big white wheel with glass pods, slowly rotating.
+- Tower Bridge: two stone towers, blue walkways, bascules slowly lifting and lowering.
+- The Shard (glossy glass pyramid) and the Gherkin (glossy glass bullet with diagonal stripes) on the skyline.
+- St Paul&#x27;s Cathedral with a dome; Tower of London (White Tower with 4 turrets and curtain walls).
+- Buckingham Palace with the golden Victoria Memorial in front, ringed by red flower beds; Queen&#x27;s Guards in red tunics and black bearskins marching.
+- Trafalgar Square: Nelson&#x27;s Column, 4 lions, 2 fountains, the National Gallery behind.
+- Westminster Bridge with lamps.
+
+PARKS &amp; LIFE
+- Everything else is lush parkland: striped lawns, winding gravel paths, varied trees (big round plane trees, slim poplars, pink blossom trees), colorful flower beds, lamp posts and red phone boxes along the embankments.
+- Hundreds of tiny walking people, red double-decker buses and black cabs driving, river boats on the Thames, seagulls flying.
+- 3 hot-air balloons in Union Jack colors drifting around the island; small white voxel clouds.
+
+LIGHTING &amp; RENDER
+- Sunny late morning: warm low sun with long soft shadows, deep blue gradient sky, bright saturated colors, subtle bloom, ACES tone mapping, ambient occlusion, high-quality antialiasing.
+
+CAMERA &amp; ANIMATION
+- 12-second loop at 30 fps, with motion from the very first frame.
+- Smooth slow orbit around the island (about 50°) with a very light zoom-in. No close-ups, the whole island always in frame.
+- Everything animated: wheel turning, bridge lifting, clock hands, buses, boats, people, waterfalls, balloons, islets gently bobbing.</div>
+<div class="row"><button class="btn primary" data-copy="Create a single self-contained HTML file using three.js that renders an ultra-detailed voxel diorama of LONDON on a floating island in the sky. Super high detail, cinematic quality, saturated colors.
+
+ISLAND
+- Irregular oval floating island (not a perfect circle), wavy organic coastline.
+- Thick cliff sides with layered rock strata (orange, tan, brown, grey bands), mossy rock outcrops, hanging roots, green vines with small flowers dripping off the rim.
+- Jagged underside tapering into stalactite-like rock spikes.
+- The Thames runs across the whole island in turquoise-blue water with light waves, and pours off both edges as waterfalls with mist at the bottom. Add 3–4 smaller waterfalls off the rim.
+- 6 small floating islets around it, each with a tiny prop: a red phone box, a street lamp, a pond, a cottage with a red roof, a flower bed. One islet has its own mini waterfall.
+
+LANDMARKS (instantly recognizable, the main focus; no generic houses or apartment blocks)
+- Palace of Westminster with gothic spires along the roof, Victoria Tower with a waving Union Jack, and Big Ben (Elizabeth Tower) with 4 working clock faces and moving hands.
+- London Eye: big white wheel with glass pods, slowly rotating.
+- Tower Bridge: two stone towers, blue walkways, bascules slowly lifting and lowering.
+- The Shard (glossy glass pyramid) and the Gherkin (glossy glass bullet with diagonal stripes) on the skyline.
+- St Paul&#x27;s Cathedral with a dome; Tower of London (White Tower with 4 turrets and curtain walls).
+- Buckingham Palace with the golden Victoria Memorial in front, ringed by red flower beds; Queen&#x27;s Guards in red tunics and black bearskins marching.
+- Trafalgar Square: Nelson&#x27;s Column, 4 lions, 2 fountains, the National Gallery behind.
+- Westminster Bridge with lamps.
+
+PARKS &amp; LIFE
+- Everything else is lush parkland: striped lawns, winding gravel paths, varied trees (big round plane trees, slim poplars, pink blossom trees), colorful flower beds, lamp posts and red phone boxes along the embankments.
+- Hundreds of tiny walking people, red double-decker buses and black cabs driving, river boats on the Thames, seagulls flying.
+- 3 hot-air balloons in Union Jack colors drifting around the island; small white voxel clouds.
+
+LIGHTING &amp; RENDER
+- Sunny late morning: warm low sun with long soft shadows, deep blue gradient sky, bright saturated colors, subtle bloom, ACES tone mapping, ambient occlusion, high-quality antialiasing.
+
+CAMERA &amp; ANIMATION
+- 12-second loop at 30 fps, with motion from the very first frame.
+- Smooth slow orbit around the island (about 50°) with a very light zoom-in. No close-ups, the whole island always in frame.
+- Everything animated: wheel turning, bridge lifting, clock hands, buses, boats, people, waterfalls, balloons, islets gently bobbing." data-ok="Prompt copied">Copy the prompt</button></div>
+<p class="lead">Prompt by @semichenkko: <a href="https://x.com/semichenkko/status/2120914568549470240">source post</a></p>
+<h2>2. Install GitHub Copilot CLI</h2>
+<ol class="steps"><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
+<h2>3. Run it on each AI</h2>
+<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it. Short on time? Run only GPT 6.2 Astra.</p>
+<div class="cards"><div class="card"><div><b>Claude Opus 5.5</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model claude-opus-5.5 --allow-all-tools --no-ask-user -p &#x27;Create a single self-contained HTML file using three.js that renders an ultra-detailed voxel diorama of LONDON on a floating island in the sky. Super high detail, cinematic quality, saturated colors.
+
+ISLAND
+- Irregular oval floating island (not a perfect circle), wavy organic coastline.
+- Thick cliff sides with layered rock strata (orange, tan, brown, grey bands), mossy rock outcrops, hanging roots, green vines with small flowers dripping off the rim.
+- Jagged underside tapering into stalactite-like rock spikes.
+- The Thames runs across the whole island in turquoise-blue water with light waves, and pours off both edges as waterfalls with mist at the bottom. Add 3–4 smaller waterfalls off the rim.
+- 6 small floating islets around it, each with a tiny prop: a red phone box, a street lamp, a pond, a cottage with a red roof, a flower bed. One islet has its own mini waterfall.
+
+LANDMARKS (instantly recognizable, the main focus; no generic houses or apartment blocks)
+- Palace of Westminster with gothic spires along the roof, Victoria Tower with a waving Union Jack, and Big Ben (Elizabeth Tower) with 4 working clock faces and moving hands.
+- London Eye: big white wheel with glass pods, slowly rotating.
+- Tower Bridge: two stone towers, blue walkways, bascules slowly lifting and lowering.
+- The Shard (glossy glass pyramid) and the Gherkin (glossy glass bullet with diagonal stripes) on the skyline.
+- St Paul&#x27;&quot;&#x27;&quot;&#x27;s Cathedral with a dome; Tower of London (White Tower with 4 turrets and curtain walls).
+- Buckingham Palace with the golden Victoria Memorial in front, ringed by red flower beds; Queen&#x27;&quot;&#x27;&quot;&#x27;s Guards in red tunics and black bearskins marching.
+- Trafalgar Square: Nelson&#x27;&quot;&#x27;&quot;&#x27;s Column, 4 lions, 2 fountains, the National Gallery behind.
+- Westminster Bridge with lamps.
+
+PARKS &amp; LIFE
+- Everything else is lush parkland: striped lawns, winding gravel paths, varied trees (big round plane trees, slim poplars, pink blossom trees), colorful flower beds, lamp posts and red phone boxes along the embankments.
+- Hundreds of tiny walking people, red double-decker buses and black cabs driving, river boats on the Thames, seagulls flying.
+- 3 hot-air balloons in Union Jack colors drifting around the island; small white voxel clouds.
+
+LIGHTING &amp; RENDER
+- Sunny late morning: warm low sun with long soft shadows, deep blue gradient sky, bright saturated colors, subtle bloom, ACES tone mapping, ambient occlusion, high-quality antialiasing.
+
+CAMERA &amp; ANIMATION
+- 12-second loop at 30 fps, with motion from the very first frame.
+- Smooth slow orbit around the island (about 50°) with a very light zoom-in. No close-ups, the whole island always in frame.
+- Everything animated: wheel turning, bridge lifting, clock hands, buses, boats, people, waterfalls, balloons, islets gently bobbing.
+
+Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for Claude Opus 5.5 copied">Copy the command</button></div><div class="card"><div><b>GPT 6.2 Astra</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model gpt-6.2-astra --allow-all-tools --no-ask-user -p &#x27;Create a single self-contained HTML file using three.js that renders an ultra-detailed voxel diorama of LONDON on a floating island in the sky. Super high detail, cinematic quality, saturated colors.
+
+ISLAND
+- Irregular oval floating island (not a perfect circle), wavy organic coastline.
+- Thick cliff sides with layered rock strata (orange, tan, brown, grey bands), mossy rock outcrops, hanging roots, green vines with small flowers dripping off the rim.
+- Jagged underside tapering into stalactite-like rock spikes.
+- The Thames runs across the whole island in turquoise-blue water with light waves, and pours off both edges as waterfalls with mist at the bottom. Add 3–4 smaller waterfalls off the rim.
+- 6 small floating islets around it, each with a tiny prop: a red phone box, a street lamp, a pond, a cottage with a red roof, a flower bed. One islet has its own mini waterfall.
+
+LANDMARKS (instantly recognizable, the main focus; no generic houses or apartment blocks)
+- Palace of Westminster with gothic spires along the roof, Victoria Tower with a waving Union Jack, and Big Ben (Elizabeth Tower) with 4 working clock faces and moving hands.
+- London Eye: big white wheel with glass pods, slowly rotating.
+- Tower Bridge: two stone towers, blue walkways, bascules slowly lifting and lowering.
+- The Shard (glossy glass pyramid) and the Gherkin (glossy glass bullet with diagonal stripes) on the skyline.
+- St Paul&#x27;&quot;&#x27;&quot;&#x27;s Cathedral with a dome; Tower of London (White Tower with 4 turrets and curtain walls).
+- Buckingham Palace with the golden Victoria Memorial in front, ringed by red flower beds; Queen&#x27;&quot;&#x27;&quot;&#x27;s Guards in red tunics and black bearskins marching.
+- Trafalgar Square: Nelson&#x27;&quot;&#x27;&quot;&#x27;s Column, 4 lions, 2 fountains, the National Gallery behind.
+- Westminster Bridge with lamps.
+
+PARKS &amp; LIFE
+- Everything else is lush parkland: striped lawns, winding gravel paths, varied trees (big round plane trees, slim poplars, pink blossom trees), colorful flower beds, lamp posts and red phone boxes along the embankments.
+- Hundreds of tiny walking people, red double-decker buses and black cabs driving, river boats on the Thames, seagulls flying.
+- 3 hot-air balloons in Union Jack colors drifting around the island; small white voxel clouds.
+
+LIGHTING &amp; RENDER
+- Sunny late morning: warm low sun with long soft shadows, deep blue gradient sky, bright saturated colors, subtle bloom, ACES tone mapping, ambient occlusion, high-quality antialiasing.
+
+CAMERA &amp; ANIMATION
+- 12-second loop at 30 fps, with motion from the very first frame.
+- Smooth slow orbit around the island (about 50°) with a very light zoom-in. No close-ups, the whole island always in frame.
+- Everything animated: wheel turning, bridge lifting, clock hands, buses, boats, people, waterfalls, balloons, islets gently bobbing.
+
+Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for GPT 6.2 Astra copied">Copy the command</button></div><div class="card"><div><b>Gemini 4 Neon</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model gemini-4-neon --allow-all-tools --no-ask-user -p &#x27;Create a single self-contained HTML file using three.js that renders an ultra-detailed voxel diorama of LONDON on a floating island in the sky. Super high detail, cinematic quality, saturated colors.
+
+ISLAND
+- Irregular oval floating island (not a perfect circle), wavy organic coastline.
+- Thick cliff sides with layered rock strata (orange, tan, brown, grey bands), mossy rock outcrops, hanging roots, green vines with small flowers dripping off the rim.
+- Jagged underside tapering into stalactite-like rock spikes.
+- The Thames runs across the whole island in turquoise-blue water with light waves, and pours off both edges as waterfalls with mist at the bottom. Add 3–4 smaller waterfalls off the rim.
+- 6 small floating islets around it, each with a tiny prop: a red phone box, a street lamp, a pond, a cottage with a red roof, a flower bed. One islet has its own mini waterfall.
+
+LANDMARKS (instantly recognizable, the main focus; no generic houses or apartment blocks)
+- Palace of Westminster with gothic spires along the roof, Victoria Tower with a waving Union Jack, and Big Ben (Elizabeth Tower) with 4 working clock faces and moving hands.
+- London Eye: big white wheel with glass pods, slowly rotating.
+- Tower Bridge: two stone towers, blue walkways, bascules slowly lifting and lowering.
+- The Shard (glossy glass pyramid) and the Gherkin (glossy glass bullet with diagonal stripes) on the skyline.
+- St Paul&#x27;&quot;&#x27;&quot;&#x27;s Cathedral with a dome; Tower of London (White Tower with 4 turrets and curtain walls).
+- Buckingham Palace with the golden Victoria Memorial in front, ringed by red flower beds; Queen&#x27;&quot;&#x27;&quot;&#x27;s Guards in red tunics and black bearskins marching.
+- Trafalgar Square: Nelson&#x27;&quot;&#x27;&quot;&#x27;s Column, 4 lions, 2 fountains, the National Gallery behind.
+- Westminster Bridge with lamps.
+
+PARKS &amp; LIFE
+- Everything else is lush parkland: striped lawns, winding gravel paths, varied trees (big round plane trees, slim poplars, pink blossom trees), colorful flower beds, lamp posts and red phone boxes along the embankments.
+- Hundreds of tiny walking people, red double-decker buses and black cabs driving, river boats on the Thames, seagulls flying.
+- 3 hot-air balloons in Union Jack colors drifting around the island; small white voxel clouds.
+
+LIGHTING &amp; RENDER
+- Sunny late morning: warm low sun with long soft shadows, deep blue gradient sky, bright saturated colors, subtle bloom, ACES tone mapping, ambient occlusion, high-quality antialiasing.
+
+CAMERA &amp; ANIMATION
+- 12-second loop at 30 fps, with motion from the very first frame.
+- Smooth slow orbit around the island (about 50°) with a very light zoom-in. No close-ups, the whole island always in frame.
+- Everything animated: wheel turning, bridge lifting, clock hands, buses, boats, people, waterfalls, balloons, islets gently bobbing.
+
+Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for Gemini 4 Neon copied">Copy the command</button></div></div>
+<div class="print-only"><p class="lead">In each folder, type: <b>copilot --model MODEL --allow-all-tools --no-ask-user -p</b> followed by the prompt in quotes, where MODEL is claude-opus-5.5, gpt-6.2-astra, gemini-4-neon.</p></div>
+<p class="lead" style="margin-top:10px">We add one short note to the end of the prompt, the same for every AI: &ldquo;Work in the current folder, don&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&rdquo;</p>
+<h2>4. Open the result</h2>
+<p class="lead">Double-click <b>index.html</b> in each folder, then put them side by side.</p>
+<h2>Secret mission</h2>
+<div class="box">Make it yours: change the place, object or style in the prompt to something you know, run it on GPT 6.2 Astra, and put your version next to ours.</div>
+<div class="row"><button class="btn" data-copy="Make it yours: change the place, object or style in the prompt to something you know, run it on GPT 6.2 Astra, and put your version next to ours." data-ok="Secret mission copied">Copy the secret mission</button></div>
+<h2>Or hand this page to your own AI</h2>
+<p class="lead">Copy this page&rsquo;s link, paste it to your AI, and say &ldquo;do every step on this page&rdquo;.</p>
+<div class="row"><button class="btn" data-copy="https://airaptr.github.io/prompt-lab/guide/ep184.html" data-ok="Link copied">Copy this page&rsquo;s link</button></div>
+<div class="row"><a class="btn primary" href="https://airaptr.github.io/prompt-lab/#ep184">Play the three builds</a></div>
+<p class="foot"><a href="https://airaptr.github.io/prompt-lab/">All prompts</a> · <a href="ep184.md">Plain text version for AIs</a> · <a href="https://airaptr.github.io/prompt-lab/api/v1/episodes/ep184.json">Data</a></p>
+</main><div id="toast"></div>
+<script>
+document.addEventListener('click', async function (e) {
+  var b = e.target.closest('[data-copy]'); if (!b) return;
+  var t = b.getAttribute('data-copy');
+  try { await navigator.clipboard.writeText(t); } catch (_) { var a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); }
+  var s = document.getElementById('toast'); s.textContent = b.getAttribute('data-ok'); s.style.opacity = 1; clearTimeout(s.h); s.h = setTimeout(function () { s.style.opacity = 0; }, 1500);
+  try { window.goatcounter && window.goatcounter.count({ path: 'guide-copy/ep184', title: b.getAttribute('data-ok'), event: true }); } catch (_) {}
+});
+</script>
+<script data-goatcounter="https://airaptr.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>
