@@ -15,12 +15,20 @@ a{color:var(--acc)}.row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
 .card b{font-size:17px}.card small{display:block;color:var(--dim)}ol.steps{padding-left:22px;color:var(--dim)}ol.steps li{margin:4px 0}
 table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:600}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
-.foot{margin-top:34px;color:var(--dim);font-size:14px}</style></head>
+.foot{margin-top:34px;color:var(--dim);font-size:14px}.print-only{display:none}
+@media print{:root{--bg:#fff;--ink:#15151c;--dim:#444;--card:#fff;--line:#ccc}body{padding:0}.box{max-height:none;overflow:visible}.row,.card button,#toast{display:none}.print-only{display:block}h2{break-after:avoid}.card{break-inside:avoid}}</style></head>
 <body><main>
 <div class="kicker">Prompt Lab · EP 74 · run it yourself</div>
 <h1>A psychedelic dance video</h1>
 <p class="lead">Same prompt, three AIs, one shot each. Here is how to do it on your own computer.</p>
 <div class="row"><a class="btn primary big" href="https://airaptr.github.io/prompt-lab/#ep74">Play the three builds</a><a class="btn" href="https://youtube.com/shorts/3NeXampTi_Q">Watch the Short</a></div>
+<h2>30-second summary</h2>
+<p>One prompt, a psychedelic dance video, given word for word to 3 AIs, one try each. GPT 6.2 Astra finished first (5m 28s); Claude Opus 5.5 took longest (26m 19s). You can run the same thing yourself in about 5m 28s and compare.</p>
+<h2>What you&rsquo;ll build</h2>
+<p class="lead">Sticker dancers on rainbow waves and rings. One file, <b>index.html</b>, that opens in any browser. Here is what each AI made from the same words:</p>
+<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr><tr><td>Claude Opus 5.5</td><td>26m 19s</td><td>350.39</td><td>Bun-haired dancer, then arms-up dancer on rainbow waves and rings</td></tr><tr><td>GPT 6.2 Astra</td><td>5m 28s</td><td>87.67</td><td>&#x27;ODORI FM&#x27; player: a frog, a star and a cat on pastel rays</td></tr><tr><td>Gemini 4 Neon</td><td>7m 21s</td><td>176.81</td><td>Hard-hat and visor dancers on a color wheel, rings and waves</td></tr></table>
+<h2>What you need</h2>
+<ol class="steps"><li>A computer with a terminal (Mac, Windows or Linux).</li><li>A GitHub account with Copilot; the cheapest run here used 87.67 AI credits (GPT 6.2 Astra).</li><li>About 5m 28s for the fastest AI (GPT 6.2 Astra), up to 26m 19s for the slowest.</li><li>No art, no downloads: everything is drawn by code.</li></ol>
 <h2>1. Copy the prompt</h2>
 <div class="box">Make a psychedelic beat-synced dance piece as ONE self-contained index.html using canvas or WebGL and the Web Audio API. No external files.
 
@@ -46,9 +54,9 @@ Effects, leave breathing room: a white flash only on bar lines, stronger on swit
 Before the click, run the visuals silently on an internal clock so the motion starts within 2 seconds. Check that flashes land on bar lines." data-ok="Prompt copied">Copy the prompt</button></div>
 <p class="lead">Our prompt, idea from @0xEikichi: <a href="https://x.com/0xEikichi/status/2120573758897279031">source post</a></p>
 <h2>2. Install GitHub Copilot CLI</h2>
-<ol class="steps"><li>You need a GitHub account with Copilot.</li><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
+<ol class="steps"><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
 <h2>3. Run it on each AI</h2>
-<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it.</p>
+<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it. Short on time? Run only GPT 6.2 Astra.</p>
 <div class="cards"><div class="card"><div><b>Claude Opus 5.5</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model claude-opus-5.5 --allow-all-tools --no-ask-user -p &#x27;Make a psychedelic beat-synced dance piece as ONE self-contained index.html using canvas or WebGL and the Web Audio API. No external files.
 
 Assets: everything is drawn in code. The music is a synthesized 124 BPM house loop, 32 bars, starting on the first click. Five flat-color cartoon dancers made of simple shapes with thick white sticker outlines, each with its own dance style: a bouncy two-step, arm waves, a spin, a robot, a jump kick. Backgrounds are procedural.
@@ -86,15 +94,16 @@ Effects, leave breathing room: a white flash only on bar lines, stronger on swit
 Before the click, run the visuals silently on an internal clock so the motion starts within 2 seconds. Check that flashes land on bar lines.
 
 Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for Gemini 4 Neon copied">Copy the command</button></div></div>
+<div class="print-only"><p class="lead">In each folder, type: <b>copilot --model MODEL --allow-all-tools --no-ask-user -p</b> followed by the prompt in quotes, where MODEL is claude-opus-5.5, gpt-6.2-astra, gemini-4-neon.</p></div>
 <p class="lead" style="margin-top:10px">We add one short note to the end of the prompt, the same for every AI: &ldquo;Work in the current folder, don&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&rdquo;</p>
 <h2>4. Open the result</h2>
-<p class="lead">Double-click <b>index.html</b> in each folder.</p>
+<p class="lead">Double-click <b>index.html</b> in each folder, then put them side by side.</p>
+<h2>Secret mission</h2>
+<div class="box">Make it yours: change the place, object or style in the prompt to something you know, run it on GPT 6.2 Astra, and put your version next to ours.</div>
+<div class="row"><button class="btn" data-copy="Make it yours: change the place, object or style in the prompt to something you know, run it on GPT 6.2 Astra, and put your version next to ours." data-ok="Secret mission copied">Copy the secret mission</button></div>
 <h2>Or hand this page to your own AI</h2>
 <p class="lead">Copy this page&rsquo;s link, paste it to your AI, and say &ldquo;do every step on this page&rdquo;.</p>
 <div class="row"><button class="btn" data-copy="https://airaptr.github.io/prompt-lab/guide/ep74.html" data-ok="Link copied">Copy this page&rsquo;s link</button></div>
-<h2>What we got</h2>
-<p class="lead">One run each; yours will differ.</p>
-<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr><tr><td>Claude Opus 5.5</td><td>26m 19s</td><td>350.39</td><td>Bun-haired dancer, then arms-up dancer on rainbow waves and rings</td></tr><tr><td>GPT 6.2 Astra</td><td>5m 28s</td><td>87.67</td><td>&#x27;ODORI FM&#x27; player: a frog, a star and a cat on pastel rays</td></tr><tr><td>Gemini 4 Neon</td><td>7m 21s</td><td>176.81</td><td>Hard-hat and visor dancers on a color wheel, rings and waves</td></tr></table>
 <div class="row"><a class="btn primary" href="https://airaptr.github.io/prompt-lab/#ep74">Play the three builds</a></div>
 <p class="foot"><a href="https://airaptr.github.io/prompt-lab/">All prompts</a> · <a href="ep74.md">Plain text version for AIs</a> · <a href="https://airaptr.github.io/prompt-lab/api/v1/episodes/ep74.json">Data</a></p>
 </main><div id="toast"></div>

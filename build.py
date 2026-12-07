@@ -8,7 +8,7 @@ api/v1/episodes/<id>.json, api/v1/builds/index.json, api/v1/episodes.atom, llms.
 Scale: the player reads index.json + one episode record at a time, never the whole list.
 Spec: https://github.com/kody-w/rapp-static-apis (SPEC.md)
 """
-import json, os, datetime
+import json, os, re, datetime
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 NOW = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -52,7 +52,8 @@ a{color:var(--acc)}.row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
 .card b{font-size:17px}.card small{display:block;color:var(--dim)}ol.steps{padding-left:22px;color:var(--dim)}ol.steps li{margin:4px 0}
 table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:600}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
-.foot{margin-top:34px;color:var(--dim);font-size:14px}"""
+.foot{margin-top:34px;color:var(--dim);font-size:14px}.print-only{display:none}
+@media print{:root{--bg:#fff;--ink:#15151c;--dim:#444;--card:#fff;--line:#ccc}body{padding:0}.box{max-height:none;overflow:visible}.row,.card button,#toast{display:none}.print-only{display:block}h2{break-after:avoid}.card{break-inside:avoid}}"""
 
 
 def write_guides(r, m, pages):
@@ -69,6 +70,22 @@ def write_guides(r, m, pages):
         for b in r["builds"])
     rows = "".join(f"<tr><td>{E(b['name'])}</td><td>{E(b.get('time') or '?')}</td><td>{E(str(b.get('credits') or '?'))}</td><td>{E(b.get('look') or '')}</td></tr>"
                    for b in r["builds"])
+    # 2026-12-06 Kody "enemy method": project-page order borrowed from build-it-yourself course sites (summary, what you'll
+    # build, what you need, steps, secret mission). Only this function knows the order; swap it here to change the shape.
+    def secs(t):
+        n = {u: int(v) for v, u in re.findall(r"(\d+)([hms])", t or "")}
+        return n.get("h", 0) * 3600 + n.get("m", 0) * 60 + n.get("s", 0) if n else 10 ** 9
+    def num(c):
+        try: return float(c)
+        except Exception: return 10 ** 9
+    bs = r["builds"]
+    fast = min(bs, key=lambda b: secs(b.get("time"))); slow = max(bs, key=lambda b: secs(b.get("time")) if secs(b.get("time")) < 10 ** 9 else -1)
+    cheap = min(bs, key=lambda b: num(b.get("credits")))
+    summary = (f"One prompt, {r['title'][:1].lower() + r['title'][1:]}, given word for word to {len(bs)} AIs, one try each. "
+               f"{fast['name']} finished first ({fast.get('time') or '?'}); {slow['name']} took longest ({slow.get('time') or '?'}). "
+               f"You can run the same thing yourself in about {fast.get('time') or 'a few minutes'} and compare.")
+    mission = r.get("mission") or ("Make it yours: change the place, object or style in the prompt to something you know, "
+                                   f"run it on {fast['name']}, and put your version next to ours.")
     page = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Run it yourself · EP {r['ep']}</title>
@@ -79,24 +96,32 @@ def write_guides(r, m, pages):
 <h1>{E(r['title'])}</h1>
 <p class="lead">Same prompt, three AIs, one shot each. Here is how to do it on your own computer.</p>
 <div class="row"><a class="btn primary big" href="{E(play)}">Play the three builds</a><a class="btn" href="{E(r.get('short_url') or '#')}">Watch the Short</a></div>
+<h2>30-second summary</h2>
+<p>{E(summary)}</p>
+<h2>What you&rsquo;ll build</h2>
+<p class="lead">{E(r.get('verdict') or r['title'])}. One file, <b>index.html</b>, that opens in any browser. Here is what each AI made from the same words:</p>
+<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr>{rows}</table>
+<h2>What you need</h2>
+<ol class="steps"><li>A computer with a terminal (Mac, Windows or Linux).</li><li>A GitHub account with Copilot; the cheapest run here used {E(str(cheap.get('credits') or '?'))} AI credits ({E(cheap['name'])}).</li><li>About {E(fast.get('time') or '?')} for the fastest AI ({E(fast['name'])}), up to {E(slow.get('time') or '?')} for the slowest.</li><li>No art, no downloads: everything is drawn by code.</li></ol>
 <h2>1. Copy the prompt</h2>
 <div class="box">{E(r['prompt'])}</div>
 <div class="row"><button class="btn primary" data-copy="{E(r['prompt'])}" data-ok="Prompt copied">Copy the prompt</button></div>
 <p class="lead">{E(r['credit'])}: <a href="{E(r['source_url'])}">source post</a></p>
 <h2>2. Install GitHub Copilot CLI</h2>
-<ol class="steps"><li>You need a GitHub account with Copilot.</li><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
+<ol class="steps"><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
 <h2>3. Run it on each AI</h2>
-<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it.</p>
+<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it. Short on time? Run only {E(fast['name'])}.</p>
 <div class="cards">{cards}</div>
+<div class="print-only"><p class="lead">In each folder, type: <b>copilot --model MODEL --allow-all-tools --no-ask-user -p</b> followed by the prompt in quotes, where MODEL is {E(", ".join(b["model"] for b in r["builds"]))}.</p></div>
 <p class="lead" style="margin-top:10px">We add one short note to the end of the prompt, the same for every AI: &ldquo;{E(note)}&rdquo;</p>
 <h2>4. Open the result</h2>
-<p class="lead">Double-click <b>index.html</b> in each folder.</p>
+<p class="lead">Double-click <b>index.html</b> in each folder, then put them side by side.</p>
+<h2>Secret mission</h2>
+<div class="box">{E(mission)}</div>
+<div class="row"><button class="btn" data-copy="{E(mission)}" data-ok="Secret mission copied">Copy the secret mission</button></div>
 <h2>Or hand this page to your own AI</h2>
 <p class="lead">Copy this page&rsquo;s link, paste it to your AI, and say &ldquo;do every step on this page&rdquo;.</p>
 <div class="row"><button class="btn" data-copy="{E(r['guide_page'])}" data-ok="Link copied">Copy this page&rsquo;s link</button></div>
-<h2>What we got</h2>
-<p class="lead">One run each; yours will differ.</p>
-<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr>{rows}</table>
 <div class="row"><a class="btn primary" href="{E(play)}">Play the three builds</a></div>
 <p class="foot"><a href="{pages}/">All prompts</a> · <a href="{r['id']}.md">Plain text version for AIs</a> · <a href="{pages}/api/v1/episodes/{r['id']}.json">Data</a></p>
 </main><div id="toast"></div>

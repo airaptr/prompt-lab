@@ -15,12 +15,20 @@ a{color:var(--acc)}.row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
 .card b{font-size:17px}.card small{display:block;color:var(--dim)}ol.steps{padding-left:22px;color:var(--dim)}ol.steps li{margin:4px 0}
 table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:600}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
-.foot{margin-top:34px;color:var(--dim);font-size:14px}</style></head>
+.foot{margin-top:34px;color:var(--dim);font-size:14px}.print-only{display:none}
+@media print{:root{--bg:#fff;--ink:#15151c;--dim:#444;--card:#fff;--line:#ccc}body{padding:0}.box{max-height:none;overflow:visible}.row,.card button,#toast{display:none}.print-only{display:block}h2{break-after:avoid}.card{break-inside:avoid}}</style></head>
 <body><main>
 <div class="kicker">Prompt Lab · EP 89 · run it yourself</div>
 <h1>A reef lagoon full of sea creatures</h1>
 <p class="lead">Same prompt, three AIs, one shot each. Here is how to do it on your own computer.</p>
 <div class="row"><a class="btn primary big" href="https://airaptr.github.io/prompt-lab/#ep89">Play the three builds</a><a class="btn" href="https://youtube.com/shorts/e_zfe8rM8fo">Watch the Short</a></div>
+<h2>30-second summary</h2>
+<p>One prompt, a reef lagoon full of sea creatures, given word for word to 3 AIs, one try each. GPT 6.2 Astra finished first (9m 13s); Claude Opus 5.5 took longest (37m 35s). You can run the same thing yourself in about 9m 13s and compare.</p>
+<h2>What you&rsquo;ll build</h2>
+<p class="lead">Bright caustics, a whale with an orca, a ring of coral. One file, <b>index.html</b>, that opens in any browser. Here is what each AI made from the same words:</p>
+<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr><tr><td>Claude Opus 5.5</td><td>37m 35s</td><td>578.43</td><td>Rippling turquoise water, a manta and a turtle, seven cards and tool buttons</td></tr><tr><td>GPT 6.2 Astra</td><td>9m 13s</td><td>189.69</td><td>&quot;Pelagic&quot;: a humpback, an orca, dolphins and a turtle, a labeled species deck</td></tr><tr><td>Gemini 4 Neon</td><td>11m 49s</td><td>369.3</td><td>A ring of coral, an orca, sharks and a turtle swimming inside it</td></tr></table>
+<h2>What you need</h2>
+<ol class="steps"><li>A computer with a terminal (Mac, Windows or Linux).</li><li>A GitHub account with Copilot; the cheapest run here used 189.69 AI credits (GPT 6.2 Astra).</li><li>About 9m 13s for the fastest AI (GPT 6.2 Astra), up to 37m 35s for the slowest.</li><li>No art, no downloads: everything is drawn by code.</li></ol>
 <h2>1. Copy the prompt</h2>
 <div class="box">Build a single self-contained HTML file (inline CSS and JS; the only external script is Three.js r128 from https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js) called &quot;Reef Lagoon&quot;: an interactive top-down view of a sunlit Maldives-style lagoon where the user throws sea creatures into the water and watches them swim. Output the complete file, no placeholders, no omitted sections.
 
@@ -94,9 +102,9 @@ AUDIO &amp; UI:
 - Frosted-glass dock with 7 rendered 3D thumbnail cards, Tool buttons (Rain, Whirlpool, Calm, Clear, Sound, Record 30s MP4, Hide UI), and keyboard hotkeys (1-7, R, W, C, M, H)." data-ok="Prompt copied">Copy the prompt</button></div>
 <p class="lead">Prompt by @sristhi_saha: <a href="https://x.com/sristhi_saha/status/2127253607955492966">source post</a></p>
 <h2>2. Install GitHub Copilot CLI</h2>
-<ol class="steps"><li>You need a GitHub account with Copilot.</li><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
+<ol class="steps"><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
 <h2>3. Run it on each AI</h2>
-<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it.</p>
+<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it. Short on time? Run only GPT 6.2 Astra.</p>
 <div class="cards"><div class="card"><div><b>Claude Opus 5.5</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model claude-opus-5.5 --allow-all-tools --no-ask-user -p &#x27;Build a single self-contained HTML file (inline CSS and JS; the only external script is Three.js r128 from https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js) called &quot;Reef Lagoon&quot;: an interactive top-down view of a sunlit Maldives-style lagoon where the user throws sea creatures into the water and watches them swim. Output the complete file, no placeholders, no omitted sections.
 
 CAMERA AND LAYOUT:
@@ -206,15 +214,16 @@ AUDIO &amp; UI:
 - Frosted-glass dock with 7 rendered 3D thumbnail cards, Tool buttons (Rain, Whirlpool, Calm, Clear, Sound, Record 30s MP4, Hide UI), and keyboard hotkeys (1-7, R, W, C, M, H).
 
 Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for Gemini 4 Neon copied">Copy the command</button></div></div>
+<div class="print-only"><p class="lead">In each folder, type: <b>copilot --model MODEL --allow-all-tools --no-ask-user -p</b> followed by the prompt in quotes, where MODEL is claude-opus-5.5, gpt-6.2-astra, gemini-4-neon.</p></div>
 <p class="lead" style="margin-top:10px">We add one short note to the end of the prompt, the same for every AI: &ldquo;Work in the current folder, don&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&rdquo;</p>
 <h2>4. Open the result</h2>
-<p class="lead">Double-click <b>index.html</b> in each folder.</p>
+<p class="lead">Double-click <b>index.html</b> in each folder, then put them side by side.</p>
+<h2>Secret mission</h2>
+<div class="box">Make it yours: change the place, object or style in the prompt to something you know, run it on GPT 6.2 Astra, and put your version next to ours.</div>
+<div class="row"><button class="btn" data-copy="Make it yours: change the place, object or style in the prompt to something you know, run it on GPT 6.2 Astra, and put your version next to ours." data-ok="Secret mission copied">Copy the secret mission</button></div>
 <h2>Or hand this page to your own AI</h2>
 <p class="lead">Copy this page&rsquo;s link, paste it to your AI, and say &ldquo;do every step on this page&rdquo;.</p>
 <div class="row"><button class="btn" data-copy="https://airaptr.github.io/prompt-lab/guide/ep89.html" data-ok="Link copied">Copy this page&rsquo;s link</button></div>
-<h2>What we got</h2>
-<p class="lead">One run each; yours will differ.</p>
-<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr><tr><td>Claude Opus 5.5</td><td>37m 35s</td><td>578.43</td><td>Rippling turquoise water, a manta and a turtle, seven cards and tool buttons</td></tr><tr><td>GPT 6.2 Astra</td><td>9m 13s</td><td>189.69</td><td>&quot;Pelagic&quot;: a humpback, an orca, dolphins and a turtle, a labeled species deck</td></tr><tr><td>Gemini 4 Neon</td><td>11m 49s</td><td>369.3</td><td>A ring of coral, an orca, sharks and a turtle swimming inside it</td></tr></table>
 <div class="row"><a class="btn primary" href="https://airaptr.github.io/prompt-lab/#ep89">Play the three builds</a></div>
 <p class="foot"><a href="https://airaptr.github.io/prompt-lab/">All prompts</a> · <a href="ep89.md">Plain text version for AIs</a> · <a href="https://airaptr.github.io/prompt-lab/api/v1/episodes/ep89.json">Data</a></p>
 </main><div id="toast"></div>

@@ -15,12 +15,20 @@ a{color:var(--acc)}.row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
 .card b{font-size:17px}.card small{display:block;color:var(--dim)}ol.steps{padding-left:22px;color:var(--dim)}ol.steps li{margin:4px 0}
 table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:600}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
-.foot{margin-top:34px;color:var(--dim);font-size:14px}</style></head>
+.foot{margin-top:34px;color:var(--dim);font-size:14px}.print-only{display:none}
+@media print{:root{--bg:#fff;--ink:#15151c;--dim:#444;--card:#fff;--line:#ccc}body{padding:0}.box{max-height:none;overflow:visible}.row,.card button,#toast{display:none}.print-only{display:block}h2{break-after:avoid}.card{break-inside:avoid}}</style></head>
 <body><main>
 <div class="kicker">Prompt Lab · EP 53 · run it yourself</div>
 <h1>A car engine, explained in 3D</h1>
 <p class="lead">Same prompt, three AIs, one shot each. Here is how to do it on your own computer.</p>
 <div class="row"><a class="btn primary big" href="https://airaptr.github.io/prompt-lab/#ep53">Play the three builds</a><a class="btn" href="https://youtube.com/shorts/6I4-tzIW4VQ">Watch the Short</a></div>
+<h2>30-second summary</h2>
+<p>One prompt, a car engine, explained in 3D, given word for word to 3 AIs, one try each. GPT 6.2 Astra finished first (16m 52s); Claude Opus 5.5 took longest (56m 18s). You can run the same thing yourself in about 16m 52s and compare.</p>
+<h2>What you&rsquo;ll build</h2>
+<p class="lead">Same engine, three very different dashboards. One file, <b>index.html</b>, that opens in any browser. Here is what each AI made from the same words:</p>
+<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr><tr><td>Claude Opus 5.5</td><td>56m 18s</td><td>679.76</td><td>Big cutaway engine with 14 numbered balloons and coloured gas, no side panels</td></tr><tr><td>GPT 6.2 Astra</td><td>16m 52s</td><td>215.24</td><td>Engine plate with stroke card, tachometer and P-V loop beside it</td></tr><tr><td>Gemini 4 Neon</td><td>23m 20s</td><td>229.77</td><td>Full dashboard: small engine, tachometer, P-V loop and a firing chart</td></tr></table>
+<h2>What you need</h2>
+<ol class="steps"><li>A computer with a terminal (Mac, Windows or Linux).</li><li>A GitHub account with Copilot; the cheapest run here used 215.24 AI credits (GPT 6.2 Astra).</li><li>About 16m 52s for the fastest AI (GPT 6.2 Astra), up to 56m 18s for the slowest.</li><li>No art, no downloads: everything is drawn by code.</li></ol>
 <h2>1. Copy the prompt</h2>
 <div class="box">Build a single-page interactive 3D explainer called &quot;How a car engine turns fuel into motion&quot; with three.js (vanilla JS, no framework, no build step).
 
@@ -54,9 +62,9 @@ It must work on desktop and phone.
 Bonus: a script that records a silent 60 fps 1080p walkthrough video of the page with a visible cursor clicking through the controls. Then add an engine sound generated in code from the recorded rpm, so the pitch follows the tachometer." data-ok="Prompt copied">Copy the prompt</button></div>
 <p class="lead">Prompt by @exploraX_: <a href="https://x.com/exploraX_/status/2125210946209558620">source post</a></p>
 <h2>2. Install GitHub Copilot CLI</h2>
-<ol class="steps"><li>You need a GitHub account with Copilot.</li><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
+<ol class="steps"><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
 <h2>3. Run it on each AI</h2>
-<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it.</p>
+<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it. Short on time? Run only GPT 6.2 Astra.</p>
 <div class="cards"><div class="card"><div><b>Claude Opus 5.5</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model claude-opus-5.5 --allow-all-tools --no-ask-user -p &#x27;Build a single-page interactive 3D explainer called &quot;How a car engine turns fuel into motion&quot; with three.js (vanilla JS, no framework, no build step).
 
 The engine: a cutaway inline-4, four-stroke petrol engine with crankshaft, connecting rods, pistons, two camshafts, valves with springs, spark plugs, timing belt, intake manifold with throttle, exhaust manifold, flywheel, and a dashed see-through casing. One crank angle drives everything with real slider-crank motion, firing order 1-3-4-2, cams at half crank speed, and valves opening on their lobes. Show the gas in each cylinder coloured by stroke (blue intake, ochre compression, red power, grey exhaust), a spark flash just before top dead centre, flow particles, and exhaust pipes that glow red as they heat up.
@@ -106,15 +114,16 @@ It must work on desktop and phone.
 Bonus: a script that records a silent 60 fps 1080p walkthrough video of the page with a visible cursor clicking through the controls. Then add an engine sound generated in code from the recorded rpm, so the pitch follows the tachometer.
 
 Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for Gemini 4 Neon copied">Copy the command</button></div></div>
+<div class="print-only"><p class="lead">In each folder, type: <b>copilot --model MODEL --allow-all-tools --no-ask-user -p</b> followed by the prompt in quotes, where MODEL is claude-opus-5.5, gpt-6.2-astra, gemini-4-neon.</p></div>
 <p class="lead" style="margin-top:10px">We add one short note to the end of the prompt, the same for every AI: &ldquo;Work in the current folder, don&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&rdquo;</p>
 <h2>4. Open the result</h2>
-<p class="lead">Double-click <b>index.html</b> in each folder.</p>
+<p class="lead">Double-click <b>index.html</b> in each folder, then put them side by side.</p>
+<h2>Secret mission</h2>
+<div class="box">Make it yours: change the place, object or style in the prompt to something you know, run it on GPT 6.2 Astra, and put your version next to ours.</div>
+<div class="row"><button class="btn" data-copy="Make it yours: change the place, object or style in the prompt to something you know, run it on GPT 6.2 Astra, and put your version next to ours." data-ok="Secret mission copied">Copy the secret mission</button></div>
 <h2>Or hand this page to your own AI</h2>
 <p class="lead">Copy this page&rsquo;s link, paste it to your AI, and say &ldquo;do every step on this page&rdquo;.</p>
 <div class="row"><button class="btn" data-copy="https://airaptr.github.io/prompt-lab/guide/ep53.html" data-ok="Link copied">Copy this page&rsquo;s link</button></div>
-<h2>What we got</h2>
-<p class="lead">One run each; yours will differ.</p>
-<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr><tr><td>Claude Opus 5.5</td><td>56m 18s</td><td>679.76</td><td>Big cutaway engine with 14 numbered balloons and coloured gas, no side panels</td></tr><tr><td>GPT 6.2 Astra</td><td>16m 52s</td><td>215.24</td><td>Engine plate with stroke card, tachometer and P-V loop beside it</td></tr><tr><td>Gemini 4 Neon</td><td>23m 20s</td><td>229.77</td><td>Full dashboard: small engine, tachometer, P-V loop and a firing chart</td></tr></table>
 <div class="row"><a class="btn primary" href="https://airaptr.github.io/prompt-lab/#ep53">Play the three builds</a></div>
 <p class="foot"><a href="https://airaptr.github.io/prompt-lab/">All prompts</a> · <a href="ep53.md">Plain text version for AIs</a> · <a href="https://airaptr.github.io/prompt-lab/api/v1/episodes/ep53.json">Data</a></p>
 </main><div id="toast"></div>

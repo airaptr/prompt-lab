@@ -15,12 +15,20 @@ a{color:var(--acc)}.row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
 .card b{font-size:17px}.card small{display:block;color:var(--dim)}ol.steps{padding-left:22px;color:var(--dim)}ol.steps li{margin:4px 0}
 table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:600}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
-.foot{margin-top:34px;color:var(--dim);font-size:14px}</style></head>
+.foot{margin-top:34px;color:var(--dim);font-size:14px}.print-only{display:none}
+@media print{:root{--bg:#fff;--ink:#15151c;--dim:#444;--card:#fff;--line:#ccc}body{padding:0}.box{max-height:none;overflow:visible}.row,.card button,#toast{display:none}.print-only{display:block}h2{break-after:avoid}.card{break-inside:avoid}}</style></head>
 <body><main>
 <div class="kicker">Prompt Lab · EP 59 · run it yourself</div>
 <h1>A pixel-art gunship at dusk</h1>
 <p class="lead">Same prompt, three AIs, one shot each. Here is how to do it on your own computer.</p>
 <div class="row"><a class="btn primary big" href="https://airaptr.github.io/prompt-lab/#ep59">Play the three builds</a><a class="btn" href="https://youtube.com/shorts/PpBP5PZa4HA">Watch the Short</a></div>
+<h2>30-second summary</h2>
+<p>One prompt, a pixel-art gunship at dusk, given word for word to 3 AIs, one try each. Gemini 4 Neon finished first (17m 21s); Claude Opus 5.5 took longest (1h 2m 39s). You can run the same thing yourself in about 17m 21s and compare.</p>
+<h2>What you&rsquo;ll build</h2>
+<p class="lead">Only Neon took off; two waited at the title. One file, <b>index.html</b>, that opens in any browser. Here is what each AI made from the same words:</p>
+<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr><tr><td>Claude Opus 5.5</td><td>1h 2m 39s</td><td>891.99</td><td>Title card over a dithered harbour city, waiting for a click</td></tr><tr><td>GPT 6.2 Astra</td><td>18m 9s</td><td>347.11</td><td>Sun, tower, gunship and pier on a &#x27;Take Flight&#x27; title screen</td></tr><tr><td>Gemini 4 Neon</td><td>17m 21s</td><td>362.09</td><td>Gunship flying low over the bay past lit towers and peaks</td></tr></table>
+<h2>What you need</h2>
+<ol class="steps"><li>A computer with a terminal (Mac, Windows or Linux).</li><li>A GitHub account with Copilot; the cheapest run here used 347.11 AI credits (GPT 6.2 Astra).</li><li>About 17m 21s for the fastest AI (Gemini 4 Neon), up to 1h 2m 39s for the slowest.</li><li>No art, no downloads: everything is drawn by code.</li></ol>
 <h2>1. Copy the prompt</h2>
 <div class="box">Build &quot;Dusk Rotor&quot;: a pixel-art gunship helicopter flying toy that runs in the browser as one self-contained HTML file. No libraries and no image assets: raw WebGL2 for the world, Canvas 2D for the cockpit, everything drawn by code. Google Fonts are the only external resource (a pixel display face for the title, a monospace face for hints). This should feel like a polished indie game demo, not a tech test, so spend your effort on how it looks and how it feels to fly.
 
@@ -110,9 +118,9 @@ QUALITY BAR
 - Before you call it done, run it in a headless browser, screenshot all three views plus a rocket strike, and fix whatever looks wrong. Simulate ten minutes of random low flying and confirm the helicopter never ends up inside a building and nothing throws errors." data-ok="Prompt copied">Copy the prompt</button></div>
 <p class="lead">Prompt by @vib3coded (Vib3Coded): <a href="https://x.com/vib3coded/status/2122640890309050820">source post</a></p>
 <h2>2. Install GitHub Copilot CLI</h2>
-<ol class="steps"><li>You need a GitHub account with Copilot.</li><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
+<ol class="steps"><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
 <h2>3. Run it on each AI</h2>
-<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it.</p>
+<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it. Short on time? Run only Gemini 4 Neon.</p>
 <div class="cards"><div class="card"><div><b>Claude Opus 5.5</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model claude-opus-5.5 --allow-all-tools --no-ask-user -p &#x27;Build &quot;Dusk Rotor&quot;: a pixel-art gunship helicopter flying toy that runs in the browser as one self-contained HTML file. No libraries and no image assets: raw WebGL2 for the world, Canvas 2D for the cockpit, everything drawn by code. Google Fonts are the only external resource (a pixel display face for the title, a monospace face for hints). This should feel like a polished indie game demo, not a tech test, so spend your effort on how it looks and how it feels to fly.
 
 LOOK
@@ -246,15 +254,16 @@ QUALITY BAR
 - Before you call it done, run it in a headless browser, screenshot all three views plus a rocket strike, and fix whatever looks wrong. Simulate ten minutes of random low flying and confirm the helicopter never ends up inside a building and nothing throws errors.
 
 Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for Gemini 4 Neon copied">Copy the command</button></div></div>
+<div class="print-only"><p class="lead">In each folder, type: <b>copilot --model MODEL --allow-all-tools --no-ask-user -p</b> followed by the prompt in quotes, where MODEL is claude-opus-5.5, gpt-6.2-astra, gemini-4-neon.</p></div>
 <p class="lead" style="margin-top:10px">We add one short note to the end of the prompt, the same for every AI: &ldquo;Work in the current folder, don&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&rdquo;</p>
 <h2>4. Open the result</h2>
-<p class="lead">Double-click <b>index.html</b> in each folder.</p>
+<p class="lead">Double-click <b>index.html</b> in each folder, then put them side by side.</p>
+<h2>Secret mission</h2>
+<div class="box">Make it yours: change the place, object or style in the prompt to something you know, run it on Gemini 4 Neon, and put your version next to ours.</div>
+<div class="row"><button class="btn" data-copy="Make it yours: change the place, object or style in the prompt to something you know, run it on Gemini 4 Neon, and put your version next to ours." data-ok="Secret mission copied">Copy the secret mission</button></div>
 <h2>Or hand this page to your own AI</h2>
 <p class="lead">Copy this page&rsquo;s link, paste it to your AI, and say &ldquo;do every step on this page&rdquo;.</p>
 <div class="row"><button class="btn" data-copy="https://airaptr.github.io/prompt-lab/guide/ep59.html" data-ok="Link copied">Copy this page&rsquo;s link</button></div>
-<h2>What we got</h2>
-<p class="lead">One run each; yours will differ.</p>
-<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr><tr><td>Claude Opus 5.5</td><td>1h 2m 39s</td><td>891.99</td><td>Title card over a dithered harbour city, waiting for a click</td></tr><tr><td>GPT 6.2 Astra</td><td>18m 9s</td><td>347.11</td><td>Sun, tower, gunship and pier on a &#x27;Take Flight&#x27; title screen</td></tr><tr><td>Gemini 4 Neon</td><td>17m 21s</td><td>362.09</td><td>Gunship flying low over the bay past lit towers and peaks</td></tr></table>
 <div class="row"><a class="btn primary" href="https://airaptr.github.io/prompt-lab/#ep59">Play the three builds</a></div>
 <p class="foot"><a href="https://airaptr.github.io/prompt-lab/">All prompts</a> · <a href="ep59.md">Plain text version for AIs</a> · <a href="https://airaptr.github.io/prompt-lab/api/v1/episodes/ep59.json">Data</a></p>
 </main><div id="toast"></div>
