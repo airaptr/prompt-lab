@@ -1,8 +1,44 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-08T00:00:00Z",
- "count": 147,
+ "count": 149,
  "episodes": [
+  {
+   "fastest_s": 190,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/149",
+   "added": "2026-12-08T00:00:00Z",
+   "id": "ep224",
+   "ep": 224,
+   "title": "A steam train in the snow",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep224.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep224",
+   "short_url": "https://youtube.com/shorts/neMZl5-Y9PE"
+  },
+  {
+   "fastest_s": 181,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/148",
+   "added": "2026-12-08T00:00:00Z",
+   "id": "ep223",
+   "ep": 223,
+   "title": "A ring space station",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep223.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep223",
+   "short_url": "https://youtube.com/shorts/pm7KWObHyuA"
+  },
   {
    "fastest_s": 195,
    "fastest_model": "gpt-6.2-astra",
