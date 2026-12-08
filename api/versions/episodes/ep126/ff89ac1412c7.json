@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep126",
+ "ep": 126,
+ "slug": "glass-elevator",
+ "title": "A glass elevator at dusk",
+ "hook_title": "a brass-and-glass elevator ride at dusk, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: Rebuild the app called Twilight Tower. What the whole original app does: Twilight Tower is a one-page 3D mood piece. You ride a brass-and-glass observation elevator from floor 60 down to floor 1, and the ride takes about five minutes. The title screen reads \"Glass Elevator\" and has an ENTER THE CAR button. Clicking the button or the backdrop starts the audio and fades into the cabin. The cabin has a damask carpet, brass rails, curved glass windows and a control panel with a glowing hold button. Outside, a shader city skyline in three parallax layers streams upward. Its windows flicker, and blinking aircraft lights drift across the sky. Over the ride the sky shifts from dusk to night and stars appear. The on-screen display shows a large amber floor counter, the clock (DUSK 18:42 to NIGHT 19:20), the speed (0.6 m/s) and a status: DESCENDING, DOORS OPEN or ARRIVED. Short text banners appear at key moments. Controls: - Drag the mouse to look around, within limits. - Press SPACE while moving to pause the descent for 4 seconds. A \"HOLD ENGAGED\" label appears, a ding plays and the panel button glows. The ride has two stops: - At floor 17 the car slows with a rising tone, then a ding and door hiss play. The doors open for about 4 seconds onto a marble lobby with columns and a chandelier, then the ride continues. - At floor 1 a three-note chime plays and the doors stay open onto a rooftop garden with string lights and a welcome arch. Each passing floor plays a ding. All audio is generated in the browser: a 90 BPM lo-fi bossa nova loop plus elevator hum, air-vent noise and vinyl crackle. Nothing is saved, and there is no restart except reloading the page.",
+ "credit": "Prompt by localFirstTools",
+ "author": "localFirstTools",
+ "source_url": "https://kody-w.github.io/localFirstTools/glass-elevator.html",
+ "short_url": "https://youtube.com/shorts/s3omZjyIvIc",
+ "video_id": "s3omZjyIvIc",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep126.html",
+ "verdict": "Neon shows the floor number in amber",
+ "added": "2026-12-03T00:00:00Z",
+ "vote_number": 79,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/79",
+ "seq": 84,
+ "link": "https://airaptr.github.io/prompt-lab/#ep126",
+ "prev": "ep125",
+ "next": "ep127",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep126.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep126.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "10m 59s",
+   "credits": "195.09",
+   "look": "Curved brass rails framing a pink dusk skyline",
+   "bytes": 48768,
+   "remote_assets": [
+    "https://unpkg.com/three@0.170.0/build/three.module.js",
+    "https://unpkg.com/three@0.170.0/examples/jsm/"
+   ],
+   "sha8": "cd8d273d3e38",
+   "sha256": "cd8d273d3e387f1887332da1954417115ba27a305dd169e75f2b97ebcc2a2180",
+   "path": "versions/ep126/claude-opus-5.5/cd8d273d3e38.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep126/claude-opus-5.5/cd8d273d3e38.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep126/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "9m 24s",
+   "credits": "140.41",
+   "look": "Framed dusk skyline over water with a floor, time, speed and status bar below",
+   "bytes": 32373,
+   "remote_assets": [],
+   "sha8": "c6f99a3904c5",
+   "sha256": "c6f99a3904c5c70b2417fa7909897cbf8bd8f4020f975bd3103e930b4bf0279e",
+   "path": "versions/ep126/gpt-6.2-astra/c6f99a3904c5.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep126/gpt-6.2-astra/c6f99a3904c5.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep126/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "7m 32s",
+   "credits": "165.49",
+   "look": "Brass cabin among lit towers, amber floor counter and a panel with a hold button",
+   "bytes": 78661,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.146.0/build/three.min.js"
+   ],
+   "sha8": "7fd323b6e316",
+   "sha256": "7fd323b6e3164eec7539bc79e08deecaab353332c328ff8b1a79b5313f0a987e",
+   "path": "versions/ep126/gemini-4-neon/7fd323b6e316.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep126/gemini-4-neon/7fd323b6e316.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep126/gemini-4-neon"
+  }
+ ]
+}

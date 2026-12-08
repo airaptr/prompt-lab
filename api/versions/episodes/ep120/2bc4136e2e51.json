@@ -1,0 +1,78 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep120",
+ "ep": 120,
+ "slug": "apex-driving",
+ "title": "A browser driving simulator",
+ "hook_title": "a browser driving simulator that drives itself, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A AAA-grade browser driving simulator: Pacejka tire physics, weight transfer, dynamic sky, PBR car paint, post-processing, synthesized engine audio, telemetry HUD, gamepad + keyboard.",
+ "credit": "Prompt by localFirstTools",
+ "author": "localFirstTools",
+ "source_url": "https://kody-w.github.io/localFirstTools/apex-driving-simulator.html",
+ "short_url": "https://youtube.com/shorts/12ZzxJHDMEk",
+ "video_id": "12ZzxJHDMEk",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep120.html",
+ "verdict": "Three cars on the road under three different skies",
+ "added": "2026-12-03T00:00:00Z",
+ "vote_number": 75,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/75",
+ "seq": 79,
+ "link": "https://airaptr.github.io/prompt-lab/#ep120",
+ "prev": "ep119",
+ "next": "ep122",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep120.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep120.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "19m 20s",
+   "credits": "368.6",
+   "look": "Red car on a curbed track, lap map, tire loads and a speed dial",
+   "bytes": 80116,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "b2d971ce9872",
+   "sha256": "b2d971ce9872f7749cabfc3212888aa358d936cc91647761c6a97e69dad2faa1",
+   "path": "versions/ep120/claude-opus-5.5/b2d971ce9872.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep120/claude-opus-5.5/b2d971ce9872.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep120/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "11m 15s",
+   "credits": "196.1",
+   "look": "Red GT-R on a moonlit highway, streetlights and a North Ridge sign",
+   "bytes": 32916,
+   "remote_assets": [],
+   "sha8": "97cab1207ede",
+   "sha256": "97cab1207edeccf312a31e70b623c7bf7fe78a5e4c62bcdaf4cf2cc9a296fccf",
+   "path": "versions/ep120/gpt-6.2-astra/97cab1207ede.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep120/gpt-6.2-astra/97cab1207ede.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep120/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "10m 27s",
+   "credits": "295.57",
+   "look": "Red car on a curbed track at sunset, tire loads in kN",
+   "bytes": 93492,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+   ],
+   "sha8": "aa941e546db8",
+   "sha256": "aa941e546db82af575ba7a4ebb6f1a022cbe1daed3c7d5e905c2e77c02fa260e",
+   "path": "versions/ep120/gemini-4-neon/aa941e546db8.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep120/gemini-4-neon/aa941e546db8.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep120/gemini-4-neon"
+  }
+ ]
+}

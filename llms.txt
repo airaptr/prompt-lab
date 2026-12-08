@@ -9,7 +9,7 @@ fetch it, check its sha256, then open or inject it (iframe srcdoc/blob), never i
 
 ## Start here
 - https://airaptr.github.io/prompt-lab/api/v1/index.json: where to start, counts and every endpoint.
-- https://airaptr.github.io/prompt-lab/api/v1/search.json: one line per prompt (103), newest first. Find the right one here.
+- https://airaptr.github.io/prompt-lab/api/v1/search.json: one line per prompt (131), newest first. Find the right one here.
 - https://airaptr.github.io/prompt-lab/api/v1/episodes/<id>.json: everything about one prompt: text, credit, source post, the Short, the step-by-step guide, prev/next, and its builds (model, time, credits, sha256, raw url).
 - https://airaptr.github.io/prompt-lab/api/v1/builds/index.json: every build file with sha256 and its commit-pinned raw URL.
 - https://airaptr.github.io/prompt-lab/api/v1/stats.json: per prompt: upvotes (thumbs-up on its GitHub Discussion, vote_url) and YouTube views, harvested hourly.
@@ -24,7 +24,23 @@ fetch it, check its sha256, then open or inject it (iframe srcdoc/blob), never i
 
 ## Prompts
 
+- ep210: A tower defense that plays itself (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep210.json
+- ep209: A self-playing base mission (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep209.json
+- ep208: A tiny 3D world (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep208.json
+- ep206: A see-through V12 engine (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep206.json
+- ep205: A rainy neon alley (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep205.json
+- ep204: A Christmas village with a sleigh (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep204.json
+- ep202: A sled race in a snow globe (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep202.json
+- ep200: A music box city (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep200.json
+- ep199: A 3D electronics lab (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep199.json
+- ep198: A subway under a city block (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep198.json
+- ep197: A koi pond (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep197.json
+- ep196: A wobbly jelly squid (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep196.json
+- ep195: A spring train station diorama (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep195.json
+- ep194: A voxel ship in a bottle (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep194.json
+- ep193: A frozen Earth pulled to Jupiter (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep193.json
 - ep192: A pool with floating flowers (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep192.json
+- ep190: A rooftop infinity pool (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep190.json
 - ep189: A beat-synced vertical edit (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep189.json
 - ep187: A black hole shader (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep187.json
 - ep185: An AI agent explainer in 3D (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep185.json
@@ -35,23 +51,35 @@ fetch it, check its sha256, then open or inject it (iframe srcdoc/blob), never i
 - ep180: A mech race on a train roof (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep180.json
 - ep179: A fishing boat with gulls (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep179.json
 - ep176: A tiny dino road crossing (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep176.json
+- ep166: Ants and a watermelon (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep166.json
 - ep163: A jelly koi pond (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep163.json
+- ep162: A 3D fantasy town (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep162.json
 - ep161: A piano-roll music composer (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep161.json
+- ep160: A music studio in the browser (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep160.json
+- ep158: Glowing vacuum tubes (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep158.json
 - ep155: An underwater world (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep155.json
 - ep153: A pocket civilization game (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep153.json
+- ep151: A spaceship canyon race (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep151.json
+- ep150: A retro game console, rebuilt (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep150.json
+- ep149: An ant farm underground (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep149.json
 - ep148: A robot book factory (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep148.json
 - ep144: Gummy worms in 3D (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep144.json
 - ep143: A spiral galaxy of particles (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep143.json
+- ep142: An infinite recursive art zoom (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep142.json
+- ep141: A color picker app (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep141.json
 - ep140: A 3D atlas of viruses (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep140.json
 - ep139: A Game of Life run by a neural net (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep139.json
 - ep130: A whole game under 13 kB (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep130.json
+- ep127: A superhero RPG city (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep127.json
 - ep126: A glass elevator at dusk (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep126.json
 - ep125: A hub of portals (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep125.json
+- ep124: A 3D AI companion orb (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep124.json
 - ep123: A fireplace you can leave on (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep123.json
 - ep122: A T-Rex in an empty museum (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep122.json
 - ep120: A browser driving simulator (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep120.json
 - ep119: A sunrise to breathe with (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep119.json
 - ep117: An empty Gothic cathedral (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep117.json
+- ep116: A whole DAW in one file (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep116.json
 - ep115: A positioning blueprint tool (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep115.json
 - ep114: Leviathan: Omniverse (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep114.json
 - ep113: Six species of digital life (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep113.json

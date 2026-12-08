@@ -1,0 +1,78 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep150",
+ "ep": 150,
+ "slug": "game-console",
+ "title": "A retro game console, rebuilt",
+ "hook_title": "a retro game console in the browser, rebuilt from one prompt, four AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: Rebuild the app called ECS 3D Console. What the whole original app does: ECS 3D Console is a single-page retro game console that runs games in the browser using Three.js. It has two screens. Launcher: shows a library of game \"cartridges\" as cards, each with a drawn preview, a 2D/3D badge, genre, description, version and difficulty. Tabs filter the list to All, 3D or 2D games. Clicking a card opens a detail panel showing type, genre, difficulty, version and a list of controls. From there you can press Play, or Export JSON to download the cartridge's info (metadata, controls and HUD fields). The Import button opens a file dialog for a .json cartridge, but importing does nothing yet and only closes the dialog. Game screen: has an Eject button, the game title, a live FPS and object counter, Pause (button or P), Restart, and Escape to exit. A HUD shows the game's stats. There are pause and game-over overlays, with Resume/Play Again and Exit. Games: - **Cosmic Drift:** fly a ship with pitch, roll and yaw. Lasers split asteroids. Boost drains a meter. - **Neon Racer:** a three-lane tunnel runner. Accelerate, brake and jump to dodge blocks and collect orbs. - **Cube Arena:** WASD movement, mouse aiming, click to fire, dash, and endless waves of enemy cubes. - **Stellar Orbit:** gravity puzzles with planets and targets across four looping layouts. Launching by click is listed but not built. - **Voxel Defense:** enemies walk a path and cost lives at the base. Towers and gold exist, but placing towers is not built. R rotates the camera. - **Asteroid Blaster (2D):** classic thrust-and-shoot asteroids with 3 lives. Nothing is saved. There are no high scores and no local storage.",
+ "credit": "Prompt by localFirstTools",
+ "author": "localFirstTools",
+ "source_url": "https://kody-w.github.io/localFirstTools/apps/games/ecs-console-3d.html",
+ "short_url": "https://youtube.com/shorts/BbddegUVG40",
+ "video_id": "BbddegUVG40",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep150.html",
+ "verdict": "Three launchers, one ship on autopilot",
+ "added": "2026-12-08T00:00:00Z",
+ "vote_number": 110,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/110",
+ "seq": 95,
+ "link": "https://airaptr.github.io/prompt-lab/#ep150",
+ "prev": "ep149",
+ "next": "ep151",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep150.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep150.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "14m 53s",
+   "credits": "288.54",
+   "look": "Launcher with animated previews on cards; no game names in view",
+   "bytes": 76263,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"
+   ],
+   "sha8": "fc72887b4288",
+   "sha256": "fc72887b428828d62589d85caea836dbd29a21d881b7a64306802ad3b4e80e73",
+   "path": "versions/ep150/claude-opus-5.5/fc72887b4288.html",
+   "commit": "2b2f44b6eeb966c9086a812613d90e73019ff7d8",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2b2f44b6eeb966c9086a812613d90e73019ff7d8/versions/ep150/claude-opus-5.5/fc72887b4288.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep150/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "7m 19s",
+   "credits": "143.88",
+   "look": "Cosmic Drift on autopilot: orange ship firing, FPS and object count",
+   "bytes": 43834,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"
+   ],
+   "sha8": "a6e89008a427",
+   "sha256": "a6e89008a42706469b2cabe1ab1a192351f4afd3880d08a1d94e8d13f6d57c72",
+   "path": "versions/ep150/gpt-6.2-astra/a6e89008a427.html",
+   "commit": "2b2f44b6eeb966c9086a812613d90e73019ff7d8",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2b2f44b6eeb966c9086a812613d90e73019ff7d8/versions/ep150/gpt-6.2-astra/a6e89008a427.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep150/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "7m 43s",
+   "credits": "156.29",
+   "look": "Launcher cards for Cosmic Drift and Neon Racer with moving previews",
+   "bytes": 120207,
+   "remote_assets": [
+    "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+   ],
+   "sha8": "c9f17b22ae60",
+   "sha256": "c9f17b22ae60c7bfae0286ebb55c0d1b61f87c95404203494d6604627568f60d",
+   "path": "versions/ep150/gemini-4-neon/c9f17b22ae60.html",
+   "commit": "2b2f44b6eeb966c9086a812613d90e73019ff7d8",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2b2f44b6eeb966c9086a812613d90e73019ff7d8/versions/ep150/gemini-4-neon/c9f17b22ae60.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep150/gemini-4-neon"
+  }
+ ]
+}

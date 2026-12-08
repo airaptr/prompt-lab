@@ -1,0 +1,78 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep200",
+ "ep": 200,
+ "slug": "music-box-city",
+ "title": "A music box city",
+ "hook_title": "a city wrapped around a music box, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A living city is wrapped around a turning music box cylinder. Every tower physically plucks a steel tooth as it passes, playing an original waltz, and the whole song is synthesized in pure code with no audio files. The author links prompt and source on GitHub, not as text in the post.",
+ "credit": "Our prompt, idea from @RezAIT00",
+ "author": "@RezAIT00",
+ "source_url": "https://x.com/RezAIT00/status/2129648692613234759",
+ "short_url": "https://youtube.com/shorts/D2ATW4b62oI",
+ "video_id": "D2ATW4b62oI",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep200.html",
+ "verdict": "A city on a drum and a steel comb in all three",
+ "added": "2026-12-08T00:00:00Z",
+ "vote_number": 124,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/124",
+ "seq": 124,
+ "link": "https://airaptr.github.io/prompt-lab/#ep200",
+ "prev": "ep199",
+ "next": "ep202",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep200.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep200.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "8m 48s",
+   "credits": "143.22",
+   "look": "Pink dusk, drum packed with lit blocks, comb above, Brasswick Waltz",
+   "bytes": 26379,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "921db6e89f16",
+   "sha256": "921db6e89f161cc844d344fc3e3b0541cb5988acf625391910846597b98042ff",
+   "path": "versions/ep200/claude-opus-5.5/921db6e89f16.html",
+   "commit": "2b2f44b6eeb966c9086a812613d90e73019ff7d8",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2b2f44b6eeb966c9086a812613d90e73019ff7d8/versions/ep200/claude-opus-5.5/921db6e89f16.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep200/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "7m 54s",
+   "credits": "138.38",
+   "look": "Cream page, brass drum with red and teal roofed houses, comb below",
+   "bytes": 19316,
+   "remote_assets": [],
+   "sha8": "a726d49949a0",
+   "sha256": "a726d49949a019e6d32c880bcb8c1cb2b084375d678e5a664176c89d88d1b219",
+   "path": "versions/ep200/gpt-6.2-astra/a726d49949a0.html",
+   "commit": "2b2f44b6eeb966c9086a812613d90e73019ff7d8",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2b2f44b6eeb966c9086a812613d90e73019ff7d8/versions/ep200/gpt-6.2-astra/a726d49949a0.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep200/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "11m 20s",
+   "credits": "283.13",
+   "look": "Dark scene, copper drum with small lit blocks, blue comb, Valse Mécanique",
+   "bytes": 64795,
+   "remote_assets": [
+    "https://unpkg.com/three@0.169.0/build/three.module.js",
+    "https://unpkg.com/three@0.169.0/examples/jsm/"
+   ],
+   "sha8": "c071a2134ac3",
+   "sha256": "c071a2134ac3ee393d162396ae35920e810c875e0a51abefe4db4b6d8e83e730",
+   "path": "versions/ep200/gemini-4-neon/c071a2134ac3.html",
+   "commit": "2b2f44b6eeb966c9086a812613d90e73019ff7d8",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2b2f44b6eeb966c9086a812613d90e73019ff7d8/versions/ep200/gemini-4-neon/c071a2134ac3.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep200/gemini-4-neon"
+  }
+ ]
+}

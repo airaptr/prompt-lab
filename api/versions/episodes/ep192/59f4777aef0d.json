@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep192",
+ "ep": 192,
+ "slug": "flower-pool",
+ "title": "A pool with floating flowers",
+ "hook_title": "a swimming pool with floating flowers, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A side-by-side 3D swimming pool scene: light ripples move across the pool tiles under the water and flowers float and react with physics on the surface. MiniMax M4 (1.85 dollars) on top against Sonnet 5.5 (8.77 dollars) below; no prompt text was found in the thread.",
+ "credit": "Our prompt, idea from @vib3coded",
+ "author": "@vib3coded",
+ "source_url": "https://x.com/vib3coded/status/2128422037442212064",
+ "short_url": "https://youtube.com/shorts/YJ0sYVYeRXQ",
+ "video_id": "YJ0sYVYeRXQ",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep192.html",
+ "verdict": "Opus and Astra show two pools; Neon shows one bright pool",
+ "added": "2026-12-07T00:00:00Z",
+ "vote_number": 103,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/103",
+ "seq": 116,
+ "link": "https://airaptr.github.io/prompt-lab/#ep192",
+ "prev": "ep190",
+ "next": "ep193",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep192.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep192.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "5m 11s",
+   "credits": "102.53",
+   "look": "Two pools stacked: pink lotuses above, lotuses and lily pads below",
+   "bytes": 25614,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "b2e4c30c9b68",
+   "sha256": "b2e4c30c9b68de6471dac67538efa2af78fca0719ea334049f90791c89d1aa05",
+   "path": "versions/ep192/claude-opus-5.5/b2e4c30c9b68.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep192/claude-opus-5.5/b2e4c30c9b68.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep192/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "3m 26s",
+   "credits": "99.97",
+   "look": "'Pool studies' page: two small pools with lilies and deck chairs",
+   "bytes": 19577,
+   "remote_assets": [],
+   "sha8": "429f8947c10c",
+   "sha256": "429f8947c10c9bb3957a2c849608e833268df43f076016f6b74177e3d7328394",
+   "path": "versions/ep192/gpt-6.2-astra/429f8947c10c.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep192/gpt-6.2-astra/429f8947c10c.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep192/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "6m 17s",
+   "credits": "147.34",
+   "look": "One pool, bright light on blue tiles, red, orange and white flowers",
+   "bytes": 52850,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "20c0b1f4d982",
+   "sha256": "20c0b1f4d98252b80f1c3537df17a6db20ee3505651fff1081c05cce3586e14b",
+   "path": "versions/ep192/gemini-4-neon/20c0b1f4d982.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep192/gemini-4-neon/20c0b1f4d982.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep192/gemini-4-neon"
+  }
+ ]
+}

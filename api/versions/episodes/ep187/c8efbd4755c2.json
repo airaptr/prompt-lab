@@ -1,0 +1,76 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep187",
+ "ep": 187,
+ "slug": "black-hole-shader",
+ "title": "A black hole shader",
+ "hook_title": "a real-time black hole simulation from one prompt, three AIs",
+ "prompt": "Build a real-time black hole simulation in a single HTML file using Three.js and a custom shader.",
+ "credit": "Prompt by @rezkhere",
+ "author": "@rezkhere",
+ "source_url": "https://x.com/rezkhere/status/2120800180413071806",
+ "short_url": "https://youtube.com/shorts/Mu0KDb46Rq4",
+ "video_id": "Mu0KDb46Rq4",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep187.html",
+ "verdict": "A black disk ringed by a glowing disk in all three",
+ "added": "2026-12-07T00:00:00Z",
+ "vote_number": 101,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/101",
+ "seq": 113,
+ "link": "https://airaptr.github.io/prompt-lab/#ep187",
+ "prev": "ep185",
+ "next": "ep189",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep187.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep187.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "2m 34s",
+   "credits": "61.57",
+   "look": "White ringed disk around a black hole, slider panel at left",
+   "bytes": 15414,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "6b32d9b0128e",
+   "sha256": "6b32d9b0128ef7956dd9c0aa81c59c7b365cd22c00f7966cdde0f484e8ce104b",
+   "path": "versions/ep187/claude-opus-5.5/6b32d9b0128e.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep187/claude-opus-5.5/6b32d9b0128e.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep187/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "3m 17s",
+   "credits": "93.28",
+   "look": "Orange disk around Sagittarius A*, playback bar below",
+   "bytes": 686060,
+   "remote_assets": [],
+   "sha8": "046bed962d4e",
+   "sha256": "046bed962d4edfe48d9dea254f52d58297953e694fbccf7648865cc52eea337a",
+   "path": "versions/ep187/gpt-6.2-astra/046bed962d4e.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep187/gpt-6.2-astra/046bed962d4e.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep187/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "4m 37s",
+   "credits": "126.14",
+   "look": "Grey-white swirl around a black hole, preset buttons at right",
+   "bytes": 46123,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "6bac8de80556",
+   "sha256": "6bac8de80556400d22cf023205540bb41b0d6a56e642453e9f80e8e0547d88a7",
+   "path": "versions/ep187/gemini-4-neon/6bac8de80556.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep187/gemini-4-neon/6bac8de80556.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep187/gemini-4-neon"
+  }
+ ]
+}
