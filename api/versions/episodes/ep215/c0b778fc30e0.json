@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep215",
+ "ep": 215,
+ "slug": "sagrada-light",
+ "title": "Morning light in the Sagrada Família",
+ "hook_title": "the Sagrada Família nave at 9 a.m., three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A live in-browser 3D interior of the Sagrada Família at 9 a.m., built with MiniMax M4. The east windows pour blue and green light down the nave, beams land on the pews, and as the hour moves on the colour climbs the columns. No video or pre-render; it runs in the page.",
+ "credit": "Our prompt, idea from @0xagentera",
+ "author": "@0xagentera",
+ "source_url": "https://x.com/0xagentera/status/2129235328997429248",
+ "short_url": "https://youtube.com/shorts/01oRIpw-A3I",
+ "video_id": "01oRIpw-A3I",
+ "guide": null,
+ "verdict": "Three naves with ticking clocks and blue-green glass",
+ "added": "2026-12-08T00:00:00Z",
+ "vote_number": 139,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/139",
+ "seq": 140,
+ "link": "https://airaptr.github.io/prompt-lab/#ep215",
+ "prev": "ep214",
+ "next": "ep216",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep215.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep215.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "12m 4s",
+   "credits": "203.53",
+   "look": "Misty nave, blue beams through tall windows, clock from 9:06",
+   "bytes": 26198,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "8b07ea7abe2b",
+   "sha256": "8b07ea7abe2b6e7b62aa1cc8ff2be5e480f3ca55a1198d5b1b612114171a3050",
+   "path": "versions/ep215/claude-opus-5.5/8b07ea7abe2b.html",
+   "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2d45f3bab98438a9dbfb7350f8e34f917d8aec54/versions/ep215/claude-opus-5.5/8b07ea7abe2b.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep215/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "6m 16s",
+   "credits": "88.99",
+   "look": "Branching columns, rose window, coloured light on the pews",
+   "bytes": 16622,
+   "remote_assets": [],
+   "sha8": "9e776f94c04c",
+   "sha256": "9e776f94c04c62a65b9e0032247fdc2f52cc2dc22fec8e99ae86e80b6506c5b9",
+   "path": "versions/ep215/gpt-6.2-astra/9e776f94c04c.html",
+   "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2d45f3bab98438a9dbfb7350f8e34f917d8aec54/versions/ep215/gpt-6.2-astra/9e776f94c04c.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep215/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "7m 48s",
+   "credits": "440.23",
+   "look": "Green glass on the columns, clock runs 9:16 to 9:57",
+   "bytes": 55339,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.module.js"
+   ],
+   "sha8": "7b117cb7f1f4",
+   "sha256": "7b117cb7f1f48ba6cf7682549b1d6a32fa2d36f58f34ead3054fa8c4541cb748",
+   "path": "versions/ep215/gemini-4-neon/7b117cb7f1f4.html",
+   "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2d45f3bab98438a9dbfb7350f8e34f917d8aec54/versions/ep215/gemini-4-neon/7b117cb7f1f4.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep215/gemini-4-neon"
+  }
+ ]
+}
