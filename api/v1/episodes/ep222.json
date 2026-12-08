@@ -1,0 +1,76 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep222",
+ "ep": 222,
+ "slug": "desert-caravan",
+ "title": "A desert caravan",
+ "hook_title": "a camel caravan at sunset from one prompt, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: a camel caravan crossing tall desert dunes at sunset, long shadows, wind lifting sand off the crests, stars beginning to appear, the camera tracking beside them.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://youtube.com/shorts/ksTnccIjulg",
+ "video_id": "ksTnccIjulg",
+ "guide": null,
+ "verdict": "Camels in a line across the dunes in all three",
+ "added": "2026-12-08T00:00:00Z",
+ "vote_number": 147,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/147",
+ "seq": 147,
+ "link": "https://airaptr.github.io/prompt-lab/#ep222",
+ "prev": "ep221",
+ "next": null,
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep222.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep222.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "13m 8s",
+   "credits": "217.52",
+   "look": "Dark camels with riders and crates, purple-pink sky",
+   "bytes": 27203,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "d1ce7c907278",
+   "sha256": "d1ce7c9072789ecd57d2e8d9b807f1a8ca41ce7d64c20dee1c82199e6d2b97d6",
+   "path": "versions/ep222/claude-opus-5.5/d1ce7c907278.html",
+   "commit": "c23e5e90fdcbcbe5f126b116bd978b72ad7c1977",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/c23e5e90fdcbcbe5f126b116bd978b72ad7c1977/versions/ep222/claude-opus-5.5/d1ce7c907278.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep222/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "3m 15s",
+   "credits": "77.93",
+   "look": "Pixel-art camels on a rope, big striped sun",
+   "bytes": 13246,
+   "remote_assets": [],
+   "sha8": "f48ae21e6c48",
+   "sha256": "f48ae21e6c48d597f7941ebec3bea88d2285a820c1a8c424f1434dd24d8988e2",
+   "path": "versions/ep222/gpt-6.2-astra/f48ae21e6c48.html",
+   "commit": "c23e5e90fdcbcbe5f126b116bd978b72ad7c1977",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/c23e5e90fdcbcbe5f126b116bd978b72ad7c1977/versions/ep222/gpt-6.2-astra/f48ae21e6c48.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep222/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "9m 31s",
+   "credits": "325.09",
+   "look": "Dark camels on a dune ridge, orange sky",
+   "bytes": 58586,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "10bc6c116d36",
+   "sha256": "10bc6c116d36a8607ff148443642b912816b13c15b019371b05d4b53d9a04f41",
+   "path": "versions/ep222/gemini-4-neon/10bc6c116d36.html",
+   "commit": "c23e5e90fdcbcbe5f126b116bd978b72ad7c1977",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/c23e5e90fdcbcbe5f126b116bd978b72ad7c1977/versions/ep222/gemini-4-neon/10bc6c116d36.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep222/gemini-4-neon"
+  }
+ ]
+}
