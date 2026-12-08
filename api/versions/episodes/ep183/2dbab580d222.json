@@ -1,0 +1,78 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep183",
+ "ep": 183,
+ "slug": "hollywood-island",
+ "title": "Hollywood on a floating island",
+ "hook_title": "Hollywood as a voxel island in the sky, one prompt, three AIs",
+ "prompt": "Create a single self-contained HTML file using three.js: an ultra-detailed voxel diorama of HOLLYWOOD on a floating island in the sky. Premium, cinematic, soft filmic look, no harsh contrast.\n\n- Island: irregular oval shape, layered rock strata cliffs, mossy outcrops, hanging vines with flowers, jagged underside. Turquoise Pacific at the front edge pouring off as soft particle waterfalls with mist. 6 small bobbing islets with palm trees.\n- Landmarks:\n  - the HOLLYWOOD sign: thick cream-white letters on a golden-green hill, warm uplights, no support posts;\n  - Griffith Observatory with copper-green domes;\n  - Hollywood Boulevard with Walk of Fame stars, tall feathery palms and street lamps;\n  - Chinese Theatre with red carpet and sweeping searchlights;\n  - Capitol Records tower;\n  - an art-deco movie palace with a pink-and-cyan neon sign, and a studio water tower;\n  - Hollywood Bowl;\n  - a Beverly Hills villa with a pool;\n  - beach with striped umbrellas, and a pier with a big Ferris wheel.\n- Life: vintage pastel convertibles, people walking, jacaranda trees, a blimp, a plane towing a banner, seagulls.\n- Light: pink-peach sunset sky fading to violet, pink clouds, warm low sun with long soft shadows, soft pink mist behind the hill, subtle bloom, ACES tone mapping, ambient occlusion, high-quality antialiasing.\n- Camera: 12-second loop at 30 fps, motion from the first frame, slow ~45° orbit at a low angle with a very light zoom-in, the whole island always in frame.\n- Animate everything: Ferris wheel, searchlights, neon, cars, people, blimp, plane, waterfalls, mist, islets.",
+ "credit": "Prompt by @semichenkko",
+ "author": "@semichenkko",
+ "source_url": "https://x.com/semichenkko/status/2121262555259691027",
+ "short_url": "https://youtube.com/shorts/_SrkETjj_F0",
+ "video_id": "_SrkETjj_F0",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep183.html",
+ "verdict": "Three islands with a Ferris wheel",
+ "added": "2026-12-07T00:00:00Z",
+ "vote_number": 98,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/98",
+ "seq": 114,
+ "link": "https://airaptr.github.io/prompt-lab/#ep183",
+ "prev": "ep182",
+ "next": "ep184",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep183.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep183.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "33m 0s",
+   "credits": "558.3",
+   "look": "Pink island, Ferris wheel, searchlights, white particle falls",
+   "bytes": 62911,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "9c14f4ce0fc1",
+   "sha256": "9c14f4ce0fc17115125017c9332f8aae2f30e1a00283911e1ef31054e687447d",
+   "path": "versions/ep183/claude-opus-5.5/9c14f4ce0fc1.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep183/claude-opus-5.5/9c14f4ce0fc1.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep183/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "6m 57s",
+   "credits": "135.75",
+   "look": "Green domes, water tower, Ferris wheel, blimp, banner plane",
+   "bytes": 697460,
+   "remote_assets": [],
+   "sha8": "cc87a5933a9d",
+   "sha256": "cc87a5933a9df439b6c16b0d7a50a5c7c8d871145975de6cce16d5894d17c795",
+   "path": "versions/ep183/gpt-6.2-astra/cc87a5933a9d.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep183/gpt-6.2-astra/cc87a5933a9d.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep183/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "9m 41s",
+   "credits": "141.13",
+   "look": "Pale haze, faded HOLLYWOOD letters, Ferris wheel, blue sea",
+   "bytes": 74994,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+   ],
+   "sha8": "5d59af1e6655",
+   "sha256": "5d59af1e66557e0d73a6e7ff8082ee19117cd1592ce2e000c4668d927ff619eb",
+   "path": "versions/ep183/gemini-4-neon/5d59af1e6655.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep183/gemini-4-neon/5d59af1e6655.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep183/gemini-4-neon"
+  }
+ ]
+}

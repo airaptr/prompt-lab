@@ -1,0 +1,78 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep91",
+ "ep": 91,
+ "slug": "nanobot-swarm",
+ "title": "A glowing nanobot swarm",
+ "hook_title": "a swarm of glowing nanobots morphing through shapes, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; the only external script is three.js from a CDN) showing a swarm of about one million tiny glowing nanobots simulated on the GPU. The swarm holds a recognizable 3D shape, then morphs to the next one in a wave: bots peel away from one side of the old shape first, fly along smooth curved paths, and settle into their slots in the new shape. Cycle by itself through five shapes (a human hand, a whale, a rocket, a DNA double helix, a sphere), holding each about 3 seconds, with no input needed. Use instanced or point rendering and keep it at 60 frames per second on a laptop. Dark background, soft bloom-like glow, a slowly orbiting camera, and a small label naming the current shape.",
+ "credit": "Our prompt, idea from @chrisjdimarco",
+ "author": "@chrisjdimarco",
+ "source_url": "https://x.com/chrisjdimarco/status/2120752985949057215",
+ "short_url": "https://youtube.com/shorts/DldW1qmTe4I",
+ "video_id": "DldW1qmTe4I",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep91.html",
+ "verdict": "Astra: clear hand, whale, helix and sphere in dots",
+ "added": "2026-11-30T00:00:00Z",
+ "vote_number": 52,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/52",
+ "seq": 56,
+ "link": "https://airaptr.github.io/prompt-lab/#ep91",
+ "prev": "ep90",
+ "next": "ep93",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep91.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep91.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "5m 29s",
+   "credits": "105.42",
+   "look": "Blue glowing hand, then a round body with fins in a gold dust cloud",
+   "bytes": 21486,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "a9f38c45dc0e",
+   "sha256": "a9f38c45dc0e186de3ae6e6de8f92ec2003122d8ff4522c564124d9fe06bf0f0",
+   "path": "versions/ep91/claude-opus-5.5/a9f38c45dc0e.html",
+   "commit": "521f96f19192c48b062072aa616493b7004440cf",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/521f96f19192c48b062072aa616493b7004440cf/versions/ep91/claude-opus-5.5/a9f38c45dc0e.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep91/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "5m 10s",
+   "credits": "101.02",
+   "look": "Teal dotted hand, a striped whale with fins, then a helix",
+   "bytes": 12992,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.min.js"
+   ],
+   "sha8": "d9f8f4b6de5e",
+   "sha256": "d9f8f4b6de5ebd0baa4714fb466af5ff5c6e99aea11279b18486793a28eaef3d",
+   "path": "versions/ep91/gpt-6.2-astra/d9f8f4b6de5e.html",
+   "commit": "521f96f19192c48b062072aa616493b7004440cf",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/521f96f19192c48b062072aa616493b7004440cf/versions/ep91/gpt-6.2-astra/d9f8f4b6de5e.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep91/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "5m 11s",
+   "credits": "97.64",
+   "look": "Hand dissolving into dust, a blue body with fins, a flaming rocket",
+   "bytes": 45047,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"
+   ],
+   "sha8": "183a2fe86114",
+   "sha256": "183a2fe86114447aee27073d0b36ebb1d0decaba54e2e74c60fd044690060833",
+   "path": "versions/ep91/gemini-4-neon/183a2fe86114.html",
+   "commit": "521f96f19192c48b062072aa616493b7004440cf",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/521f96f19192c48b062072aa616493b7004440cf/versions/ep91/gemini-4-neon/183a2fe86114.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep91/gemini-4-neon"
+  }
+ ]
+}

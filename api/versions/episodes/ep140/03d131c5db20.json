@@ -1,0 +1,80 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep140",
+ "ep": 140,
+ "slug": "virus-atlas",
+ "title": "A 3D atlas of viruses",
+ "hook_title": "a field-guide atlas of viruses cut open in 3D, four AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A web page styled like an illustrated scientific field guide (off-white paper, drafting grid, brick-red accents) with three.js cutaway models of ten viruses such as SARS-CoV-2, Ebola, rabies and rotavirus. You drag to orbit, toggle cutaway and labels, and tap numbered callouts that highlight a part and explain it, with an illness and symptoms tab per virus. The author's shared prompt leans on their own skill and the finished site as reference, so it is not a clean one-shot prompt.",
+ "credit": "Our prompt, idea from @exploraX_",
+ "author": "@exploraX_",
+ "source_url": "https://x.com/exploraX_/status/2126237466911027700",
+ "short_url": "https://youtube.com/shorts/YOYn1LZzsG8",
+ "video_id": "YOYn1LZzsG8",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep140.html",
+ "verdict": "Four field guides with cut-open models",
+ "added": "2026-12-03T00:00:00Z",
+ "vote_number": 82,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/82",
+ "seq": 89,
+ "link": "https://airaptr.github.io/prompt-lab/#ep140",
+ "prev": "ep139",
+ "next": "ep141",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep140.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep140.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "17m 23s",
+   "credits": "334.97",
+   "look": "Cut-open SARS-CoV-2 plate; callouts step through envelope to E protein",
+   "bytes": 67274,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "f0e9f13502b8",
+   "sha256": "f0e9f13502b8dd534a5602501652d23a022974299c17a36051bc247ffa0d61d6",
+   "path": "versions/ep140/claude-opus-5.5/f0e9f13502b8.html",
+   "commit": "8eccc1412e1e7e05ad67788d16c245e32a8f71f5",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/8eccc1412e1e7e05ad67788d16c245e32a8f71f5/versions/ep140/claude-opus-5.5/f0e9f13502b8.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep140/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "7m 10s",
+   "credits": "143.8",
+   "look": "Virion Atlas: half-cut sphere, gold coils inside, ten-virus index",
+   "bytes": 702357,
+   "remote_assets": [],
+   "sha8": "8bd06d4257dd",
+   "sha256": "8bd06d4257dde65c85c08fdf63384675402f65b29e3e02131aab5bf292fe0c55",
+   "path": "versions/ep140/gpt-6.2-astra/8bd06d4257dd.html",
+   "commit": "8eccc1412e1e7e05ad67788d16c245e32a8f71f5",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/8eccc1412e1e7e05ad67788d16c245e32a8f71f5/versions/ep140/gpt-6.2-astra/8bd06d4257dd.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep140/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "8m 46s",
+   "credits": "223.81",
+   "look": "Spiked SARS-CoV-2 sphere, then the tour turns to Ebola",
+   "bytes": 127699,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js",
+    "https://fonts.googleapis.com",
+    "https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600&display=swap",
+    "https://fonts.gstatic.com"
+   ],
+   "sha8": "8210f3000e49",
+   "sha256": "8210f3000e496d0ac782a69da09c12c5643c42cede04d69f123a5f61cd73c4f1",
+   "path": "versions/ep140/gemini-4-neon/8210f3000e49.html",
+   "commit": "8eccc1412e1e7e05ad67788d16c245e32a8f71f5",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/8eccc1412e1e7e05ad67788d16c245e32a8f71f5/versions/ep140/gemini-4-neon/8210f3000e49.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep140/gemini-4-neon"
+  }
+ ]
+}

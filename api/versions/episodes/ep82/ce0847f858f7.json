@@ -1,0 +1,79 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep82",
+ "ep": 82,
+ "slug": "firefly-lighthouse",
+ "title": "A robot relights its lighthouse",
+ "hook_title": "a robot relights its lighthouse with fireflies, three AIs",
+ "prompt": "Make a looping 3D animated music piece as ONE self-contained index.html using three.js from a CDN and the Web Audio API. No external files. The music is synthesized in code: a gentle 90 BPM lullaby in A minor that lifts to C major, with a verse, a chorus and a quiet bridge, about 60 seconds, starting on the first click.\n\nHero: Pip, a small round lighthouse-keeper robot, 1.2 units tall, body #F2C14E with a teal glass eye #2EC4B6, no arms, a single wheel. It acts with lean, squash, blinks and eye shape only, and holds objects by balancing them on its head.\n\nStory: the core is a robot whose lighthouse lamp has gone out, so it gathers fireflies in a glass jar to light it again. The payoff is the lamp blazing back on and sweeping its beam across a sea full of small boats finding their way home.\n\nVerse: cool blue night, Pip rolls along the cliff, lamp dark. Chorus: fireflies swirl to the beat and Pip catches them in the jar. Bridge: the only quiet part, Pip alone at the top of the stairs. Final chorus: the lamp ignites, warm gold floods the scene. End on a held shot: one slow blink, then a look to the lens, and the last frame matches the first so it loops.\n\nDirection: cuts land on downbeats or section changes, driven by one event-time table, so a retime is one edit. Every frame is a pure function of time. Motivated light only, warm against cool; the palette shifts from cool night to warm gold. No overlay text, captions or titles of any kind. Before the first click, show the first frame as a strong still with a small play button. The first 12 seconds must already show the fireflies swirling.",
+ "credit": "Our prompt, idea from @kloss_xyz",
+ "author": "@kloss_xyz",
+ "source_url": "https://x.com/kloss_xyz/status/2120065790003032150",
+ "short_url": "https://youtube.com/shorts/gb-Qm-4xVNI",
+ "video_id": "gb-Qm-4xVNI",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep82.html",
+ "verdict": "Same robot, same jar, three lighthouses",
+ "added": "2026-11-30T00:00:00Z",
+ "vote_number": 49,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/49",
+ "seq": 50,
+ "link": "https://airaptr.github.io/prompt-lab/#ep82",
+ "prev": "ep80",
+ "next": "ep84",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep82.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep82.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "17m 43s",
+   "credits": "326.99",
+   "look": "Fireflies over a dark tower, then a glowing jar on Pip and a beam",
+   "bytes": 54927,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "https://unpkg.com/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "954c1d9be107",
+   "sha256": "954c1d9be1072107f1299feb09a1880e8b2df60b6921bb6907766b36f66cd889",
+   "path": "versions/ep82/claude-opus-5.5/954c1d9be107.html",
+   "commit": "dfa851e24313e3a8b4148b3960f52c9bd5863b80",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/dfa851e24313e3a8b4148b3960f52c9bd5863b80/versions/ep82/claude-opus-5.5/954c1d9be107.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep82/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "8m 38s",
+   "credits": "122.22",
+   "look": "Cartoon cliff, big teal eye, beam sweeping over little red boats",
+   "bytes": 23939,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.min.js"
+   ],
+   "sha8": "fcf037cd7206",
+   "sha256": "fcf037cd7206734cef3cfb3acb52ddd2170522706b20f9fbac37e15710161dfb",
+   "path": "versions/ep82/gpt-6.2-astra/fcf037cd7206.html",
+   "commit": "dfa851e24313e3a8b4148b3960f52c9bd5863b80",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/dfa851e24313e3a8b4148b3960f52c9bd5863b80/versions/ep82/gpt-6.2-astra/fcf037cd7206.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep82/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "11m 53s",
+   "credits": "163.45",
+   "look": "Golden firefly bokeh at the tower base, lamp room blazing with rays",
+   "bytes": 82348,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+   ],
+   "sha8": "47a8fa67859a",
+   "sha256": "47a8fa67859af5b5022186a86da988f40cc128f59c8018bf1d0ce65383b42c15",
+   "path": "versions/ep82/gemini-4-neon/47a8fa67859a.html",
+   "commit": "dfa851e24313e3a8b4148b3960f52c9bd5863b80",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/dfa851e24313e3a8b4148b3960f52c9bd5863b80/versions/ep82/gemini-4-neon/47a8fa67859a.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep82/gemini-4-neon"
+  }
+ ]
+}

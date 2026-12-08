@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run it yourself · EP 171</title>
+<meta name="description" content="Step by step: run the Prompt Lab EP 171 prompt (A spacecraft above Earth) on three AI models yourself.">
+<link rel="alternate" type="text/markdown" href="ep171.md"><style>:root{--bg:#07070d;--ink:#f4f4f8;--dim:rgba(244,244,248,.68);--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.14);--hot:#ff3d6e;--acc:#4de1ff}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f7f7fb;--ink:#15151c;--dim:rgba(21,21,28,.68);--card:#fff;--line:rgba(0,0,0,.12)}}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,'Segoe UI',system-ui,sans-serif;padding:24px 16px 60px}
+main{max-width:760px;margin:0 auto}h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:6px 0 8px}h2{font-size:21px;margin:34px 0 10px}
+.kicker{color:var(--dim);font-size:14px;letter-spacing:.08em;text-transform:uppercase}.lead{color:var(--dim)}
+a{color:var(--acc)}.row{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.btn{display:inline-block;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:11px 18px;font:inherit;font-size:15px;cursor:pointer;text-decoration:none}
+.btn.primary{background:var(--hot);border-color:var(--hot);color:#fff;font-weight:700}.btn.big{font-size:17px;padding:13px 22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;white-space:pre-wrap;max-height:320px;overflow:auto;font-size:15.5px}
+.cards{display:grid;gap:10px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.card b{font-size:17px}.card small{display:block;color:var(--dim)}ol.steps{padding-left:22px;color:var(--dim)}ol.steps li{margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:600}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;opacity:0;transition:opacity .2s}
+.foot{margin-top:34px;color:var(--dim);font-size:14px}.print-only{display:none}
+@media print{:root{--bg:#fff;--ink:#15151c;--dim:#444;--card:#fff;--line:#ccc}body{padding:0}.box{max-height:none;overflow:visible}.row,.card button,#toast{display:none}.print-only{display:block}h2{break-after:avoid}.card{break-inside:avoid}}</style></head>
+<body><main>
+<div class="kicker">Prompt Lab · EP 171 · run it yourself</div>
+<h1>A spacecraft above Earth</h1>
+<p class="lead">Same prompt, three AIs, one shot each. Here is how to do it on your own computer.</p>
+<div class="row"><a class="btn primary big" href="https://airaptr.github.io/prompt-lab/#ep171">Play the three builds</a><a class="btn" href="https://www.youtube.com/@ai_raptr_prompt_lab/shorts">Watch the Short</a></div>
+<h2>30-second summary</h2>
+<p>One prompt, a spacecraft above Earth, given word for word to 3 AIs, one try each. GPT 6.2 Astra finished first (13m 18s); Claude Opus 5.5 took longest (2h 8m 13s). You can run the same thing yourself in about 13m 18s and compare.</p>
+<h2>What you&rsquo;ll build</h2>
+<p class="lead">Three ringed ships with blue engine plumes. One file, <b>index.html</b>, that opens in any browser. Here is what each AI made from the same words:</p>
+<table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr><tr><td>Claude Opus 5.5</td><td>2h 8m 13s</td><td>1685.16</td><td>Pale ship with a big ring, gold tanks and blue plumes over a dim blue Earth</td></tr><tr><td>GPT 6.2 Astra</td><td>13m 18s</td><td>267.85</td><td>&#x27;Meridian IX&#x27;: ringed ship, gold tanks, blue solar wings, camera buttons</td></tr><tr><td>Gemini 4 Neon</td><td>19m 44s</td><td>353.08</td><td>White ringed ship with an orange stripe, gold tanks and a hazy blue Earth</td></tr></table>
+<h2>What you need</h2>
+<ol class="steps"><li>A computer with a terminal (Mac, Windows or Linux).</li><li>A GitHub account with Copilot; the cheapest run here used 267.85 AI credits (GPT 6.2 Astra).</li><li>About 13m 18s for the fastest AI (GPT 6.2 Astra), up to 2h 8m 13s for the slowest.</li><li>No art, no downloads: everything is drawn by code.</li></ol>
+<h2>1. Copy the prompt</h2>
+<div class="box">Build an interactive real-time 3D scene as ONE self-contained HTML file: a large
+interplanetary spacecraft in low Earth orbit. I want the highest visual quality
+you can achieve, and the space environment must be as beautiful as the ship
+itself, so that I can admire the horizon, not only the model.
+
+HARD CONSTRAINTS
+- A single .html file with inline CSS and JavaScript. No external libraries,
+  no CDN, no image or model files, no network requests. It must work offline
+  by double-clicking the file.
+- Raw WebGL 2. All geometry, textures and noise are generated procedurally
+  in code at load time.
+- All UI text in English.
+- Must run in current Chrome, Edge, Firefox and Safari, on desktop and phone.
+
+THE SPACECRAFT (original design, about 140 m long, not a copy of any real
+or fictional vehicle)
+- Bow command module with a docking port and a band of windows.
+- Forward hull with painted panel seams, window rows, hatches, handrails,
+  flanges and an orange accent band.
+- A rotating habitat ring (about 26 m radius) on a hub, with spokes, tension
+  cables and lit windows. The ring must actually rotate.
+- A docked crew capsule with its own service module and small solar panels.
+- A high-gain dish antenna on a boom, whip antennas, a sensor mast.
+- A long lattice truss carrying six propellant tanks wrapped in crinkled
+  gold insulation foil, plus cargo pods and pipes.
+- Two large solar wings with visible cells and bus bars; four radiator
+  panels with coolant tubes.
+- Aft: a shadow shield, engine module, and a cluster of five engine bells
+  with turbopumps and plumbing.
+- RCS thruster quads, navigation lights (red/green/white, some blinking),
+  floodlights, and two astronauts on EVA with tethers.
+- No part may intersect another part. Check clearances.
+
+THE ENVIRONMENT
+- Earth seen from about 420 km altitude, filling the lower part of the view
+  with a curved horizon. Procedural continents, oceans, mountains, deserts
+  and vegetation; a cloud layer that casts shadows on the ground; sun glint
+  on the sea. The ground must drift slowly beneath the ship.
+- A physically based atmosphere (Rayleigh + Mie scattering): thin blue limb,
+  orange-red band at the terminator, reddened Sun near the horizon.
+- Night side with city lights clustered along coasts, visible through gaps
+  in the clouds.
+- Sun with glare, a Moon with phase, a dense starfield and the Milky Way
+  with dust lanes.
+
+LIGHTING AND RENDERING
+- HDR pipeline, bloom, filmic tone mapping, MSAA, dithering against banding.
+- Physically based materials: painted metal, gold foil, glass, solar cells.
+- Shadow mapping so the ship shadows itself (ring on the wings, and so on).
+- Environment reflections and ambient light taken from the actual sky and
+  Earth, so the hull picks up blue earthshine.
+- Engine exhaust: bright blue plumes with shock diamonds, glowing bell
+  interiors, and exhaust light on nearby structure.
+
+INTERACTION
+- Mouse drag to orbit, wheel to zoom, right-drag or Shift+drag to pan,
+  double-click to reset. Touch: one finger orbit, pinch zoom. Smooth damping.
+- A &quot;Sun&quot; slider that moves the Sun around the orbit from night through
+  sunrise to full day, updating all lighting, the atmosphere and the ship&#x27;s
+  shadows live. When the ship is in Earth&#x27;s shadow it must go dark.
+- Buttons: Engines on/off, Auto-rotate, Quality (Low/Medium/High/Ultra),
+  Fullscreen, Hide UI. Keyboard shortcuts for each.
+- Eight camera presets with smooth transitions: Hero shot, Sunrise, Engines,
+  Habitat ring, Bridge, Over Earth, Night side, Wide orbit.
+- Automatic quality reduction if the frame rate is low.
+- A loading screen with progress text, and a clear message if WebGL 2 is
+  missing.
+
+QUALITY BAR
+- It should look like a frame from a high-end space documentary, from every
+  camera angle and at every Sun position, both in close-up and from far away.
+- Before you finish: render it, look at the result from several angles,
+  and fix what looks wrong (noise, intersections, blown-out highlights,
+  flat or blurry surfaces).
+
+Deliver the complete file.</div>
+<div class="row"><button class="btn primary" data-copy="Build an interactive real-time 3D scene as ONE self-contained HTML file: a large
+interplanetary spacecraft in low Earth orbit. I want the highest visual quality
+you can achieve, and the space environment must be as beautiful as the ship
+itself, so that I can admire the horizon, not only the model.
+
+HARD CONSTRAINTS
+- A single .html file with inline CSS and JavaScript. No external libraries,
+  no CDN, no image or model files, no network requests. It must work offline
+  by double-clicking the file.
+- Raw WebGL 2. All geometry, textures and noise are generated procedurally
+  in code at load time.
+- All UI text in English.
+- Must run in current Chrome, Edge, Firefox and Safari, on desktop and phone.
+
+THE SPACECRAFT (original design, about 140 m long, not a copy of any real
+or fictional vehicle)
+- Bow command module with a docking port and a band of windows.
+- Forward hull with painted panel seams, window rows, hatches, handrails,
+  flanges and an orange accent band.
+- A rotating habitat ring (about 26 m radius) on a hub, with spokes, tension
+  cables and lit windows. The ring must actually rotate.
+- A docked crew capsule with its own service module and small solar panels.
+- A high-gain dish antenna on a boom, whip antennas, a sensor mast.
+- A long lattice truss carrying six propellant tanks wrapped in crinkled
+  gold insulation foil, plus cargo pods and pipes.
+- Two large solar wings with visible cells and bus bars; four radiator
+  panels with coolant tubes.
+- Aft: a shadow shield, engine module, and a cluster of five engine bells
+  with turbopumps and plumbing.
+- RCS thruster quads, navigation lights (red/green/white, some blinking),
+  floodlights, and two astronauts on EVA with tethers.
+- No part may intersect another part. Check clearances.
+
+THE ENVIRONMENT
+- Earth seen from about 420 km altitude, filling the lower part of the view
+  with a curved horizon. Procedural continents, oceans, mountains, deserts
+  and vegetation; a cloud layer that casts shadows on the ground; sun glint
+  on the sea. The ground must drift slowly beneath the ship.
+- A physically based atmosphere (Rayleigh + Mie scattering): thin blue limb,
+  orange-red band at the terminator, reddened Sun near the horizon.
+- Night side with city lights clustered along coasts, visible through gaps
+  in the clouds.
+- Sun with glare, a Moon with phase, a dense starfield and the Milky Way
+  with dust lanes.
+
+LIGHTING AND RENDERING
+- HDR pipeline, bloom, filmic tone mapping, MSAA, dithering against banding.
+- Physically based materials: painted metal, gold foil, glass, solar cells.
+- Shadow mapping so the ship shadows itself (ring on the wings, and so on).
+- Environment reflections and ambient light taken from the actual sky and
+  Earth, so the hull picks up blue earthshine.
+- Engine exhaust: bright blue plumes with shock diamonds, glowing bell
+  interiors, and exhaust light on nearby structure.
+
+INTERACTION
+- Mouse drag to orbit, wheel to zoom, right-drag or Shift+drag to pan,
+  double-click to reset. Touch: one finger orbit, pinch zoom. Smooth damping.
+- A &quot;Sun&quot; slider that moves the Sun around the orbit from night through
+  sunrise to full day, updating all lighting, the atmosphere and the ship&#x27;s
+  shadows live. When the ship is in Earth&#x27;s shadow it must go dark.
+- Buttons: Engines on/off, Auto-rotate, Quality (Low/Medium/High/Ultra),
+  Fullscreen, Hide UI. Keyboard shortcuts for each.
+- Eight camera presets with smooth transitions: Hero shot, Sunrise, Engines,
+  Habitat ring, Bridge, Over Earth, Night side, Wide orbit.
+- Automatic quality reduction if the frame rate is low.
+- A loading screen with progress text, and a clear message if WebGL 2 is
+  missing.
+
+QUALITY BAR
+- It should look like a frame from a high-end space documentary, from every
+  camera angle and at every Sun position, both in close-up and from far away.
+- Before you finish: render it, look at the result from several angles,
+  and fix what looks wrong (noise, intersections, blown-out highlights,
+  flat or blurry surfaces).
+
+Deliver the complete file." data-ok="Prompt copied">Copy the prompt</button></div>
+<p class="lead">Prompt by @vib3coded: <a href="https://x.com/vib3coded/status/2128101809130770468">source post</a></p>
+<h2>2. Install GitHub Copilot CLI</h2>
+<ol class="steps"><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
+<h2>3. Run it on each AI</h2>
+<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it. Short on time? Run only GPT 6.2 Astra.</p>
+<div class="cards"><div class="card"><div><b>Claude Opus 5.5</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model claude-opus-5.5 --allow-all-tools --no-ask-user -p &#x27;Build an interactive real-time 3D scene as ONE self-contained HTML file: a large
+interplanetary spacecraft in low Earth orbit. I want the highest visual quality
+you can achieve, and the space environment must be as beautiful as the ship
+itself, so that I can admire the horizon, not only the model.
+
+HARD CONSTRAINTS
+- A single .html file with inline CSS and JavaScript. No external libraries,
+  no CDN, no image or model files, no network requests. It must work offline
+  by double-clicking the file.
+- Raw WebGL 2. All geometry, textures and noise are generated procedurally
+  in code at load time.
+- All UI text in English.
+- Must run in current Chrome, Edge, Firefox and Safari, on desktop and phone.
+
+THE SPACECRAFT (original design, about 140 m long, not a copy of any real
+or fictional vehicle)
+- Bow command module with a docking port and a band of windows.
+- Forward hull with painted panel seams, window rows, hatches, handrails,
+  flanges and an orange accent band.
+- A rotating habitat ring (about 26 m radius) on a hub, with spokes, tension
+  cables and lit windows. The ring must actually rotate.
+- A docked crew capsule with its own service module and small solar panels.
+- A high-gain dish antenna on a boom, whip antennas, a sensor mast.
+- A long lattice truss carrying six propellant tanks wrapped in crinkled
+  gold insulation foil, plus cargo pods and pipes.
+- Two large solar wings with visible cells and bus bars; four radiator
+  panels with coolant tubes.
+- Aft: a shadow shield, engine module, and a cluster of five engine bells
+  with turbopumps and plumbing.
+- RCS thruster quads, navigation lights (red/green/white, some blinking),
+  floodlights, and two astronauts on EVA with tethers.
+- No part may intersect another part. Check clearances.
+
+THE ENVIRONMENT
+- Earth seen from about 420 km altitude, filling the lower part of the view
+  with a curved horizon. Procedural continents, oceans, mountains, deserts
+  and vegetation; a cloud layer that casts shadows on the ground; sun glint
+  on the sea. The ground must drift slowly beneath the ship.
+- A physically based atmosphere (Rayleigh + Mie scattering): thin blue limb,
+  orange-red band at the terminator, reddened Sun near the horizon.
+- Night side with city lights clustered along coasts, visible through gaps
+  in the clouds.
+- Sun with glare, a Moon with phase, a dense starfield and the Milky Way
+  with dust lanes.
+
+LIGHTING AND RENDERING
+- HDR pipeline, bloom, filmic tone mapping, MSAA, dithering against banding.
+- Physically based materials: painted metal, gold foil, glass, solar cells.
+- Shadow mapping so the ship shadows itself (ring on the wings, and so on).
+- Environment reflections and ambient light taken from the actual sky and
+  Earth, so the hull picks up blue earthshine.
+- Engine exhaust: bright blue plumes with shock diamonds, glowing bell
+  interiors, and exhaust light on nearby structure.
+
+INTERACTION
+- Mouse drag to orbit, wheel to zoom, right-drag or Shift+drag to pan,
+  double-click to reset. Touch: one finger orbit, pinch zoom. Smooth damping.
+- A &quot;Sun&quot; slider that moves the Sun around the orbit from night through
+  sunrise to full day, updating all lighting, the atmosphere and the ship&#x27;&quot;&#x27;&quot;&#x27;s
+  shadows live. When the ship is in Earth&#x27;&quot;&#x27;&quot;&#x27;s shadow it must go dark.
+- Buttons: Engines on/off, Auto-rotate, Quality (Low/Medium/High/Ultra),
+  Fullscreen, Hide UI. Keyboard shortcuts for each.
+- Eight camera presets with smooth transitions: Hero shot, Sunrise, Engines,
+  Habitat ring, Bridge, Over Earth, Night side, Wide orbit.
+- Automatic quality reduction if the frame rate is low.
+- A loading screen with progress text, and a clear message if WebGL 2 is
+  missing.
+
+QUALITY BAR
+- It should look like a frame from a high-end space documentary, from every
+  camera angle and at every Sun position, both in close-up and from far away.
+- Before you finish: render it, look at the result from several angles,
+  and fix what looks wrong (noise, intersections, blown-out highlights,
+  flat or blurry surfaces).
+
+Deliver the complete file.
+
+Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for Claude Opus 5.5 copied">Copy the command</button></div><div class="card"><div><b>GPT 6.2 Astra</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model gpt-6.2-astra --allow-all-tools --no-ask-user -p &#x27;Build an interactive real-time 3D scene as ONE self-contained HTML file: a large
+interplanetary spacecraft in low Earth orbit. I want the highest visual quality
+you can achieve, and the space environment must be as beautiful as the ship
+itself, so that I can admire the horizon, not only the model.
+
+HARD CONSTRAINTS
+- A single .html file with inline CSS and JavaScript. No external libraries,
+  no CDN, no image or model files, no network requests. It must work offline
+  by double-clicking the file.
+- Raw WebGL 2. All geometry, textures and noise are generated procedurally
+  in code at load time.
+- All UI text in English.
+- Must run in current Chrome, Edge, Firefox and Safari, on desktop and phone.
+
+THE SPACECRAFT (original design, about 140 m long, not a copy of any real
+or fictional vehicle)
+- Bow command module with a docking port and a band of windows.
+- Forward hull with painted panel seams, window rows, hatches, handrails,
+  flanges and an orange accent band.
+- A rotating habitat ring (about 26 m radius) on a hub, with spokes, tension
+  cables and lit windows. The ring must actually rotate.
+- A docked crew capsule with its own service module and small solar panels.
+- A high-gain dish antenna on a boom, whip antennas, a sensor mast.
+- A long lattice truss carrying six propellant tanks wrapped in crinkled
+  gold insulation foil, plus cargo pods and pipes.
+- Two large solar wings with visible cells and bus bars; four radiator
+  panels with coolant tubes.
+- Aft: a shadow shield, engine module, and a cluster of five engine bells
+  with turbopumps and plumbing.
+- RCS thruster quads, navigation lights (red/green/white, some blinking),
+  floodlights, and two astronauts on EVA with tethers.
+- No part may intersect another part. Check clearances.
+
+THE ENVIRONMENT
+- Earth seen from about 420 km altitude, filling the lower part of the view
+  with a curved horizon. Procedural continents, oceans, mountains, deserts
+  and vegetation; a cloud layer that casts shadows on the ground; sun glint
+  on the sea. The ground must drift slowly beneath the ship.
+- A physically based atmosphere (Rayleigh + Mie scattering): thin blue limb,
+  orange-red band at the terminator, reddened Sun near the horizon.
+- Night side with city lights clustered along coasts, visible through gaps
+  in the clouds.
+- Sun with glare, a Moon with phase, a dense starfield and the Milky Way
+  with dust lanes.
+
+LIGHTING AND RENDERING
+- HDR pipeline, bloom, filmic tone mapping, MSAA, dithering against banding.
+- Physically based materials: painted metal, gold foil, glass, solar cells.
+- Shadow mapping so the ship shadows itself (ring on the wings, and so on).
+- Environment reflections and ambient light taken from the actual sky and
+  Earth, so the hull picks up blue earthshine.
+- Engine exhaust: bright blue plumes with shock diamonds, glowing bell
+  interiors, and exhaust light on nearby structure.
+
+INTERACTION
+- Mouse drag to orbit, wheel to zoom, right-drag or Shift+drag to pan,
+  double-click to reset. Touch: one finger orbit, pinch zoom. Smooth damping.
+- A &quot;Sun&quot; slider that moves the Sun around the orbit from night through
+  sunrise to full day, updating all lighting, the atmosphere and the ship&#x27;&quot;&#x27;&quot;&#x27;s
+  shadows live. When the ship is in Earth&#x27;&quot;&#x27;&quot;&#x27;s shadow it must go dark.
+- Buttons: Engines on/off, Auto-rotate, Quality (Low/Medium/High/Ultra),
+  Fullscreen, Hide UI. Keyboard shortcuts for each.
+- Eight camera presets with smooth transitions: Hero shot, Sunrise, Engines,
+  Habitat ring, Bridge, Over Earth, Night side, Wide orbit.
+- Automatic quality reduction if the frame rate is low.
+- A loading screen with progress text, and a clear message if WebGL 2 is
+  missing.
+
+QUALITY BAR
+- It should look like a frame from a high-end space documentary, from every
+  camera angle and at every Sun position, both in close-up and from far away.
+- Before you finish: render it, look at the result from several angles,
+  and fix what looks wrong (noise, intersections, blown-out highlights,
+  flat or blurry surfaces).
+
+Deliver the complete file.
+
+Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for GPT 6.2 Astra copied">Copy the command</button></div><div class="card"><div><b>Gemini 4 Neon</b><small>Paste in an empty folder&rsquo;s terminal</small></div><button class="btn" data-copy="copilot --model gemini-4-neon --allow-all-tools --no-ask-user -p &#x27;Build an interactive real-time 3D scene as ONE self-contained HTML file: a large
+interplanetary spacecraft in low Earth orbit. I want the highest visual quality
+you can achieve, and the space environment must be as beautiful as the ship
+itself, so that I can admire the horizon, not only the model.
+
+HARD CONSTRAINTS
+- A single .html file with inline CSS and JavaScript. No external libraries,
+  no CDN, no image or model files, no network requests. It must work offline
+  by double-clicking the file.
+- Raw WebGL 2. All geometry, textures and noise are generated procedurally
+  in code at load time.
+- All UI text in English.
+- Must run in current Chrome, Edge, Firefox and Safari, on desktop and phone.
+
+THE SPACECRAFT (original design, about 140 m long, not a copy of any real
+or fictional vehicle)
+- Bow command module with a docking port and a band of windows.
+- Forward hull with painted panel seams, window rows, hatches, handrails,
+  flanges and an orange accent band.
+- A rotating habitat ring (about 26 m radius) on a hub, with spokes, tension
+  cables and lit windows. The ring must actually rotate.
+- A docked crew capsule with its own service module and small solar panels.
+- A high-gain dish antenna on a boom, whip antennas, a sensor mast.
+- A long lattice truss carrying six propellant tanks wrapped in crinkled
+  gold insulation foil, plus cargo pods and pipes.
+- Two large solar wings with visible cells and bus bars; four radiator
+  panels with coolant tubes.
+- Aft: a shadow shield, engine module, and a cluster of five engine bells
+  with turbopumps and plumbing.
+- RCS thruster quads, navigation lights (red/green/white, some blinking),
+  floodlights, and two astronauts on EVA with tethers.
+- No part may intersect another part. Check clearances.
+
+THE ENVIRONMENT
+- Earth seen from about 420 km altitude, filling the lower part of the view
+  with a curved horizon. Procedural continents, oceans, mountains, deserts
+  and vegetation; a cloud layer that casts shadows on the ground; sun glint
+  on the sea. The ground must drift slowly beneath the ship.
+- A physically based atmosphere (Rayleigh + Mie scattering): thin blue limb,
+  orange-red band at the terminator, reddened Sun near the horizon.
+- Night side with city lights clustered along coasts, visible through gaps
+  in the clouds.
+- Sun with glare, a Moon with phase, a dense starfield and the Milky Way
+  with dust lanes.
+
+LIGHTING AND RENDERING
+- HDR pipeline, bloom, filmic tone mapping, MSAA, dithering against banding.
+- Physically based materials: painted metal, gold foil, glass, solar cells.
+- Shadow mapping so the ship shadows itself (ring on the wings, and so on).
+- Environment reflections and ambient light taken from the actual sky and
+  Earth, so the hull picks up blue earthshine.
+- Engine exhaust: bright blue plumes with shock diamonds, glowing bell
+  interiors, and exhaust light on nearby structure.
+
+INTERACTION
+- Mouse drag to orbit, wheel to zoom, right-drag or Shift+drag to pan,
+  double-click to reset. Touch: one finger orbit, pinch zoom. Smooth damping.
+- A &quot;Sun&quot; slider that moves the Sun around the orbit from night through
+  sunrise to full day, updating all lighting, the atmosphere and the ship&#x27;&quot;&#x27;&quot;&#x27;s
+  shadows live. When the ship is in Earth&#x27;&quot;&#x27;&quot;&#x27;s shadow it must go dark.
+- Buttons: Engines on/off, Auto-rotate, Quality (Low/Medium/High/Ultra),
+  Fullscreen, Hide UI. Keyboard shortcuts for each.
+- Eight camera presets with smooth transitions: Hero shot, Sunrise, Engines,
+  Habitat ring, Bridge, Over Earth, Night side, Wide orbit.
+- Automatic quality reduction if the frame rate is low.
+- A loading screen with progress text, and a clear message if WebGL 2 is
+  missing.
+
+QUALITY BAR
+- It should look like a frame from a high-end space documentary, from every
+  camera angle and at every Sun position, both in close-up and from far away.
+- Before you finish: render it, look at the result from several angles,
+  and fix what looks wrong (noise, intersections, blown-out highlights,
+  flat or blurry surfaces).
+
+Deliver the complete file.
+
+Work in the current folder, don&#x27;&quot;&#x27;&quot;&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&#x27;" data-ok="Command for Gemini 4 Neon copied">Copy the command</button></div></div>
+<div class="print-only"><p class="lead">In each folder, type: <b>copilot --model MODEL --allow-all-tools --no-ask-user -p</b> followed by the prompt in quotes, where MODEL is claude-opus-5.5, gpt-6.2-astra, gemini-4-neon.</p></div>
+<p class="lead" style="margin-top:10px">We add one short note to the end of the prompt, the same for every AI: &ldquo;Work in the current folder, don&#x27;t ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.&rdquo;</p>
+<h2>4. Open the result</h2>
+<p class="lead">Double-click <b>index.html</b> in each folder, then put them side by side.</p>
+<h2>Secret mission</h2>
+<div class="box">Make it yours: change the place, object or style in the prompt to something you know, run it on GPT 6.2 Astra, and put your version next to ours.</div>
+<div class="row"><button class="btn" data-copy="Make it yours: change the place, object or style in the prompt to something you know, run it on GPT 6.2 Astra, and put your version next to ours." data-ok="Secret mission copied">Copy the secret mission</button></div>
+<h2>Or hand this page to your own AI</h2>
+<p class="lead">Copy this page&rsquo;s link, paste it to your AI, and say &ldquo;do every step on this page&rdquo;.</p>
+<div class="row"><button class="btn" data-copy="https://airaptr.github.io/prompt-lab/guide/ep171.html" data-ok="Link copied">Copy this page&rsquo;s link</button></div>
+<div class="row"><a class="btn primary" href="https://airaptr.github.io/prompt-lab/#ep171">Play the three builds</a></div>
+<p class="foot"><a href="https://airaptr.github.io/prompt-lab/">All prompts</a> · <a href="ep171.md">Plain text version for AIs</a> · <a href="https://airaptr.github.io/prompt-lab/api/v1/episodes/ep171.json">Data</a></p>
+</main><div id="toast"></div>
+<script>
+document.addEventListener('click', async function (e) {
+  var b = e.target.closest('[data-copy]'); if (!b) return;
+  var t = b.getAttribute('data-copy');
+  try { await navigator.clipboard.writeText(t); } catch (_) { var a = document.createElement('textarea'); a.value = t; document.body.appendChild(a); a.select(); document.execCommand('copy'); a.remove(); }
+  var s = document.getElementById('toast'); s.textContent = b.getAttribute('data-ok'); s.style.opacity = 1; clearTimeout(s.h); s.h = setTimeout(function () { s.style.opacity = 0; }, 1500);
+  try { window.goatcounter && window.goatcounter.count({ path: 'guide-copy/ep171', title: b.getAttribute('data-ok'), event: true }); } catch (_) {}
+});
+</script>
+<script data-goatcounter="https://airaptr.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body></html>

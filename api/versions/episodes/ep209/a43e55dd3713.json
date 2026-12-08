@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep209",
+ "ep": 209,
+ "slug": "base-mission",
+ "title": "A self-playing base mission",
+ "hook_title": "a first-person sci-fi base mission that plays itself, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A short first-person mission that plays itself: the camera moves through a sci-fi base, opening doors and reaching a goal.",
+ "credit": "Our prompt, idea from u/sometime_9",
+ "author": "u/sometime_9",
+ "source_url": "https://www.reddit.com/r/webgpu/comments/1y8f1rz/built_a_full_3mission_webgpu_browser_fps_from/",
+ "short_url": "https://youtube.com/shorts/feY8bqZUTmU",
+ "video_id": "feY8bqZUTmU",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep209.html",
+ "verdict": "All three walk a sci-fi base toward sealed doors",
+ "added": "2026-12-08T00:00:00Z",
+ "vote_number": 130,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/130",
+ "seq": 134,
+ "link": "https://airaptr.github.io/prompt-lab/#ep209",
+ "prev": "ep208",
+ "next": "ep210",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep209.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep209.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "5m 19s",
+   "credits": "99.62",
+   "look": "Blue-lit halls, a reactor-core objective, a mini-map, crates",
+   "bytes": 24223,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "https://unpkg.com/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "30a82ce5a5e6",
+   "sha256": "30a82ce5a5e618337382f2519a0ec349223bebca04483046f495ab9a5e4a693a",
+   "path": "versions/ep209/claude-opus-5.5/30a82ce5a5e6.html",
+   "commit": "2b2f44b6eeb966c9086a812613d90e73019ff7d8",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2b2f44b6eeb966c9086a812613d90e73019ff7d8/versions/ep209/claude-opus-5.5/30a82ce5a5e6.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep209/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "4m 5s",
+   "credits": "90.24",
+   "look": "Green corridor, doors marked 01 and 02, a radar in hand",
+   "bytes": 19403,
+   "remote_assets": [],
+   "sha8": "59a046c5ea6d",
+   "sha256": "59a046c5ea6de14255f1c13e678b46d48397f9b9238bc3eae46eceae8efffbfe",
+   "path": "versions/ep209/gpt-6.2-astra/59a046c5ea6d.html",
+   "commit": "2b2f44b6eeb966c9086a812613d90e73019ff7d8",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2b2f44b6eeb966c9086a812613d90e73019ff7d8/versions/ep209/gpt-6.2-astra/59a046c5ea6d.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep209/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "5m 34s",
+   "credits": "77.91",
+   "look": "Dark server racks, a wireframe globe, a goal distance readout",
+   "bytes": 50195,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "f2ca88515429",
+   "sha256": "f2ca8851542977286024aeb599add6c88529454ba300e747f2a17bbc80e32b51",
+   "path": "versions/ep209/gemini-4-neon/f2ca88515429.html",
+   "commit": "2b2f44b6eeb966c9086a812613d90e73019ff7d8",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2b2f44b6eeb966c9086a812613d90e73019ff7d8/versions/ep209/gemini-4-neon/f2ca88515429.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep209/gemini-4-neon"
+  }
+ ]
+}

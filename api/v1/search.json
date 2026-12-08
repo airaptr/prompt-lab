@@ -1,8 +1,98 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-08T00:00:00Z",
- "count": 131,
+ "count": 140,
  "episodes": [
+  {
+   "fastest_s": 335,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/140",
+   "added": "2026-12-08T00:00:00Z",
+   "id": "ep216",
+   "ep": 216,
+   "title": "A rail grind on a snowy slope",
+   "author": "@N1njaCodex",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep216.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep216",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 376,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/139",
+   "added": "2026-12-08T00:00:00Z",
+   "id": "ep215",
+   "ep": 215,
+   "title": "Morning light in the Sagrada Família",
+   "author": "@0xagentera",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep215.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep215",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 231,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/138",
+   "added": "2026-12-08T00:00:00Z",
+   "id": "ep214",
+   "ep": 214,
+   "title": "A glassblower's bench",
+   "author": "u/Glassape",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep214.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep214",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 296,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/137",
+   "added": "2026-12-08T00:00:00Z",
+   "id": "ep213",
+   "ep": 213,
+   "title": "A 3D shooter that plays itself",
+   "author": "u/Previous_Foot_5328",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep213.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep213",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 159,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/136",
+   "added": "2026-12-08T00:00:00Z",
+   "id": "ep212",
+   "ep": 212,
+   "title": "A caffeine explainer, side by side",
+   "author": "u/Fresh-Resolution182",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep212.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep212",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 223,
    "fastest_model": "gpt-6.2-astra",
@@ -490,6 +580,24 @@
    "short_url": "https://youtube.com/shorts/cmiJ0HQF48g"
   },
   {
+   "fastest_s": 798,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/135",
+   "added": "2026-12-08T00:00:00Z",
+   "id": "ep171",
+   "ep": 171,
+   "title": "A spacecraft above Earth",
+   "author": "@vib3coded",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep171.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep171",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
    "fastest_s": 250,
    "fastest_model": "gpt-6.2-astra",
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/115",
@@ -704,6 +812,42 @@
    "doc": "api/v1/episodes/ep148.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep148",
    "short_url": "https://youtube.com/shorts/dfcOnTRnTbQ"
+  },
+  {
+   "fastest_s": 660,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/134",
+   "added": "2026-12-08T00:00:00Z",
+   "id": "ep146",
+   "ep": 146,
+   "title": "A PC in the browser",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep146.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep146",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 327,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/133",
+   "added": "2026-12-08T00:00:00Z",
+   "id": "ep145",
+   "ep": 145,
+   "title": "A vector drawing app",
+   "author": "localFirstTools",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep145.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep145",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
   },
   {
    "fastest_s": 267,
@@ -1568,6 +1712,24 @@
    "doc": "api/v1/episodes/ep77.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep77",
    "short_url": "https://youtube.com/shorts/ZToZiqqyO6o"
+  },
+  {
+   "fastest_s": 576,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/132",
+   "added": "2026-12-08T00:00:00Z",
+   "id": "ep76",
+   "ep": 76,
+   "title": "A walkable home tour",
+   "author": "@everestchris6",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep76.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep76",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
   },
   {
    "fastest_s": 328,

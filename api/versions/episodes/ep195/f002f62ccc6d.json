@@ -1,0 +1,81 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep195",
+ "ep": 195,
+ "slug": "harukaze-station",
+ "title": "A spring train station diorama",
+ "hook_title": "a low-poly Japanese train station in spring, three AIs",
+ "prompt": "Build a single self-contained HTML file: an interactive low-poly 3D diorama of a rural Japanese railway station in spring, using Three.js (ES modules from a CDN). No external models or images — generate all geometry from primitives in code and paint textures (grass, signs) on <canvas>.\n\nStyle: a floating diorama block (grass top, layered earth and stone sides) on a soft pastel sky gradient. MeshToonMaterial with a 3-step gradient map, dark ink outlines (OutlineEffect), soft directional shadows, bright saturated palette.\n\nScene:\n- A single railway track across the block, running into green tunnel hills with concrete portals at both ends.\n- Concrete platform with a yellow tactile strip, a shelter with a corrugated roof, benches, a hanging clock, a small station building with a teal gable roof and a \"春風駅\" sign, a station name board (はるかぜ / Harukaze, with neighbouring stations), vending machines, bins, lamps, fence.\n- A road crossing the track with a level crossing: striped poles, crossbuck, red flashing lamps, barrier arms; road markings and \"止まれ\".\n- Utility poles with sagging wires, overhead catenary, small village houses, a vegetable patch, bushes, and cherry trees with puffy pink blob crowns and fallen petals painted on the grass.\n\nAnimation:\n- A two-car commuter train (white with a pink stripe, pantograph) comes out of one tunnel, stops at the platform, then departs into the other; clipping planes hide it inside the tunnels. Loop every ~32 s.\n- Crossing lamps blink alternately and the arms lower before the train passes, then rise.\n- ~460 instanced sakura petals drifting in the wind.\n- Slow auto-orbit camera; OrbitControls for drag and zoom.\n\nUI (English): bottom-left title \"春風駅 / Harukaze Station\" with a small caption; bottom-right glass toolbar with Day / Night, Orbit on/off, and Train (call the next train). Night mode: dark sky with stars, lit windows, lamp point lights with additive glow sprites, glowing crossing lamps and train headlights.\n\nTechnical: merge static meshes by material into a few dozen draw calls; use a seeded random so the scene is identical on every load; responsive down to phone width; respect prefers-reduced-motion.",
+ "credit": "Prompt by @vib3coded",
+ "author": "@vib3coded",
+ "source_url": "https://x.com/vib3coded/status/2129255652820181200",
+ "short_url": "https://youtube.com/shorts/OmcwwmtnBjc",
+ "video_id": "OmcwwmtnBjc",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep195.html",
+ "verdict": "Three pink-striped trains, three cherry-tree stations",
+ "added": "2026-12-08T00:00:00Z",
+ "vote_number": 119,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/119",
+ "seq": 123,
+ "link": "https://airaptr.github.io/prompt-lab/#ep195",
+ "prev": "ep194",
+ "next": "ep196",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep195.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep195.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "20m 35s",
+   "credits": "374.46",
+   "look": "Wide daytime block; a pink-striped train rolls out of the tunnel to the station",
+   "bytes": 65591,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"
+   ],
+   "sha8": "b5a42d0c1188",
+   "sha256": "b5a42d0c11880d3422914f502fbe94ba2b92afefe5fe35c2d962f687b1c4acb2",
+   "path": "versions/ep195/claude-opus-5.5/b5a42d0c1188.html",
+   "commit": "2b2f44b6eeb966c9086a812613d90e73019ff7d8",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2b2f44b6eeb966c9086a812613d90e73019ff7d8/versions/ep195/claude-opus-5.5/b5a42d0c1188.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep195/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "5m 53s",
+   "credits": "156.3",
+   "look": "Floating island at night under a full moon; lit windows, train at the platform",
+   "bytes": 32624,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+   ],
+   "sha8": "7a5db5220c69",
+   "sha256": "7a5db5220c69f77b41f5e2ddc6549c9c4f9ca9c4876c861c37d9c214d8bc2dc5",
+   "path": "versions/ep195/gpt-6.2-astra/7a5db5220c69.html",
+   "commit": "2b2f44b6eeb966c9086a812613d90e73019ff7d8",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2b2f44b6eeb966c9086a812613d90e73019ff7d8/versions/ep195/gpt-6.2-astra/7a5db5220c69.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep195/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "7m 31s",
+   "credits": "312.52",
+   "look": "Close daytime view; petals in the air and 止まれ painted on the road",
+   "bytes": 84991,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+   ],
+   "sha8": "dc66067a0805",
+   "sha256": "dc66067a0805dc8de90f3298dc6ddcc6da31290c22248d75bd3ae7904c5dfe30",
+   "path": "versions/ep195/gemini-4-neon/dc66067a0805.html",
+   "commit": "2b2f44b6eeb966c9086a812613d90e73019ff7d8",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2b2f44b6eeb966c9086a812613d90e73019ff7d8/versions/ep195/gemini-4-neon/dc66067a0805.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep195/gemini-4-neon"
+  }
+ ]
+}

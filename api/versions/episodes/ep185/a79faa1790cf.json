@@ -1,0 +1,81 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep185",
+ "ep": 185,
+ "slug": "ai-agent-explainer",
+ "title": "An AI agent explainer in 3D",
+ "hook_title": "a 3D explainer of how an AI coding agent works, three AIs",
+ "prompt": "build an interactive 3D explainer of how an AI coding agent works, as a single HTML file with Three.js",
+ "credit": "Prompt by @dani_avila7",
+ "author": "@dani_avila7",
+ "source_url": "https://x.com/dani_avila7/status/2122734346427650183",
+ "short_url": "https://youtube.com/shorts/Bc0KT5vNMnU",
+ "video_id": "Bc0KT5vNMnU",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep185.html",
+ "verdict": "Labelled 3D steps with a text panel in all three",
+ "added": "2026-12-07T00:00:00Z",
+ "vote_number": 100,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/100",
+ "seq": 116,
+ "link": "https://airaptr.github.io/prompt-lab/#ep185",
+ "prev": "ep184",
+ "next": "ep187",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep185.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep185.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "3m 42s",
+   "credits": "72.5",
+   "look": "Dark scene, glowing purple wireframe ball, Step 4 / 8 card",
+   "bytes": 27413,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "https://unpkg.com/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "06cc0bdc8df0",
+   "sha256": "06cc0bdc8df0b1b1512c3af6866888a3699da00c3c907782dbda15ef116e7a73",
+   "path": "versions/ep185/claude-opus-5.5/06cc0bdc8df0.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep185/claude-opus-5.5/06cc0bdc8df0.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep185/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "4m 5s",
+   "credits": "105.5",
+   "look": "Green contour map with five numbered pins, stage panel",
+   "bytes": 692897,
+   "remote_assets": [],
+   "sha8": "3389e49e76ee",
+   "sha256": "3389e49e76eedf1575269a3b4e2a5bbd4bac44febdf7d604c7f4e04ba5f51724",
+   "path": "versions/ep185/gpt-6.2-astra/3389e49e76ee.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep185/gpt-6.2-astra/3389e49e76ee.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep185/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "6m 23s",
+   "credits": "124.96",
+   "look": "Purple orb with rings, LLM Core step, Live Trace panel",
+   "bytes": 85054,
+   "remote_assets": [
+    "https://fonts.googleapis.com",
+    "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap",
+    "https://fonts.gstatic.com",
+    "https://unpkg.com/three@0.162.0/build/three.module.js",
+    "https://unpkg.com/three@0.162.0/examples/jsm/"
+   ],
+   "sha8": "478f8e625acb",
+   "sha256": "478f8e625acb802c6a2133f0bf33a6c997b304c7791e20db67af6fd23e1a1dbb",
+   "path": "versions/ep185/gemini-4-neon/478f8e625acb.html",
+   "commit": "2bdc4ba398907c914a6e53be34d038ae585b5e5a",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2bdc4ba398907c914a6e53be34d038ae585b5e5a/versions/ep185/gemini-4-neon/478f8e625acb.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep185/gemini-4-neon"
+  }
+ ]
+}

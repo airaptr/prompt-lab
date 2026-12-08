@@ -1,0 +1,78 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep125",
+ "ep": 125,
+ "slug": "world-navigator",
+ "title": "A hub of portals",
+ "hook_title": "a 3D hub of portals to other worlds, four AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: Rebuild the app called World Navigator. What the whole original app does: World Navigator is a single-screen 3D first-person hub called \"Nexus Hub\", built with Three.js. At the top left it shows the hub's name and description, and a hint bar runs along the bottom. While it starts up, an \"Initializing world...\" overlay appears briefly. The scene has a gently wavy dark ground with a grid on it, a gradient sky dome, fog, and slowly drifting white particles. Up to eight glowing portals stand in a ring around the player. Each portal is a purple torus frame on a grey platform, with a swirling cyan-and-magenta surface, a pulsing light and a slight wobble. To decide which portals to show, the app fetches a repository file list (state/tree.json) from GitHub. Every root-level .html file except index and readme files becomes a portal, named from its filename. If that fetch fails, it shows five demo portals: Crystal Caves, Sky Islands, Neon City, Ancient Ruins and Ocean Depths. These demo portals have no link, so they cannot be entered. The GitHub owner and repository names are placeholders that must be filled in. On desktop, clicking locks the mouse pointer. WASD moves you, the mouse looks around, and clicking enters the portal in the middle of the screen. On mobile, you swipe to look, use an on-screen joystick to move, and tap a portal to enter it. Looking at a portal shows a tooltip with its name, a description and \"Click to enter world\". Entering a portal shows \"Entering new world...\", downloads that world's HTML and opens it in place of the hub. If loading fails, an error message appears for three seconds. The app saves nothing: there is no storage, account or progress.",
+ "credit": "Prompt by localFirstTools",
+ "author": "localFirstTools",
+ "source_url": "https://kody-w.github.io/localFirstTools/3d-world-navigation.html",
+ "short_url": "https://youtube.com/shorts/wewBN179Y0I",
+ "video_id": "wewBN179Y0I",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep125.html",
+ "verdict": "Four AIs, four takes on the same portal hub",
+ "added": "2026-12-03T00:00:00Z",
+ "vote_number": 78,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/78",
+ "seq": 84,
+ "link": "https://airaptr.github.io/prompt-lab/#ep125",
+ "prev": "ep124",
+ "next": "ep126",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep125.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep125.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "4m 9s",
+   "credits": "90.53",
+   "look": "One big swirling portal on a lit platform under the stars",
+   "bytes": 28483,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "f9215d4f92b3",
+   "sha256": "f9215d4f92b37db00e85f0d6a0158c7cce150324fbca7eb455084e3cda282e26",
+   "path": "versions/ep125/claude-opus-5.5/f9215d4f92b3.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep125/claude-opus-5.5/f9215d4f92b3.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep125/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "5m 42s",
+   "credits": "149.75",
+   "look": "Nexus Hub title, five named gates and a radar",
+   "bytes": 28385,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.min.js"
+   ],
+   "sha8": "e6ef753821e9",
+   "sha256": "e6ef753821e922170af5e6b20931ce5f03a737036f71a85af97b2a083bb08d17",
+   "path": "versions/ep125/gpt-6.2-astra/e6ef753821e9.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep125/gpt-6.2-astra/e6ef753821e9.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep125/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "4m 2s",
+   "credits": "122.07",
+   "look": "Glowing portals on a neon grid",
+   "bytes": 46344,
+   "remote_assets": [
+    "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+   ],
+   "sha8": "2638bcd5905c",
+   "sha256": "2638bcd5905c823dcf937d088dd0524af8bd01fffd5927e57e376601cac391d2",
+   "path": "versions/ep125/gemini-4-neon/2638bcd5905c.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep125/gemini-4-neon/2638bcd5905c.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep125/gemini-4-neon"
+  }
+ ]
+}

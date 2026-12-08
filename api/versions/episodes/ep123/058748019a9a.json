@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep123",
+ "ep": 123,
+ "slug": "fireplace",
+ "title": "A fireplace you can leave on",
+ "hook_title": "a wood fireplace in a dark room, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A simple wood fireplace burning in a dark room. Procedural fire shader, ember particles, crackle audio, warm flicker on stone walls. Tab and forget.",
+ "credit": "Prompt by localFirstTools",
+ "author": "localFirstTools",
+ "source_url": "https://kody-w.github.io/localFirstTools/the-fireplace.html",
+ "short_url": "https://youtube.com/shorts/rjWQn1h6Q1k",
+ "video_id": "rjWQn1h6Q1k",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep123.html",
+ "verdict": "Three fires in three different hearths",
+ "added": "2026-12-03T00:00:00Z",
+ "vote_number": 77,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/77",
+ "seq": 82,
+ "link": "https://airaptr.github.io/prompt-lab/#ep123",
+ "prev": "ep122",
+ "next": "ep124",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep123.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep123.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "1h 4m 7s",
+   "credits": "1459.16",
+   "look": "Stone wall, dark wood mantel, stacked logs",
+   "bytes": 76944,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net",
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"
+   ],
+   "sha8": "9a1cdbc59732",
+   "sha256": "9a1cdbc59732759cba629b16e53cd8bb33bbbe519b63547630574c3055bb8810",
+   "path": "versions/ep123/claude-opus-5.5/9a1cdbc59732.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep123/claude-opus-5.5/9a1cdbc59732.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep123/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "40m 54s",
+   "credits": "747.98",
+   "look": "Flames under a stone arch, logs glowing with cracks",
+   "bytes": 728005,
+   "remote_assets": [],
+   "sha8": "c753883a2f3c",
+   "sha256": "c753883a2f3c620ae5430a228b7fa3f3012000ad085b36fabc3e768505428998",
+   "path": "versions/ep123/gpt-6.2-astra/c753883a2f3c.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep123/gpt-6.2-astra/c753883a2f3c.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep123/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "4m 40s",
+   "credits": "84.36",
+   "look": "Brick firebox, crossed logs, sparks over the flames",
+   "bytes": 53925,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "9892f26612b2",
+   "sha256": "9892f26612b2e623d6e5c6cb974029353a7d8f38ff431d8763cc37a5d5b3603b",
+   "path": "versions/ep123/gemini-4-neon/9892f26612b2.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep123/gemini-4-neon/9892f26612b2.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep123/gemini-4-neon"
+  }
+ ]
+}

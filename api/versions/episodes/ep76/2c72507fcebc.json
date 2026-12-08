@@ -1,0 +1,79 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep76",
+ "ep": 76,
+ "slug": "house-tour",
+ "title": "A walkable home tour",
+ "hook_title": "a walkable farmhouse tour from a floor plan, three AIs",
+ "prompt": "Build a photoreal-style walkable home from a floor plan, as ONE self-contained index.html using three.js from a CDN, all geometry and materials made in code, no downloaded models or textures.\n\nThe plan: a single-storey 3-bedroom modern farmhouse of about 160 square metres for a fictional home builder, Cedar Row Homes, in Boise, Idaho. Build only the main rooms: entry, open living room, kitchen with island, covered patio and back yard. Close the doors on the rest.\n\nFirst trace the plan into one data object of walls, openings and rooms, and draw it as a 2D plan overlay in a corner so it can be checked against the 3D.\n\nLook: white oak floors, warm white walls, black window frames, a stone fireplace, quartz counters, soft afternoon sun through every window with long shadows. Style each room so it looks photographed and sells.\n\nInteraction: click-to-walk first-person movement with WASD and mouse, plus a guided tour button. On load, play a 12-second camera glide from the front door through the living room to the patio. Upgrades as options you can step into inside the room: two floor finishes, two kitchen counter colors and a pergola for the patio, with a running price starting at $489,000 and a small lead form that records which upgrades the buyer explored. It must run on a phone.",
+ "credit": "Our prompt, idea from @everestchris6",
+ "author": "@everestchris6",
+ "source_url": "https://www.youtube.com/watch?v=cspxeHGEk9Y&t=1427s",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Opus and Astra glide door to patio; Neon ends staring at a post",
+ "added": "2026-12-08T00:00:00Z",
+ "vote_number": 132,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/132",
+ "seq": 45,
+ "link": "https://airaptr.github.io/prompt-lab/#ep76",
+ "prev": "ep74",
+ "next": "ep77",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep76.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep76.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "43m 18s",
+   "credits": "693.8",
+   "look": "Front door, stone fireplace, patio and fire-pit yard, live traced plan",
+   "bytes": 118161,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+   ],
+   "sha8": "9106d37443c4",
+   "sha256": "9106d37443c43b6f83b0eb0eab342c0414faab556e7f201558a9012cd4395621",
+   "path": "versions/ep76/claude-opus-5.5/9106d37443c4.html",
+   "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2d45f3bab98438a9dbfb7350f8e34f917d8aec54/versions/ep76/claude-opus-5.5/9106d37443c4.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep76/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "9m 36s",
+   "credits": "219.13",
+   "look": "Cedar Row branded tour, $489,000 price bar, beamed patio",
+   "bytes": 42179,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js"
+   ],
+   "sha8": "0d385c3a85a5",
+   "sha256": "0d385c3a85a506949fac6f1243353f14adb3466f5ca9146540f3969eae85662f",
+   "path": "versions/ep76/gpt-6.2-astra/0d385c3a85a5.html",
+   "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2d45f3bab98438a9dbfb7350f8e34f917d8aec54/versions/ep76/gpt-6.2-astra/0d385c3a85a5.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep76/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "12m 44s",
+   "credits": "184.04",
+   "look": "Fireplace and chandelier, then a patio post mid-screen",
+   "bytes": 104199,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.168.0/build/three.module.js"
+   ],
+   "sha8": "e96451cb7245",
+   "sha256": "e96451cb7245f15b943d1f76e2e2b949a3136ec718d6d715a39ab9e63a33d38f",
+   "path": "versions/ep76/gemini-4-neon/e96451cb7245.html",
+   "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/2d45f3bab98438a9dbfb7350f8e34f917d8aec54/versions/ep76/gemini-4-neon/e96451cb7245.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep76/gemini-4-neon"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep122",
+ "ep": 122,
+ "slug": "museum-t-rex",
+ "title": "A T-Rex in an empty museum",
+ "hook_title": "a T-Rex skeleton in an empty museum at night, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A reverent, empty museum after closing — a procedural T-Rex skeleton stands mid-roar under a single spotlight while marble floors hold breath.",
+ "credit": "Prompt by localFirstTools",
+ "author": "localFirstTools",
+ "source_url": "https://kody-w.github.io/localFirstTools/museum-after-hours.html",
+ "short_url": "https://youtube.com/shorts/Zm1aFw48S5s",
+ "video_id": "Zm1aFw48S5s",
+ "guide": "https://airaptr.com/prompt-lab/guide/ep122.html",
+ "verdict": "Three open-jawed skeletons in the dark",
+ "added": "2026-12-03T00:00:00Z",
+ "vote_number": 76,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/76",
+ "seq": 81,
+ "link": "https://airaptr.github.io/prompt-lab/#ep122",
+ "prev": "ep120",
+ "next": "ep123",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep122.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep122.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "1h 28m 41s",
+   "credits": "2002.63",
+   "look": "Brown skeleton, jaws open, before blue arched windows on a checkered floor",
+   "bytes": 83724,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"
+   ],
+   "sha8": "296eaff2fd1d",
+   "sha256": "296eaff2fd1d82bc96f5eea4bd91dc2f4db51a09a610c29f06449f8f0c82416d",
+   "path": "versions/ep122/claude-opus-5.5/296eaff2fd1d.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep122/claude-opus-5.5/296eaff2fd1d.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep122/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "36m 34s",
+   "credits": "583.4",
+   "look": "Pale skeleton on a roped stand, beam of light, red banner, shiny floor",
+   "bytes": 320791,
+   "remote_assets": [],
+   "sha8": "ed10d2ab60cc",
+   "sha256": "ed10d2ab60ccc6a2a6ab8db83a9dabbde3c83810448ad25ec378b9e70ff006c5",
+   "path": "versions/ep122/gpt-6.2-astra/ed10d2ab60cc.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep122/gpt-6.2-astra/ed10d2ab60cc.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep122/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "6m 9s",
+   "credits": "96.83",
+   "look": "Gold skeleton on a dark stand with a Tyrannosaurus Rex plaque",
+   "bytes": 58532,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"
+   ],
+   "sha8": "798348b99681",
+   "sha256": "798348b99681687a492442f32e00728d6a9ac299f775d2e331589622275bc843",
+   "path": "versions/ep122/gemini-4-neon/798348b99681.html",
+   "commit": "fee2640d8cfff87712c329cd8c262f76a908e7af",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/fee2640d8cfff87712c329cd8c262f76a908e7af/versions/ep122/gemini-4-neon/798348b99681.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep122/gemini-4-neon"
+  }
+ ]
+}

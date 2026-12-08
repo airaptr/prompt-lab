@@ -2468,6 +2468,66 @@
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/41"
   },
   {
+   "id": "ep76",
+   "ep": 76,
+   "slug": "house-tour",
+   "title": "A walkable home tour",
+   "hook_title": "a walkable farmhouse tour from a floor plan, three AIs",
+   "prompt": "Build a photoreal-style walkable home from a floor plan, as ONE self-contained index.html using three.js from a CDN, all geometry and materials made in code, no downloaded models or textures.\n\nThe plan: a single-storey 3-bedroom modern farmhouse of about 160 square metres for a fictional home builder, Cedar Row Homes, in Boise, Idaho. Build only the main rooms: entry, open living room, kitchen with island, covered patio and back yard. Close the doors on the rest.\n\nFirst trace the plan into one data object of walls, openings and rooms, and draw it as a 2D plan overlay in a corner so it can be checked against the 3D.\n\nLook: white oak floors, warm white walls, black window frames, a stone fireplace, quartz counters, soft afternoon sun through every window with long shadows. Style each room so it looks photographed and sells.\n\nInteraction: click-to-walk first-person movement with WASD and mouse, plus a guided tour button. On load, play a 12-second camera glide from the front door through the living room to the patio. Upgrades as options you can step into inside the room: two floor finishes, two kitchen counter colors and a pergola for the patio, with a running price starting at $489,000 and a small lead form that records which upgrades the buyer explored. It must run on a phone.",
+   "credit": "Our prompt, idea from @everestchris6",
+   "author": "@everestchris6",
+   "source_url": "https://www.youtube.com/watch?v=cspxeHGEk9Y&t=1427s",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Opus and Astra glide door to patio; Neon ends staring at a post",
+   "added": "2026-12-08T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "43m 18s",
+     "credits": "693.8",
+     "look": "Front door, stone fireplace, patio and fire-pit yard, live traced plan",
+     "bytes": 118161,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+     ],
+     "sha256": "9106d37443c43b6f83b0eb0eab342c0414faab556e7f201558a9012cd4395621",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "9m 36s",
+     "credits": "219.13",
+     "look": "Cedar Row branded tour, $489,000 price bar, beamed patio",
+     "bytes": 42179,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js"
+     ],
+     "sha256": "0d385c3a85a506949fac6f1243353f14adb3466f5ca9146540f3969eae85662f",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "12m 44s",
+     "credits": "184.04",
+     "look": "Fireplace and chandelier, then a patio post mid-screen",
+     "bytes": 104199,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.168.0/build/three.module.js"
+     ],
+     "sha256": "e96451cb7245f15b943d1f76e2e2b949a3136ec718d6d715a39ab9e63a33d38f",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    }
+   ],
+   "vote_number": 132,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/132"
+  },
+  {
    "id": "ep77",
    "ep": 77,
    "slug": "eclipse-village",
@@ -5184,6 +5244,112 @@
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/84"
   },
   {
+   "id": "ep145",
+   "ep": 145,
+   "slug": "vector-drawing-studio",
+   "title": "A vector drawing app",
+   "hook_title": "a vector drawing app rebuilt from a prompt, four AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: Rebuild the app called Vector Drawing Studio. What the whole original app does: Vector Drawing Studio is a one-screen browser drawing app. It has a white 800×600 canvas in the middle, a tool strip on the left, a top bar and a properties panel on the right. - **Tools:** Select, Pen, Rectangle, Circle, Line, Text and Brush. You drag to draw a rectangle, a circle (sized from its centre outward) or a straight line. Brush records a freehand stroke. Pen and Text can be chosen but draw nothing. - **Select:** clicking a shape on the active layer selects it and puts a dashed blue box around it. - **Top bar:** fill and stroke colour pickers that apply to new shapes, plus Undo, Redo, Clear and Export SVG. Clear empties only the active layer. - **Layers panel:** lists the layers. Clicking one makes it active. Each layer has a show/hide (eye) button and a delete button, but the last remaining layer can't be deleted. \"Add Layer\" creates a new active layer. - **Property sliders:** - Fill opacity, stroke width, rotation (0–360°) and scale (0.1–3) change the selected shape live. - Blur and brightness only show and store a number; they have no visible effect. - The panel's own colour pickers and the line-cap menu do nothing. - **History:** every new shape and every Clear is recorded as a step. Undo and Redo move through those steps. - **Saving:** nothing is saved in the browser. Export SVG downloads `drawing-<timestamp>.svg` with the rectangles, circles and lines from visible layers, including their colours, stroke width, opacity, rotation and scale. Brush strokes are left out.",
+   "credit": "Prompt by localFirstTools",
+   "author": "localFirstTools",
+   "source_url": "https://kody-w.github.io/localFirstTools/apps/creative/vector-drawing-studio.html",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "A canvas, tool icons and a side panel in all four",
+   "added": "2026-12-08T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "10m 41s",
+     "credits": "131.85",
+     "look": "Dark editor, blue circle in a pale box, orange wavy line",
+     "bytes": 46253,
+     "remote_assets": [],
+     "sha256": "dbfddc0eb287d3580fbe8f02b41d2df9491fdcd0575917f72ca9914424f82aba",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "5m 27s",
+     "credits": "87.95",
+     "look": "Light editor, cream poster reading Signal study, orange circle",
+     "bytes": 24585,
+     "remote_assets": [],
+     "sha256": "b5e0c2ddefe60882015f2b26a92d03769f7060f256e65d3be2b4e1b789f104c7",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "7m 11s",
+     "credits": "352.21",
+     "look": "Dark editor, tilted blue square, red circle, orange block",
+     "bytes": 65244,
+     "remote_assets": [],
+     "sha256": "8ce34bfec2922ff15b414802d41fde8f6268ab8d0ad9aab04d01bc3783af01b3",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    }
+   ],
+   "vote_number": 133,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/133"
+  },
+  {
+   "id": "ep146",
+   "ep": 146,
+   "slug": "browser-pc",
+   "title": "A PC in the browser",
+   "hook_title": "the v86 PC emulator page rebuilt from one prompt, four AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: Rebuild the app called v86. What the whole original app does: v86 is a browser page that emulates an x86 PC and boots real operating systems locally. The first screen is an OS picker: a table of about 90 ready-made systems, including Linux distributions, BSDs, Unix-like systems, BeOS/Haiku, AROS, Plan 9, ReactOS, Windows 1.01 through 2000, DOS variants, hobby kernels and 512-byte bootsector games. Each row shows name, size, UI type (graphical or text), family, 16/32-bit, modern/historic status, license, language, boot medium and notes. Clicking a row opens `?profile=name` and boots that system. Filter checkboxes narrow the table by family, UI, medium, size, status, license, architecture and language. There is also a \"Reset filters\" link. The Setup section builds a custom machine. You can load local CD, floppy (two), hard disk (two), bzImage kernel, initrd, BIOS and VGA BIOS files, or create empty floppy or hard disks. The page says images are not uploaded. Other settings are RAM, video memory, network proxy presets (none, inbrowser, public relay, wisp, fetch), network card (ne2k or virtio), MTU, disabling audio, experimental ACPI and boot order. \"Start Emulation\" boots the machine. While it runs, the controls are: pause/reset/exit; send Ctrl-Alt-Del or Alt-Tab; download disk images; insert floppy or CD images; save or load state files; memory dump; network capture; mouse toggle/lock; fullscreen; screenshot; mute; theatre mode; zoom-to-fit; scale; and hide UI. A stats panel shows runtime, speed, disk, 9p, network, VGA and mouse info. Files can be sent to and fetched from the guest, and a phone text box handles mobile typing. Everything is saved as downloads: state, disk and memory dumps, screenshots and network logs.",
+   "credit": "Prompt by localFirstTools",
+   "author": "localFirstTools",
+   "source_url": "https://kody-w.github.io/localFirstTools/apps/development/copyshvm.html",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Neon shows a C:\\> prompt; Opus and Fable: No bootable device",
+   "added": "2026-12-08T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "21m 26s",
+     "credits": "371.22",
+     "look": "Dark v86 page, rows of control buttons, No bootable device message",
+     "bytes": 101245,
+     "remote_assets": [],
+     "sha256": "05813a1d9c86563ed81a54109f493a5766b338029701c9033b43cbd5af889e7d",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "14m 7s",
+     "credits": "249.68",
+     "look": "Light System library page, retro computer drawing, catalog table below",
+     "bytes": 10725118,
+     "remote_assets": [],
+     "sha256": "b136f7f86f8cf89fb42235007b7e45943bc9e855f11cab292a9515103d80ab8f",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "11m 0s",
+     "credits": "231.07",
+     "look": "Boot text and a C:\\> prompt above a white Machine Stats panel",
+     "bytes": 138827,
+     "remote_assets": [],
+     "sha256": "0ee8bd9927e17078a0093d6a7afc263f5dfee295678b9a0af7cd9974bf26d1cf",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    }
+   ],
+   "vote_number": 134,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/134"
+  },
+  {
    "id": "ep148",
    "ep": 148,
    "slug": "book-factory",
@@ -5847,6 +6013,59 @@
    ],
    "vote_number": 115,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/115"
+  },
+  {
+   "id": "ep171",
+   "ep": 171,
+   "slug": "orbit-ship",
+   "title": "A spacecraft above Earth",
+   "hook_title": "a large spacecraft in low Earth orbit, three AIs",
+   "prompt": "Build an interactive real-time 3D scene as ONE self-contained HTML file: a large\ninterplanetary spacecraft in low Earth orbit. I want the highest visual quality\nyou can achieve, and the space environment must be as beautiful as the ship\nitself, so that I can admire the horizon, not only the model.\n\nHARD CONSTRAINTS\n- A single .html file with inline CSS and JavaScript. No external libraries,\n  no CDN, no image or model files, no network requests. It must work offline\n  by double-clicking the file.\n- Raw WebGL 2. All geometry, textures and noise are generated procedurally\n  in code at load time.\n- All UI text in English.\n- Must run in current Chrome, Edge, Firefox and Safari, on desktop and phone.\n\nTHE SPACECRAFT (original design, about 140 m long, not a copy of any real\nor fictional vehicle)\n- Bow command module with a docking port and a band of windows.\n- Forward hull with painted panel seams, window rows, hatches, handrails,\n  flanges and an orange accent band.\n- A rotating habitat ring (about 26 m radius) on a hub, with spokes, tension\n  cables and lit windows. The ring must actually rotate.\n- A docked crew capsule with its own service module and small solar panels.\n- A high-gain dish antenna on a boom, whip antennas, a sensor mast.\n- A long lattice truss carrying six propellant tanks wrapped in crinkled\n  gold insulation foil, plus cargo pods and pipes.\n- Two large solar wings with visible cells and bus bars; four radiator\n  panels with coolant tubes.\n- Aft: a shadow shield, engine module, and a cluster of five engine bells\n  with turbopumps and plumbing.\n- RCS thruster quads, navigation lights (red/green/white, some blinking),\n  floodlights, and two astronauts on EVA with tethers.\n- No part may intersect another part. Check clearances.\n\nTHE ENVIRONMENT\n- Earth seen from about 420 km altitude, filling the lower part of the view\n  with a curved horizon. Procedural continents, oceans, mountains, deserts\n  and vegetation; a cloud layer that casts shadows on the ground; sun glint\n  on the sea. The ground must drift slowly beneath the ship.\n- A physically based atmosphere (Rayleigh + Mie scattering): thin blue limb,\n  orange-red band at the terminator, reddened Sun near the horizon.\n- Night side with city lights clustered along coasts, visible through gaps\n  in the clouds.\n- Sun with glare, a Moon with phase, a dense starfield and the Milky Way\n  with dust lanes.\n\nLIGHTING AND RENDERING\n- HDR pipeline, bloom, filmic tone mapping, MSAA, dithering against banding.\n- Physically based materials: painted metal, gold foil, glass, solar cells.\n- Shadow mapping so the ship shadows itself (ring on the wings, and so on).\n- Environment reflections and ambient light taken from the actual sky and\n  Earth, so the hull picks up blue earthshine.\n- Engine exhaust: bright blue plumes with shock diamonds, glowing bell\n  interiors, and exhaust light on nearby structure.\n\nINTERACTION\n- Mouse drag to orbit, wheel to zoom, right-drag or Shift+drag to pan,\n  double-click to reset. Touch: one finger orbit, pinch zoom. Smooth damping.\n- A \"Sun\" slider that moves the Sun around the orbit from night through\n  sunrise to full day, updating all lighting, the atmosphere and the ship's\n  shadows live. When the ship is in Earth's shadow it must go dark.\n- Buttons: Engines on/off, Auto-rotate, Quality (Low/Medium/High/Ultra),\n  Fullscreen, Hide UI. Keyboard shortcuts for each.\n- Eight camera presets with smooth transitions: Hero shot, Sunrise, Engines,\n  Habitat ring, Bridge, Over Earth, Night side, Wide orbit.\n- Automatic quality reduction if the frame rate is low.\n- A loading screen with progress text, and a clear message if WebGL 2 is\n  missing.\n\nQUALITY BAR\n- It should look like a frame from a high-end space documentary, from every\n  camera angle and at every Sun position, both in close-up and from far away.\n- Before you finish: render it, look at the result from several angles,\n  and fix what looks wrong (noise, intersections, blown-out highlights,\n  flat or blurry surfaces).\n\nDeliver the complete file.",
+   "credit": "Prompt by @vib3coded",
+   "author": "@vib3coded",
+   "source_url": "https://x.com/vib3coded/status/2128101809130770468",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Three ringed ships with blue engine plumes",
+   "added": "2026-12-08T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "2h 8m 13s",
+     "credits": "1685.16",
+     "look": "Pale ship with a big ring, gold tanks and blue plumes over a dim blue Earth",
+     "bytes": 141519,
+     "remote_assets": [],
+     "sha256": "97a6257f1cf006177970c0c13a9599994bcc963626214f9ec174a29e5756f4af",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "13m 18s",
+     "credits": "267.85",
+     "look": "'Meridian IX': ringed ship, gold tanks, blue solar wings, camera buttons",
+     "bytes": 47442,
+     "remote_assets": [],
+     "sha256": "72da3950fc8736bdfa80ca1efd324f697659d59e75e586d8834d87a860769546",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "19m 44s",
+     "credits": "353.08",
+     "look": "White ringed ship with an orange stripe, gold tanks and a hazy blue Earth",
+     "bytes": 128251,
+     "remote_assets": [],
+     "sha256": "0c374b8476019116cc8be162008fb4a113913b8846e884da94a8a1534e4bdcfb",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    }
+   ],
+   "vote_number": 135,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/135"
   },
   {
    "id": "ep176",
@@ -7389,6 +7608,288 @@
    ],
    "vote_number": 131,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/131"
+  },
+  {
+   "id": "ep212",
+   "ep": 212,
+   "slug": "caffeine-cut",
+   "title": "A caffeine explainer, side by side",
+   "hook_title": "a caffeine explainer page in one HTML file, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: Vs wrote the same explainer animation in code: one prompt, one HTM. Make it a finished, polished piece that shows off on screen.",
+   "credit": "Our prompt, idea from u/Fresh-Resolution182",
+   "author": "u/Fresh-Resolution182",
+   "source_url": "https://www.reddit.com/r/ArtificialInteligence/comments/1y058uq/fable_52_vs_gpt62_astra_wrote_the_same_explainer/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Opus and Neon play the explainer; Astra shows a Play button",
+   "added": "2026-12-08T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "8m 22s",
+     "credits": "157.81",
+     "look": "Two stacked panels: coffee bean, caffeine molecule, sleepy adenosine blobs filling a SLEEPY meter",
+     "bytes": 36909,
+     "remote_assets": [],
+     "sha256": "ff04fd03ac33daa6200555a5e23644bfd7462cc5f5371ad057093a26f1c73072",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "2m 39s",
+     "credits": "62.34",
+     "look": "'The Caffeine Cut.': two bean drawings side by side, a scene list and a Play button at 0:00",
+     "bytes": 16510,
+     "remote_assets": [],
+     "sha256": "d90fef00aea507666447ccecc35b43f6c6c50bc20e0c7fd9e028fee19780f56a",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "5m 50s",
+     "credits": "231.09",
+     "look": "Two side-by-side panels: title card, bean, caffeine molecule, adenosine and a SLEEPY meter",
+     "bytes": 69719,
+     "remote_assets": [],
+     "sha256": "a81bbe90a51701eb050b0f684d947e866220d81282df894d267996401222702d",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    }
+   ],
+   "vote_number": 136,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/136"
+  },
+  {
+   "id": "ep213",
+   "ep": 213,
+   "slug": "self-playing-fps",
+   "title": "A 3D shooter that plays itself",
+   "hook_title": "a 3D shooter that plays itself, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A playable 3D FPS , and the entire game fits in a 1. Make it a finished, polished piece that shows off on screen.",
+   "credit": "Our prompt, idea from u/Previous_Foot_5328",
+   "author": "u/Previous_Foot_5328",
+   "source_url": "https://www.reddit.com/r/myclaw/comments/1xxq5xz/anthropic_engineer_built_a_playable_3d_fps_with/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Opus fights on its own; Astra waits for keys; Neon takes hits",
+   "added": "2026-12-08T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "6m 16s",
+     "credits": "138.82",
+     "look": "Salt flats shooter on autopilot: kill feed, wave 2, score up to 1800",
+     "bytes": 42427,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "be91fb3a9ca6a495ed7092c8ddc025facd6e0fdce7c26e2668a910ef9879e054",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "4m 56s",
+     "credits": "120.14",
+     "look": "Refinery yard with hovering drones, left in manual mode at 00 / 06",
+     "bytes": 29460,
+     "remote_assets": [],
+     "sha256": "00c1000913a6eaeba71132b8e2aa9acc1d9ce63ccb43bf21cc6f991802851fd4",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "5m 53s",
+     "credits": "316.38",
+     "look": "Concrete bunker, robots and drones close in, health drops, score 0",
+     "bytes": 77720,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"
+     ],
+     "sha256": "3c8d29471a866660f3491008f3edb7682fce7cdc6cd8a42704395ff53b41838d",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    }
+   ],
+   "vote_number": 137,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/137"
+  },
+  {
+   "id": "ep214",
+   "ep": 214,
+   "slug": "glassblower-bench",
+   "title": "A glassblower's bench",
+   "hook_title": "a glassblower's bench from one prompt, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: a glassblower's bench where a clear glass rod turns in a torch flame, glows orange as it heats, then sags and bends as it softens, with the camera slowly circling.",
+   "credit": "Our prompt, idea from u/Glassape",
+   "author": "u/Glassape",
+   "source_url": "https://www.reddit.com/r/computergraphics/comments/1y48y4w/simulating_borosilicate_going_from_stiff_to_soft/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Neon bends a glowing rod; Opus glows a tip; Astra stays at 24 °C",
+   "added": "2026-12-08T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "5m 49s",
+     "credits": "106.29",
+     "look": "Dark bench, brass torch, a glowing orange tip, Softening then Cooling labels",
+     "bytes": 24924,
+     "remote_assets": [
+      "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "https://unpkg.com/three@0.160.0/examples/jsm/"
+     ],
+     "sha256": "819df084743b3e8c2d760e35b05e6fff3a50dd894e78eabf8524a1abbba2d28a",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "3m 51s",
+     "credits": "75",
+     "look": "Lampworking page: torch, rods on the bench, glass temperature 24 °C",
+     "bytes": 15111,
+     "remote_assets": [],
+     "sha256": "c4cf31ea35b9efb1780676b7de240e641f2c110df9694d84cee89ace60fb06fc",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "6m 1s",
+     "credits": "425.02",
+     "look": "Orange-hot rod bent over a torch, sparks rising, then a blue flame",
+     "bytes": 45315,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "6d82800b8453f8c6a6901139903e2e49157872b847a72549d74b4548205a3122",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    }
+   ],
+   "vote_number": 138,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/138"
+  },
+  {
+   "id": "ep215",
+   "ep": 215,
+   "slug": "sagrada-light",
+   "title": "Morning light in the Sagrada Família",
+   "hook_title": "the Sagrada Família nave at 9 a.m., three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A live in-browser 3D interior of the Sagrada Família at 9 a.m., built with MiniMax M4. The east windows pour blue and green light down the nave, beams land on the pews, and as the hour moves on the colour climbs the columns. No video or pre-render; it runs in the page.",
+   "credit": "Our prompt, idea from @0xagentera",
+   "author": "@0xagentera",
+   "source_url": "https://x.com/0xagentera/status/2129235328997429248",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Three naves with ticking clocks and blue-green glass",
+   "added": "2026-12-08T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "12m 4s",
+     "credits": "203.53",
+     "look": "Misty nave, blue beams through tall windows, clock from 9:06",
+     "bytes": 26198,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+     ],
+     "sha256": "8b07ea7abe2b6e7b62aa1cc8ff2be5e480f3ca55a1198d5b1b612114171a3050",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "6m 16s",
+     "credits": "88.99",
+     "look": "Branching columns, rose window, coloured light on the pews",
+     "bytes": 16622,
+     "remote_assets": [],
+     "sha256": "9e776f94c04c62a65b9e0032247fdc2f52cc2dc22fec8e99ae86e80b6506c5b9",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "7m 48s",
+     "credits": "440.23",
+     "look": "Green glass on the columns, clock runs 9:16 to 9:57",
+     "bytes": 55339,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.162.0/build/three.module.js"
+     ],
+     "sha256": "7b117cb7f1f48ba6cf7682549b1d6a32fa2d36f58f34ead3054fa8c4541cb748",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    }
+   ],
+   "vote_number": 139,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/139"
+  },
+  {
+   "id": "ep216",
+   "ep": 216,
+   "slug": "rail-grind",
+   "title": "A rail grind on a snowy slope",
+   "hook_title": "a rail grind on a snowy slope, stacked, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: A stacked comparison video of the same prompt run on two models (36 and 25 minutes of build time). Each half shows a third-person rider sliding along a long rail on a snowy slope with a pine forest behind. The post shares no prompt and does not say outright that it runs in a browser, so treat the web-page part as unconfirmed.",
+   "credit": "Our prompt, idea from @N1njaCodex",
+   "author": "@N1njaCodex",
+   "source_url": "https://x.com/N1njaCodex/status/2129293602824327325",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Skiers in 3D, snowboarders on a rail, trick names",
+   "added": "2026-12-08T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "6m 56s",
+     "credits": "117.56",
+     "look": "Two low-poly skiers on snowy slopes, a pink sky above one half",
+     "bytes": 26572,
+     "remote_assets": [],
+     "sha256": "e5b79ac7fd125a37b56d1abed502ac06db879d9fc707d34dde25f4661e13be23",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "5m 35s",
+     "credits": "81.99",
+     "look": "Two snowboarders, orange 01 and teal 02, on rails before pines",
+     "bytes": 18531,
+     "remote_assets": [],
+     "sha256": "297443263c93b1d8b7934da67421e4a4e1b8306ae626fcfd78b16088b25009f9",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "5m 47s",
+     "credits": "119.75",
+     "look": "Two skiers on rails with speed readouts and trick names",
+     "bytes": 53940,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+     ],
+     "sha256": "60347426153ece56e6f24be69380def8f38daccd09774e9142f24cd68da77f66",
+     "commit": "2d45f3bab98438a9dbfb7350f8e34f917d8aec54"
+    }
+   ],
+   "vote_number": 140,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/140"
   }
  ]
 }
