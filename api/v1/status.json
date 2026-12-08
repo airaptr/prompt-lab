@@ -2,8 +2,8 @@
  "schema": "rapp-prompt-lab-status/1.0",
  "generated": "2026-12-08T00:00:00Z",
  "summary": {
-  "episodes": 140,
-  "builds": 420,
+  "episodes": 141,
+  "builds": 423,
   "models": 3
  },
  "last": "ep216"
