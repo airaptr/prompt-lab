@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep224",
+ "ep": 224,
+ "slug": "train-in-snow",
+ "title": "A steam train in the snow",
+ "hook_title": "a steam train crossing a snowy trestle, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: a steam train winding through snowy mountains at dusk, warm light in its windows, smoke trailing, crossing a tall wooden trestle, the camera following alongside.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://youtube.com/shorts/neMZl5-Y9PE",
+ "video_id": "neMZl5-Y9PE",
+ "guide": null,
+ "verdict": "A train with lit windows on a trestle in all three",
+ "added": "2026-12-08T00:00:00Z",
+ "vote_number": 149,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/149",
+ "seq": 149,
+ "link": "https://airaptr.github.io/prompt-lab/#ep224",
+ "prev": "ep223",
+ "next": "ep225",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep224.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep224.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "9m 3s",
+   "credits": "177.68",
+   "look": "Dark 3D train on a trestle, glowing coaches, thick smoke, falling snow",
+   "bytes": 34643,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "920d20f0f545",
+   "sha256": "920d20f0f5450d5b5e118dbe6624a32c244eb62d1eae2fc1de40d1057b397307",
+   "path": "versions/ep224/claude-opus-5.5/920d20f0f545.html",
+   "commit": "d2e4f42886fb5c8486bb4b84e1705e8a14b8b3d5",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/d2e4f42886fb5c8486bb4b84e1705e8a14b8b3d5/versions/ep224/claude-opus-5.5/920d20f0f545.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep224/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "3m 10s",
+   "credits": "83.44",
+   "look": "Flat painted train on a long wooden trestle, pink peaks, full moon",
+   "bytes": 15224,
+   "remote_assets": [],
+   "sha8": "bc75753d55ad",
+   "sha256": "bc75753d55adfb6e53120ca3ea5dc9a61f6c0c8622daf0d136b7bbb40fa5718b",
+   "path": "versions/ep224/gpt-6.2-astra/bc75753d55ad.html",
+   "commit": "d2e4f42886fb5c8486bb4b84e1705e8a14b8b3d5",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/d2e4f42886fb5c8486bb4b84e1705e8a14b8b3d5/versions/ep224/gpt-6.2-astra/bc75753d55ad.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep224/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "6m 23s",
+   "credits": "103.41",
+   "look": "Blue 3D pine forest, lit coaches on a trestle, trees block the view",
+   "bytes": 63594,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "a25eeb787a6c",
+   "sha256": "a25eeb787a6cde757e520c22806c98deb4a21395b5cfe2f972d4164b75feec8d",
+   "path": "versions/ep224/gemini-4-neon/a25eeb787a6c.html",
+   "commit": "d2e4f42886fb5c8486bb4b84e1705e8a14b8b3d5",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/d2e4f42886fb5c8486bb4b84e1705e8a14b8b3d5/versions/ep224/gemini-4-neon/a25eeb787a6c.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep224/gemini-4-neon"
+  }
+ ]
+}

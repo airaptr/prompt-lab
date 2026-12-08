@@ -1,8 +1,44 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-08T00:00:00Z",
- "count": 149,
+ "count": 151,
  "episodes": [
+  {
+   "fastest_s": 126,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/151",
+   "added": "2026-12-08T00:00:00Z",
+   "id": "ep226",
+   "ep": 226,
+   "title": "Paper lanterns on a river",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep226.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep226",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 371,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/150",
+   "added": "2026-12-08T00:00:00Z",
+   "id": "ep225",
+   "ep": 225,
+   "title": "A 3D game demo in the browser",
+   "author": "@xikhar",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep225.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep225",
+   "short_url": "https://youtube.com/shorts/iulm7003KGQ"
+  },
   {
    "fastest_s": 190,
    "fastest_model": "gpt-6.2-astra",
