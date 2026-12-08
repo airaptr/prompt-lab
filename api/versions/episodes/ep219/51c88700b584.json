@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep219",
+ "ep": 219,
+ "slug": "lighthouse-isle",
+ "title": "A tiny lighthouse island",
+ "hook_title": "a tabletop lighthouse island diorama, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: a cozy tabletop diorama of a tiny lighthouse island: waves lapping the rocks, a keeper's cottage with a glowing window, gulls circling, the lighthouse beam sweeping, and the camera turning slowly around it.",
+ "credit": "Our prompt, idea from u/NoSnow3271",
+ "author": "u/NoSnow3271",
+ "source_url": "https://www.reddit.com/r/threejs/comments/1y83dzz/we_opensourced_3822_cozy_singlefile_threejs_3d/",
+ "short_url": "https://youtube.com/shorts/3L9lmwY0wx0",
+ "video_id": "3L9lmwY0wx0",
+ "guide": null,
+ "verdict": "Three islands, three lit lighthouses, gulls in the air",
+ "added": "2026-12-08T00:00:00Z",
+ "vote_number": 144,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/144",
+ "seq": 144,
+ "link": "https://airaptr.github.io/prompt-lab/#ep219",
+ "prev": "ep218",
+ "next": "ep220",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep219.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep219.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "7m 28s",
+   "credits": "157.24",
+   "look": "Red-striped tower on a round dish, clouds hung on strings",
+   "bytes": 28281,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://unpkg.com/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "fa8244880e55",
+   "sha256": "fa8244880e55119d3ede16abc39509f38aef461e74a8836d7a88e608c7ac42f3",
+   "path": "versions/ep219/claude-opus-5.5/fa8244880e55.html",
+   "commit": "4998696334de926958015522548d3ce8fcbb8eb0",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/4998696334de926958015522548d3ce8fcbb8eb0/versions/ep219/claude-opus-5.5/fa8244880e55.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep219/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "2m 54s",
+   "credits": "83.1",
+   "look": "Storybook island with pine trees and a titled frame",
+   "bytes": 14023,
+   "remote_assets": [],
+   "sha8": "82dddac5b2ae",
+   "sha256": "82dddac5b2aeb6cddc75318ebfbe0e894715c51f69e2849532e99e1ee9516d22",
+   "path": "versions/ep219/gpt-6.2-astra/82dddac5b2ae.html",
+   "commit": "4998696334de926958015522548d3ce8fcbb8eb0",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/4998696334de926958015522548d3ce8fcbb8eb0/versions/ep219/gpt-6.2-astra/82dddac5b2ae.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep219/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "5m 3s",
+   "credits": "84.64",
+   "look": "Dark night island, red boat, chimney smoke puffs",
+   "bytes": 48501,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "a4bf6b56f78d",
+   "sha256": "a4bf6b56f78dd83c81526b2041851d7f5d3f85dd98cf45991b33042872d74126",
+   "path": "versions/ep219/gemini-4-neon/a4bf6b56f78d.html",
+   "commit": "4998696334de926958015522548d3ce8fcbb8eb0",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/4998696334de926958015522548d3ce8fcbb8eb0/versions/ep219/gemini-4-neon/a4bf6b56f78d.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep219/gemini-4-neon"
+  }
+ ]
+}
