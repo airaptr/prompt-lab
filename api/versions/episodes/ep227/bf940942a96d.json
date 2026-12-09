@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep227",
+ "ep": 227,
+ "slug": "clockwork-orrery",
+ "title": "A brass clockwork orrery",
+ "hook_title": "a brass clockwork orrery, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: a brass clockwork orrery on a desk: planets on gear arms turning at their own speeds around a glowing sun, gears meshing below, the camera circling slowly.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://youtube.com/shorts/cjkvAJBy1OI",
+ "video_id": "cjkvAJBy1OI",
+ "guide": null,
+ "verdict": "Three brass orreries, three different rooms",
+ "added": "2026-12-09T00:00:00Z",
+ "vote_number": 152,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/152",
+ "seq": 151,
+ "link": "https://airaptr.github.io/prompt-lab/#ep227",
+ "prev": "ep225",
+ "next": "ep228",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep227.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep227.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "4m 14s",
+   "credits": "85.93",
+   "look": "Glowing sun on a brass stand, ringed planet, gears in the base, dark wood",
+   "bytes": 20530,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "1c6caad9adf9",
+   "sha256": "1c6caad9adf9902af5f0b32f24ac86597a1b4e1f572288acfd0c501b88f32e66",
+   "path": "versions/ep227/claude-opus-5.5/1c6caad9adf9.html",
+   "commit": "1fd548dcde3599a3c0633e4b7001197399a8c5e4",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/1fd548dcde3599a3c0633e4b7001197399a8c5e4/versions/ep227/claude-opus-5.5/1c6caad9adf9.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep227/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "2m 26s",
+   "credits": "77.95",
+   "look": "Labeled planets on brass arms over a green dial of gears, on a cream page",
+   "bytes": 16125,
+   "remote_assets": [],
+   "sha8": "7e5fd40db115",
+   "sha256": "7e5fd40db1156a4b7273a1b34166289070c62fc7d7fa36e74b70804eeb9e333a",
+   "path": "versions/ep227/gpt-6.2-astra/7e5fd40db115.html",
+   "commit": "1fd548dcde3599a3c0633e4b7001197399a8c5e4",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/1fd548dcde3599a3c0633e4b7001197399a8c5e4/versions/ep227/gpt-6.2-astra/7e5fd40db115.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep227/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "5m 46s",
+   "credits": "223.98",
+   "look": "Fiery sun inside a zodiac ring, stacked gears, a paper chart on the desk",
+   "bytes": 56297,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "c20abcb8fa9f",
+   "sha256": "c20abcb8fa9fe419515caf04f0fd4aec8dce0d5f5584b3812c38529d2bdb7888",
+   "path": "versions/ep227/gemini-4-neon/c20abcb8fa9f.html",
+   "commit": "1fd548dcde3599a3c0633e4b7001197399a8c5e4",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/1fd548dcde3599a3c0633e4b7001197399a8c5e4/versions/ep227/gemini-4-neon/c20abcb8fa9f.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep227/gemini-4-neon"
+  }
+ ]
+}

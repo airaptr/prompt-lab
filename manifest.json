@@ -8478,8 +8478,8 @@
    "credit": "Prompt by Prompt Lab",
    "author": "Prompt Lab",
    "source_url": "https://airaptr.github.io/prompt-lab/",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
-   "video_id": "",
+   "short_url": "https://youtube.com/shorts/cjkvAJBy1OI",
+   "video_id": "cjkvAJBy1OI",
    "guide": null,
    "verdict": "Three brass orreries, three different rooms",
    "added": "2026-12-09T00:00:00Z",
@@ -8536,8 +8536,8 @@
    "credit": "Prompt by Prompt Lab",
    "author": "Prompt Lab",
    "source_url": "https://airaptr.github.io/prompt-lab/",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
-   "video_id": "",
+   "short_url": "https://youtube.com/shorts/JotjY8kw9pk",
+   "video_id": "JotjY8kw9pk",
    "guide": null,
    "verdict": "Three gear-winged butterflies among metal flowers",
    "added": "2026-12-09T00:00:00Z",
@@ -8640,6 +8640,114 @@
    ],
    "vote_number": 154,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/154"
+  },
+  {
+   "id": "ep230",
+   "ep": 230,
+   "slug": "shooting-star",
+   "title": "A shooting star over the city",
+   "hook_title": "a shooting star over a city skyline at night, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. A city skyline at night, quiet and still, then a bright shooting star streaks across the sky and a few windows light up.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Neon and Astra land a bright shooting star",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "1m 25s",
+     "credits": "34.1",
+     "look": "Crescent moon over tall towers with red roof lights and a faint streak",
+     "bytes": 10071,
+     "remote_assets": [],
+     "sha256": "6032bfb2f6238677e7c9bf48271a479e9f115d520c163dfd337de80284aa97f0",
+     "commit": "48821deee3d24aa79be9a35ae9709d4e680f32a3"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "1m 33s",
+     "credits": "46.42",
+     "look": "'City of Wishes': purple skyline over water, a glowing star streaks by",
+     "bytes": 10590,
+     "remote_assets": [],
+     "sha256": "42f2ad5100ece91c04ff2c64913babf6338893170f7b52f38533503bfb34a210",
+     "commit": "48821deee3d24aa79be9a35ae9709d4e680f32a3"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "3m 51s",
+     "credits": "50.39",
+     "look": "Blue-white shooting star, crescent moon, windows glowing over water",
+     "bytes": 43317,
+     "remote_assets": [],
+     "sha256": "baa8ba4a0aa2a240f96d6aaef441c7c63276f01e462110006633e6f5c9966a41",
+     "commit": "48821deee3d24aa79be9a35ae9709d4e680f32a3"
+    }
+   ],
+   "vote_number": 155,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/155"
+  },
+  {
+   "id": "ep231",
+   "ep": 231,
+   "slug": "ice-cream-melt",
+   "title": "Strawberry ice cream melting",
+   "hook_title": "a strawberry ice cream cone melting in the sun, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. A scoop of strawberry ice cream on a cone slowly melts in summer sun, drips running down the cone, with a timer counting minutes.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Three strawberry cones, pink drips, a running timer",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "5m 13s",
+     "credits": "110.4",
+     "look": "3D pink scoop on a wire stand over a checked cloth, a 'Melted' % bar",
+     "bytes": 19809,
+     "remote_assets": [
+      "https://unpkg.com/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "2773000e906f134698373a6bc6e3922c5c814151a8f17828a4444270b0dd195e",
+     "commit": "1bfda13bde829e80f5306e27ba3ba286d3e18d0c"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "1m 52s",
+     "credits": "46.94",
+     "look": "'Strawberry Melt.' poster: cartoon cone by the sea, a melt timer",
+     "bytes": 14071,
+     "remote_assets": [],
+     "sha256": "9dc3ea4da12967d7e4384e949c51e9957a4349094801442136caeca45dbbae99",
+     "commit": "1bfda13bde829e80f5306e27ba3ba286d3e18d0c"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "4m 32s",
+     "credits": "57.43",
+     "look": "Glossy pink scoop on a wire stand, drips run down, sun exposure clock",
+     "bytes": 50464,
+     "remote_assets": [],
+     "sha256": "726e94ef5fe8b6e93403a0fad30add4e77bf707d6277d126ef0def31789872c4",
+     "commit": "1bfda13bde829e80f5306e27ba3ba286d3e18d0c"
+    }
+   ],
+   "vote_number": 156,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/156"
   }
  ]
 }
