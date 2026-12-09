@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep239",
+ "ep": 239,
+ "slug": "honey-drip",
+ "title": "Honey pouring onto toast",
+ "hook_title": "honey pouring from a wooden spoon onto toast, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. Golden honey pours slowly from a wooden spoon onto toast, folding over itself and catching the light.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Three spoons, three honey pours onto toast",
+ "added": "2026-12-09T00:00:00Z",
+ "vote_number": 164,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/164",
+ "seq": 162,
+ "link": "https://airaptr.github.io/prompt-lab/#ep239",
+ "prev": "ep238",
+ "next": null,
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep239.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep239.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "13m 56s",
+   "credits": "191.87",
+   "look": "Wooden spoon over toast on a board; the honey coils where it lands",
+   "bytes": 23730,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "c2d8f4e20fdf",
+   "sha256": "c2d8f4e20fdf42a66194d6e887681b3e3ca430a28b8d41a1bb325f5c58bef2eb",
+   "path": "versions/ep239/claude-opus-5.5/c2d8f4e20fdf.html",
+   "commit": "f31cd848b23e31bda494e24b7fa21b802c2d2944",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/f31cd848b23e31bda494e24b7fa21b802c2d2944/versions/ep239/claude-opus-5.5/c2d8f4e20fdf.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep239/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "4m 16s",
+   "credits": "52.87",
+   "look": "'Slow Gold.' poster: a wooden spoon pours onto toast on a plate",
+   "bytes": 13265,
+   "remote_assets": [],
+   "sha8": "13c6db07e447",
+   "sha256": "13c6db07e44772f17a43101edcd207b142a3e8c31ae4b5379f138e1599238129",
+   "path": "versions/ep239/gpt-6.2-astra/13c6db07e447.html",
+   "commit": "f31cd848b23e31bda494e24b7fa21b802c2d2944",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/f31cd848b23e31bda494e24b7fa21b802c2d2944/versions/ep239/gpt-6.2-astra/13c6db07e447.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep239/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "8m 25s",
+   "credits": "115.11",
+   "look": "Close-up: pale honey from a dark spoon loops on toast on a plate",
+   "bytes": 51557,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js"
+   ],
+   "sha8": "f7ec7e3ef51d",
+   "sha256": "f7ec7e3ef51d640ba3e8e683f88c4ce6b304be9d52121100812f7657576237c6",
+   "path": "versions/ep239/gemini-4-neon/f7ec7e3ef51d.html",
+   "commit": "f31cd848b23e31bda494e24b7fa21b802c2d2944",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/f31cd848b23e31bda494e24b7fa21b802c2d2944/versions/ep239/gemini-4-neon/f7ec7e3ef51d.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep239/gemini-4-neon"
+  }
+ ]
+}

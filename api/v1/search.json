@@ -1,8 +1,80 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-09T00:00:00Z",
- "count": 159,
+ "count": 162,
  "episodes": [
+  {
+   "fastest_s": 256,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/164",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep239",
+   "ep": 239,
+   "title": "Honey pouring onto toast",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep239.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep239",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 137,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/163",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep238",
+   "ep": 238,
+   "title": "A zen garden that rakes itself",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep238.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep238",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 95,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/162",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep237",
+   "ep": 237,
+   "title": "Through Saturn's rings",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep237.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep237",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 118,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/161",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep236",
+   "ep": 236,
+   "title": "A lit fountain at night",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep236.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep236",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 297,
    "fastest_model": "claude-opus-5.5",
@@ -40,24 +112,6 @@
    "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
   },
   {
-   "fastest_s": 444,
-   "fastest_model": "claude-opus-5.5",
-   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/158",
-   "added": "2026-12-09T00:00:00Z",
-   "id": "ep233",
-   "ep": 233,
-   "title": "Sunrise on snowy peaks",
-   "author": "Prompt Lab",
-   "models": [
-    "claude-opus-5.5",
-    "gpt-6.2-astra",
-    "gemini-4-neon"
-   ],
-   "doc": "api/v1/episodes/ep233.json",
-   "link": "https://airaptr.github.io/prompt-lab/#ep233",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
-  },
-  {
    "fastest_s": 268,
    "fastest_model": "gpt-6.2-astra",
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/157",
@@ -73,7 +127,7 @@
    ],
    "doc": "api/v1/episodes/ep232.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep232",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/juCW0Un6ZA0"
   },
   {
    "fastest_s": 112,
@@ -91,7 +145,7 @@
    ],
    "doc": "api/v1/episodes/ep231.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep231",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/xh7WP4oG3EU"
   },
   {
    "fastest_s": 85,

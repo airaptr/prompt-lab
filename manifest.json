@@ -8704,8 +8704,8 @@
    "credit": "Prompt by Prompt Lab",
    "author": "Prompt Lab",
    "source_url": "https://airaptr.github.io/prompt-lab/",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
-   "video_id": "",
+   "short_url": "https://youtube.com/shorts/xh7WP4oG3EU",
+   "video_id": "xh7WP4oG3EU",
    "guide": null,
    "verdict": "Three strawberry cones, pink drips, a running timer",
    "added": "2026-12-09T00:00:00Z",
@@ -8759,8 +8759,8 @@
    "credit": "Prompt by Prompt Lab",
    "author": "Prompt Lab",
    "source_url": "https://airaptr.github.io/prompt-lab/",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
-   "video_id": "",
+   "short_url": "https://youtube.com/shorts/juCW0Un6ZA0",
+   "video_id": "juCW0Un6ZA0",
    "guide": null,
    "verdict": "Three rainy ponds: low and grey, flat teal, top-down",
    "added": "2026-12-09T00:00:00Z",
@@ -8801,63 +8801,6 @@
    ],
    "vote_number": 157,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/157"
-  },
-  {
-   "id": "ep233",
-   "ep": 233,
-   "slug": "mountain-sunrise",
-   "title": "Sunrise on snowy peaks",
-   "hook_title": "first light on snowy mountain peaks, three AIs",
-   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. The first light touches snowy mountain peaks, turning them pink and gold, while fog in the valleys slowly lifts.",
-   "credit": "Prompt by Prompt Lab",
-   "author": "Prompt Lab",
-   "source_url": "https://airaptr.github.io/prompt-lab/",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
-   "video_id": "",
-   "guide": null,
-   "verdict": "Astra and Neon light the peaks; Opus stays dark",
-   "added": "2026-12-09T00:00:00Z",
-   "builds": [
-    {
-     "model": "claude-opus-5.5",
-     "name": "Claude Opus 5.5",
-     "time": "7m 24s",
-     "credits": "86.38",
-     "look": "A dark blue screen and a brief 'FIRST LIGHT' title; no mountains",
-     "bytes": 15364,
-     "remote_assets": [
-      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
-     ],
-     "sha256": "c50a82e0afc0fe070571872f33214cab6682174bb313adeb19206bbabb7dcdbd",
-     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
-    },
-    {
-     "model": "gpt-6.2-astra",
-     "name": "GPT 6.2 Astra",
-     "time": "8m 26s",
-     "credits": "109.86",
-     "look": "Jagged snowy peaks lit pink and gold, a pale sun, fog over pine hills",
-     "bytes": 671164,
-     "remote_assets": [],
-     "sha256": "f2bd8130efd69b2d0ff45cb708aa27227d6003bccc85278c58c4ef7560e5e1c4",
-     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
-    },
-    {
-     "model": "gemini-4-neon",
-     "name": "Gemini 4 Neon",
-     "time": "10m 5s",
-     "credits": "380.05",
-     "look": "Smooth snowy peaks under a pink sky, fog filling the valley floor",
-     "bytes": 35727,
-     "remote_assets": [
-      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
-     ],
-     "sha256": "05e98cfdd4514a78d0c5a3d0faf3f5744f6b8084857e25c6ad7abd19248766cc",
-     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
-    }
-   ],
-   "vote_number": 158,
-   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/158"
   },
   {
    "id": "ep234",
@@ -8970,6 +8913,233 @@
    ],
    "vote_number": 160,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/160"
+  },
+  {
+   "id": "ep236",
+   "ep": 236,
+   "slug": "musical-fountain",
+   "title": "A lit fountain at night",
+   "hook_title": "a lit fountain show at night in front of a building, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. A lit fountain shoots jets of water that rise and fall in waves and patterns, changing colors at night in front of a building.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Three domed buildings, three glowing fountains",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "5m 34s",
+     "credits": "106.52",
+     "look": "Domed palace behind glowing jets that turn from teal to pink",
+     "bytes": 25618,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+     ],
+     "sha256": "13b90b0fea6ba85a8c57086ed756878d6cd3b8169f89744fd8f34631174a5f3b",
+     "commit": "6aed17482c0da8cdcb267f32ed0d37496bce9d60"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "1m 58s",
+     "credits": "48.43",
+     "look": "Gold and pink water arcs, a violet center jet, mirrored in a pool",
+     "bytes": 14219,
+     "remote_assets": [],
+     "sha256": "c8758745900ec60562e8c55329f69ac48ba8f02c48ce0fcb8746e8d798d4bf42",
+     "commit": "6aed17482c0da8cdcb267f32ed0d37496bce9d60"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "5m 41s",
+     "credits": "70.02",
+     "look": "Columned hall with a tall bright jet; the glow turns pink",
+     "bytes": 58382,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+     ],
+     "sha256": "cfb7b95b73eb55ba861466f94d20e17c79ea97d8eb720f879ab5544b52626a65",
+     "commit": "6aed17482c0da8cdcb267f32ed0d37496bce9d60"
+    }
+   ],
+   "vote_number": 161,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/161"
+  },
+  {
+   "id": "ep237",
+   "ep": 237,
+   "slug": "saturn-rings",
+   "title": "Through Saturn's rings",
+   "hook_title": "a flight through Saturn's rings, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. The camera glides through Saturn's rings, past tumbling chunks of ice and rock, with the giant planet glowing in the background.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Neon inside the rings, Astra a ringed Saturn, Opus mostly rock",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "3m 10s",
+     "credits": "68.77",
+     "look": "Low-poly white and tan boulders fill the view under a starry sky",
+     "bytes": 16557,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "a0a2790c2a6b58e6f0a9580cd8820c2752e4e641c33fca19976cabbbacbc86da",
+     "commit": "6aed17482c0da8cdcb267f32ed0d37496bce9d60"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "1m 35s",
+     "credits": "41.92",
+     "look": "'Ring passage': striped Saturn with wide rings, grey and brown rocks in front",
+     "bytes": 11372,
+     "remote_assets": [],
+     "sha256": "4bb95641a667ead38150918523bab9b42ced0453d077237eddc41915cb45bd20",
+     "commit": "6aed17482c0da8cdcb267f32ed0d37496bce9d60"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "5m 10s",
+     "credits": "64.32",
+     "look": "Golden Saturn behind the ring plane, dark low-poly rocks in the foreground",
+     "bytes": 38784,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+     ],
+     "sha256": "deb3656522e829685ce2ff4d87a2981815c40cae43663ea0934144e4c3f8485f",
+     "commit": "6aed17482c0da8cdcb267f32ed0d37496bce9d60"
+    }
+   ],
+   "vote_number": 162,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/162"
+  },
+  {
+   "id": "ep238",
+   "ep": 238,
+   "slug": "zen-garden",
+   "title": "A zen garden that rakes itself",
+   "hook_title": "a zen garden that rakes itself, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. A wooden rake draws smooth curving lines in white sand around a few stones, and the pattern spreads across the garden.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "A rake moves over sand and stones in all three",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "8m 51s",
+     "credits": "156.6",
+     "look": "Wooden frame on dark grass, four mossy stones ringed by lines, rake moving",
+     "bytes": 26487,
+     "remote_assets": [],
+     "sha256": "f3610a8cb3c85e192c1f102cc12b93b5eaf69137c8f951943f6cf10974323387",
+     "commit": "e4bde468893c35ebc4c43a7214d12327d7a41e3c"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "2m 17s",
+     "credits": "55.34",
+     "look": "Cream page titled The Raking Garden, four stones in flowing lines",
+     "bytes": 14225,
+     "remote_assets": [],
+     "sha256": "5015d489c4f9c249bba3398deb17ff485b894233ade65a5d17ee0a8f460c2e3a",
+     "commit": "e4bde468893c35ebc4c43a7214d12327d7a41e3c"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "6m 11s",
+     "credits": "67.14",
+     "look": "Wavy rows across the top, rings round two stones, rows creep lower",
+     "bytes": 47777,
+     "remote_assets": [],
+     "sha256": "d86a91a81e1fcb293fee265a7a88f7611049ba8043758146511200d72d125a75",
+     "commit": "e4bde468893c35ebc4c43a7214d12327d7a41e3c"
+    }
+   ],
+   "vote_number": 163,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/163"
+  },
+  {
+   "id": "ep239",
+   "ep": 239,
+   "slug": "honey-drip",
+   "title": "Honey pouring onto toast",
+   "hook_title": "honey pouring from a wooden spoon onto toast, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. Golden honey pours slowly from a wooden spoon onto toast, folding over itself and catching the light.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Three spoons, three honey pours onto toast",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "13m 56s",
+     "credits": "191.87",
+     "look": "Wooden spoon over toast on a board; the honey coils where it lands",
+     "bytes": 23730,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+     ],
+     "sha256": "c2d8f4e20fdf42a66194d6e887681b3e3ca430a28b8d41a1bb325f5c58bef2eb",
+     "commit": "f31cd848b23e31bda494e24b7fa21b802c2d2944"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "4m 16s",
+     "credits": "52.87",
+     "look": "'Slow Gold.' poster: a wooden spoon pours onto toast on a plate",
+     "bytes": 13265,
+     "remote_assets": [],
+     "sha256": "13c6db07e44772f17a43101edcd207b142a3e8c31ae4b5379f138e1599238129",
+     "commit": "f31cd848b23e31bda494e24b7fa21b802c2d2944"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "8m 25s",
+     "credits": "115.11",
+     "look": "Close-up: pale honey from a dark spoon loops on toast on a plate",
+     "bytes": 51557,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js"
+     ],
+     "sha256": "f7ec7e3ef51d640ba3e8e683f88c4ce6b304be9d52121100812f7657576237c6",
+     "commit": "f31cd848b23e31bda494e24b7fa21b802c2d2944"
+    }
+   ],
+   "vote_number": 164,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/164"
   }
  ]
 }

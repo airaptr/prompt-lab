@@ -1,0 +1,76 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep236",
+ "ep": 236,
+ "slug": "musical-fountain",
+ "title": "A lit fountain at night",
+ "hook_title": "a lit fountain show at night in front of a building, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. A lit fountain shoots jets of water that rise and fall in waves and patterns, changing colors at night in front of a building.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Three domed buildings, three glowing fountains",
+ "added": "2026-12-09T00:00:00Z",
+ "seq": 159,
+ "link": "https://airaptr.github.io/prompt-lab/#ep236",
+ "prev": "ep235",
+ "next": "ep237",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep236.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep236.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "5m 34s",
+   "credits": "106.52",
+   "look": "Domed palace behind glowing jets that turn from teal to pink",
+   "bytes": 25618,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "13b90b0fea6b",
+   "sha256": "13b90b0fea6ba85a8c57086ed756878d6cd3b8169f89744fd8f34631174a5f3b",
+   "path": "versions/ep236/claude-opus-5.5/13b90b0fea6b.html",
+   "commit": "6aed17482c0da8cdcb267f32ed0d37496bce9d60",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/6aed17482c0da8cdcb267f32ed0d37496bce9d60/versions/ep236/claude-opus-5.5/13b90b0fea6b.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep236/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "1m 58s",
+   "credits": "48.43",
+   "look": "Gold and pink water arcs, a violet center jet, mirrored in a pool",
+   "bytes": 14219,
+   "remote_assets": [],
+   "sha8": "c8758745900e",
+   "sha256": "c8758745900ec60562e8c55329f69ac48ba8f02c48ce0fcb8746e8d798d4bf42",
+   "path": "versions/ep236/gpt-6.2-astra/c8758745900e.html",
+   "commit": "6aed17482c0da8cdcb267f32ed0d37496bce9d60",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/6aed17482c0da8cdcb267f32ed0d37496bce9d60/versions/ep236/gpt-6.2-astra/c8758745900e.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep236/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "5m 41s",
+   "credits": "70.02",
+   "look": "Columned hall with a tall bright jet; the glow turns pink",
+   "bytes": 58382,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "cfb7b95b73eb",
+   "sha256": "cfb7b95b73eb55ba861466f94d20e17c79ea97d8eb720f879ab5544b52626a65",
+   "path": "versions/ep236/gemini-4-neon/cfb7b95b73eb.html",
+   "commit": "6aed17482c0da8cdcb267f32ed0d37496bce9d60",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/6aed17482c0da8cdcb267f32ed0d37496bce9d60/versions/ep236/gemini-4-neon/cfb7b95b73eb.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep236/gemini-4-neon"
+  }
+ ]
+}
