@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-09T00:00:00Z",
- "count": 169,
+ "count": 170,
  "episodes": [
+  {
+   "fastest_s": 80,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/174",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep251",
+   "ep": 251,
+   "title": "A lava lamp on a desk",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep251.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep251",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 614,
    "fastest_model": "gemini-4-neon",
