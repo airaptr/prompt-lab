@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep228",
+ "ep": 228,
+ "slug": "mechanical-butterfly",
+ "title": "A clockwork butterfly garden",
+ "hook_title": "a brass butterfly in a garden of metal flowers, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. A small brass butterfly with gear-filled wings winds up, its wings click open, and it flutters around a garden of metal flowers.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Three gear-winged butterflies among metal flowers",
+ "added": "2026-12-09T00:00:00Z",
+ "vote_number": 153,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/153",
+ "seq": 152,
+ "link": "https://airaptr.github.io/prompt-lab/#ep228",
+ "prev": "ep227",
+ "next": "ep229",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep228.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep228.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "6m 13s",
+   "credits": "128.63",
+   "look": "Gold 3D butterfly with gear-print wings lands on a pink metal flower",
+   "bytes": 31320,
+   "remote_assets": [
+    "https://unpkg.com/three@0.165.0/build/three.module.js",
+    "https://unpkg.com/three@0.165.0/examples/jsm/"
+   ],
+   "sha8": "1f2f531c916c",
+   "sha256": "1f2f531c916cee390e8b8cb8ed6a749d8ba0521d8561e51d41ed2106407ed56b",
+   "path": "versions/ep228/claude-opus-5.5/1f2f531c916c.html",
+   "commit": "89a3970a3ef52e1b11faa60af9488a9d0db09e4d",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/89a3970a3ef52e1b11faa60af9488a9d0db09e4d/versions/ep228/claude-opus-5.5/1f2f531c916c.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep228/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "1m 50s",
+   "credits": "46.04",
+   "look": "'The Clockwork Conservatory': a flat gear-winged butterfly over metal daisies",
+   "bytes": 13407,
+   "remote_assets": [],
+   "sha8": "6b475f88d192",
+   "sha256": "6b475f88d192f3af43a182b343ce0a02b29423a72355ea0bc2db2740b993d923",
+   "path": "versions/ep228/gpt-6.2-astra/6b475f88d192.html",
+   "commit": "89a3970a3ef52e1b11faa60af9488a9d0db09e4d",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/89a3970a3ef52e1b11faa60af9488a9d0db09e4d/versions/ep228/gpt-6.2-astra/6b475f88d192.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep228/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "4m 44s",
+   "credits": "67.2",
+   "look": "Starry night, copper lotus flowers, a butterfly with a wind-up key",
+   "bytes": 50365,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "0aa776ab0bcd",
+   "sha256": "0aa776ab0bcdc56962bb6b8270d4525edbd8336a0c781e8e4ad6f9542b89102e",
+   "path": "versions/ep228/gemini-4-neon/0aa776ab0bcd.html",
+   "commit": "89a3970a3ef52e1b11faa60af9488a9d0db09e4d",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/89a3970a3ef52e1b11faa60af9488a9d0db09e4d/versions/ep228/gemini-4-neon/0aa776ab0bcd.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep228/gemini-4-neon"
+  }
+ ]
+}

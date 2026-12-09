@@ -1,8 +1,44 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-09T00:00:00Z",
- "count": 152,
+ "count": 153,
  "episodes": [
+  {
+   "fastest_s": 154,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/154",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep229",
+   "ep": 229,
+   "title": "A paper airplane's flight",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep229.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep229",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 110,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/153",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep228",
+   "ep": 228,
+   "title": "A clockwork butterfly garden",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep228.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep228",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 146,
    "fastest_model": "gpt-6.2-astra",
@@ -19,24 +55,6 @@
    ],
    "doc": "api/v1/episodes/ep227.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep227",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
-  },
-  {
-   "fastest_s": 126,
-   "fastest_model": "gpt-6.2-astra",
-   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/151",
-   "added": "2026-12-08T00:00:00Z",
-   "id": "ep226",
-   "ep": 226,
-   "title": "Paper lanterns on a river",
-   "author": "Prompt Lab",
-   "models": [
-    "claude-opus-5.5",
-    "gpt-6.2-astra",
-    "gemini-4-neon"
-   ],
-   "doc": "api/v1/episodes/ep226.json",
-   "link": "https://airaptr.github.io/prompt-lab/#ep226",
    "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
   },
   {
