@@ -1,0 +1,76 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep243",
+ "ep": 243,
+ "slug": "balloon-race",
+ "title": "Hot air balloons at sunrise",
+ "hook_title": "dozens of hot air balloons at sunrise over hills and a river, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. Dozens of colorful hot air balloons lift off from a field at sunrise, burners flaring, and drift over hills and a river.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Three skies full of balloons at dawn",
+ "added": "2026-12-09T00:00:00Z",
+ "vote_number": 168,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/168",
+ "seq": 165,
+ "link": "https://airaptr.github.io/prompt-lab/#ep243",
+ "prev": "ep242",
+ "next": null,
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep243.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep243.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "4m 49s",
+   "credits": "91.66",
+   "look": "'SUNRISE BALLOON RACE': dozens of patterned balloons over a field and green hills",
+   "bytes": 21055,
+   "remote_assets": [
+    "https://unpkg.com/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "aa9ca6596b52",
+   "sha256": "aa9ca6596b52612b3e5fa58b96b9e970095f15cd18d14fdfd54f68389bbc9edf",
+   "path": "versions/ep243/claude-opus-5.5/aa9ca6596b52.html",
+   "commit": "ac06e296c3ae30a7be510c3bb7272289d74985fa",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/ac06e296c3ae30a7be510c3bb7272289d74985fa/versions/ep243/claude-opus-5.5/aa9ca6596b52.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep243/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "1m 49s",
+   "credits": "46.03",
+   "look": "'Dawn Regatta': balloons over snowy peaks and a winding river",
+   "bytes": 14004,
+   "remote_assets": [],
+   "sha8": "f50838551e33",
+   "sha256": "f50838551e33cd2a28370f2446a24ceff0830897cff4d139d302e40650f09b63",
+   "path": "versions/ep243/gpt-6.2-astra/f50838551e33.html",
+   "commit": "ac06e296c3ae30a7be510c3bb7272289d74985fa",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/ac06e296c3ae30a7be510c3bb7272289d74985fa/versions/ep243/gpt-6.2-astra/f50838551e33.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep243/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "4m 47s",
+   "credits": "53.57",
+   "look": "'SUNRISE FIESTA': glowing balloons over a river, pine trees and small flags",
+   "bytes": 46131,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "effdabeeadb4",
+   "sha256": "effdabeeadb45e382c75c446e87364d21fddd8cb5127b148f261b002a86619e8",
+   "path": "versions/ep243/gemini-4-neon/effdabeeadb4.html",
+   "commit": "ac06e296c3ae30a7be510c3bb7272289d74985fa",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/ac06e296c3ae30a7be510c3bb7272289d74985fa/versions/ep243/gemini-4-neon/effdabeeadb4.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep243/gemini-4-neon"
+  }
+ ]
+}
