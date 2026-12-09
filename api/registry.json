@@ -28,9 +28,9 @@
   {
    "name": "leaderboard",
    "path": "api/v1/leaderboard.json",
-   "sha256": "4e70984d5710625f20b61bd83798e882576af5f63cab4d19f1b5a9f06d71b5b4",
-   "sha8": "4e70984d5710",
-   "version": "api/versions/leaderboard/4e70984d5710.json"
+   "sha256": "935948cac7678bb8cd9e2cdfe6602281e62a3d11331673d734e7bf274163507a",
+   "sha8": "935948cac767",
+   "version": "api/versions/leaderboard/935948cac767.json"
   },
   {
    "name": "search",
@@ -42,9 +42,9 @@
   {
    "name": "stats",
    "path": "api/v1/stats.json",
-   "sha256": "81d5c813dc541af6ae9a8d0db556db3da4553c02c56a5a14db6ec5c542407063",
-   "sha8": "81d5c813dc54",
-   "version": "api/versions/stats/81d5c813dc54.json"
+   "sha256": "f59e1e60a3c3deb9368c365c5efd615e78c8a9216cb90387c7b85d5672337d66",
+   "sha8": "f59e1e60a3c3",
+   "version": "api/versions/stats/f59e1e60a3c3.json"
   },
   {
    "name": "status",
