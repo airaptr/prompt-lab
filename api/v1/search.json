@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-09T00:00:00Z",
- "count": 172,
+ "count": 173,
  "episodes": [
+  {
+   "fastest_s": 106,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/178",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep256",
+   "ep": 256,
+   "title": "A water drop in slow motion",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep256.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep256",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 83,
    "fastest_model": "gpt-6.2-astra",
@@ -37,7 +55,7 @@
    ],
    "doc": "api/v1/episodes/ep254.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep254",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/rjtUflUKsu8"
   },
   {
    "fastest_s": 102,
@@ -55,7 +73,7 @@
    ],
    "doc": "api/v1/episodes/ep253.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep253",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/qlvs8zYl8jc"
   },
   {
    "fastest_s": 80,
@@ -73,7 +91,7 @@
    ],
    "doc": "api/v1/episodes/ep251.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep251",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/OKIpUPZnHEc"
   },
   {
    "fastest_s": 250,
@@ -91,7 +109,7 @@
    ],
    "doc": "api/v1/episodes/ep248.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep248",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/RNnVxxbeaxw"
   },
   {
    "fastest_s": 479,
@@ -109,7 +127,7 @@
    ],
    "doc": "api/v1/episodes/ep247.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep247",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/iRaVPStwi34"
   },
   {
    "fastest_s": 144,
@@ -127,7 +145,7 @@
    ],
    "doc": "api/v1/episodes/ep245.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep245",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/oZ_a0bU8Qbg"
   },
   {
    "fastest_s": 109,
