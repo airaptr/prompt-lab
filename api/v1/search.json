@@ -4,21 +4,21 @@
  "count": 166,
  "episodes": [
   {
-   "fastest_s": 108,
+   "fastest_s": 144,
    "fastest_model": "gpt-6.2-astra",
-   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/169",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/170",
    "added": "2026-12-09T00:00:00Z",
-   "id": "ep244",
-   "ep": 244,
-   "title": "Crystals growing in a jar",
+   "id": "ep245",
+   "ep": 245,
+   "title": "A globe of ocean currents",
    "author": "Prompt Lab",
    "models": [
     "claude-opus-5.5",
     "gpt-6.2-astra",
     "gemini-4-neon"
    ],
-   "doc": "api/v1/episodes/ep244.json",
-   "link": "https://airaptr.github.io/prompt-lab/#ep244",
+   "doc": "api/v1/episodes/ep245.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep245",
    "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
   },
   {
@@ -127,7 +127,7 @@
    ],
    "doc": "api/v1/episodes/ep238.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep238",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/DWSgMEljIEU"
   },
   {
    "fastest_s": 95,
