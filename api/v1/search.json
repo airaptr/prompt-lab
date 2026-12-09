@@ -1,8 +1,80 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-09T00:00:00Z",
- "count": 155,
+ "count": 159,
  "episodes": [
+  {
+   "fastest_s": 297,
+   "fastest_model": "claude-opus-5.5",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/160",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep235",
+   "ep": 235,
+   "title": "A circuit that lights a bulb",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep235.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep235",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 319,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/159",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep234",
+   "ep": 234,
+   "title": "A market seen from above",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep234.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep234",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 444,
+   "fastest_model": "claude-opus-5.5",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/158",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep233",
+   "ep": 233,
+   "title": "Sunrise on snowy peaks",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep233.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep233",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 268,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/157",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep232",
+   "ep": 232,
+   "title": "Rain rippling a lily pond",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep232.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep232",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 112,
    "fastest_model": "gpt-6.2-astra",
@@ -37,7 +109,7 @@
    ],
    "doc": "api/v1/episodes/ep230.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep230",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/7V7dPktN930"
   },
   {
    "fastest_s": 154,
@@ -55,7 +127,7 @@
    ],
    "doc": "api/v1/episodes/ep229.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep229",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/lUb9rnGmah0"
   },
   {
    "fastest_s": 110,

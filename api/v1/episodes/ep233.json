@@ -1,0 +1,76 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep233",
+ "ep": 233,
+ "slug": "mountain-sunrise",
+ "title": "Sunrise on snowy peaks",
+ "hook_title": "first light on snowy mountain peaks, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. The first light touches snowy mountain peaks, turning them pink and gold, while fog in the valleys slowly lifts.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Astra and Neon light the peaks; Opus stays dark",
+ "added": "2026-12-09T00:00:00Z",
+ "vote_number": 158,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/158",
+ "seq": 157,
+ "link": "https://airaptr.github.io/prompt-lab/#ep233",
+ "prev": "ep232",
+ "next": "ep234",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep233.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep233.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "7m 24s",
+   "credits": "86.38",
+   "look": "A dark blue screen and a brief 'FIRST LIGHT' title; no mountains",
+   "bytes": 15364,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "c50a82e0afc0",
+   "sha256": "c50a82e0afc0fe070571872f33214cab6682174bb313adeb19206bbabb7dcdbd",
+   "path": "versions/ep233/claude-opus-5.5/c50a82e0afc0.html",
+   "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/e1b15f58d4468b6f2982233a4c1b0baac62aece0/versions/ep233/claude-opus-5.5/c50a82e0afc0.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep233/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "8m 26s",
+   "credits": "109.86",
+   "look": "Jagged snowy peaks lit pink and gold, a pale sun, fog over pine hills",
+   "bytes": 671164,
+   "remote_assets": [],
+   "sha8": "f2bd8130efd6",
+   "sha256": "f2bd8130efd69b2d0ff45cb708aa27227d6003bccc85278c58c4ef7560e5e1c4",
+   "path": "versions/ep233/gpt-6.2-astra/f2bd8130efd6.html",
+   "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/e1b15f58d4468b6f2982233a4c1b0baac62aece0/versions/ep233/gpt-6.2-astra/f2bd8130efd6.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep233/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "10m 5s",
+   "credits": "380.05",
+   "look": "Smooth snowy peaks under a pink sky, fog filling the valley floor",
+   "bytes": 35727,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "05e98cfdd451",
+   "sha256": "05e98cfdd4514a78d0c5a3d0faf3f5744f6b8084857e25c6ad7abd19248766cc",
+   "path": "versions/ep233/gemini-4-neon/05e98cfdd451.html",
+   "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/e1b15f58d4468b6f2982233a4c1b0baac62aece0/versions/ep233/gemini-4-neon/05e98cfdd451.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep233/gemini-4-neon"
+  }
+ ]
+}

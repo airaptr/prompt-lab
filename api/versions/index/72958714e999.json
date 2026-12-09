@@ -1,0 +1,51 @@
+{
+ "schema": "prompt-lab-index/1.0",
+ "title": "Prompt Lab API",
+ "generated": "2026-12-09T00:00:00Z",
+ "description": "Same prompt, three AI models, one shot each. Flip through every build live.",
+ "summary": {
+  "episodes": 159,
+  "builds": 477,
+  "models": 3
+ },
+ "first": "ep17",
+ "last": "ep235",
+ "models": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon"
+  }
+ ],
+ "start": [
+  "Find a prompt in api/v1/search.json (newest first).",
+  "Read its api/v1/episodes/<id>.json: prompt, credit, Short, guide, and builds[].",
+  "Fetch a builds[].url (raw, pinned to a commit), check its sha256, open the HTML.",
+  "People: send them to <pages>/#<id>/<model>; the player does the same steps."
+ ],
+ "endpoints": {
+  "search": "api/v1/search.json",
+  "episode": "api/v1/episodes/{id}.json",
+  "builds": "api/v1/builds/index.json",
+  "feed": "api/v1/episodes.atom",
+  "stats": "api/v1/stats.json (upvotes + YouTube views per episode, harvested hourly in CI)",
+  "leaderboard": "api/v1/leaderboard.json",
+  "suggestions": "api/v1/suggestions.json",
+  "status": "api/v1/status.json",
+  "badge": "api/v1/badge.json",
+  "registry": "api/registry.json",
+  "sdk": "sdk.js"
+ },
+ "data_repo": {
+  "repo": "airaptr/prompt-lab-data",
+  "raw_base": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/main",
+  "pages": false
+ }
+}

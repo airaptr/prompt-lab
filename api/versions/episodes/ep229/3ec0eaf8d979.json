@@ -1,0 +1,76 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep229",
+ "ep": 229,
+ "slug": "paper-airplane",
+ "title": "A paper airplane's flight",
+ "hook_title": "a paper airplane gliding over rooftops, a park and a river, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. A paper airplane is thrown from a window and glides over rooftops, a park and a river, catching gusts, before landing softly on grass.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://youtube.com/shorts/lUb9rnGmah0",
+ "video_id": "lUb9rnGmah0",
+ "guide": null,
+ "verdict": "Opus and Neon cross town, park and river",
+ "added": "2026-12-09T00:00:00Z",
+ "vote_number": 154,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/154",
+ "seq": 153,
+ "link": "https://airaptr.github.io/prompt-lab/#ep229",
+ "prev": "ep228",
+ "next": "ep230",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep229.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep229.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "7m 0s",
+   "credits": "134.37",
+   "look": "Low-poly brick rooftops, a park with walkers, wind lines over a river",
+   "bytes": 38256,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "a3cb44b07e5c",
+   "sha256": "a3cb44b07e5c5bc9dc09b9d8f25445c9f107f239cf6386078f9b4209b123ce7a",
+   "path": "versions/ep229/claude-opus-5.5/a3cb44b07e5c.html",
+   "commit": "89a3970a3ef52e1b11faa60af9488a9d0db09e4d",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/89a3970a3ef52e1b11faa60af9488a9d0db09e4d/versions/ep229/claude-opus-5.5/a3cb44b07e5c.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep229/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "2m 34s",
+   "credits": "54.04",
+   "look": "'Night Mail': a flat paper plane over lit rooftops and a full moon",
+   "bytes": 17303,
+   "remote_assets": [],
+   "sha8": "7ba54f405a09",
+   "sha256": "7ba54f405a096b3e5354de40e6611ef9426ee45e2216b66332d0118cabaa7e10",
+   "path": "versions/ep229/gpt-6.2-astra/7ba54f405a09.html",
+   "commit": "89a3970a3ef52e1b11faa60af9488a9d0db09e4d",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/89a3970a3ef52e1b11faa60af9488a9d0db09e4d/versions/ep229/gpt-6.2-astra/7ba54f405a09.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep229/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "6m 18s",
+   "credits": "83.41",
+   "look": "Sunset rooftops, a park with a gazebo, a river with an arched bridge",
+   "bytes": 67835,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js"
+   ],
+   "sha8": "81ad4fce1aae",
+   "sha256": "81ad4fce1aaee91fabfc78cfa8d9c1e57cd9fb27dab8c0fe1a50e110c7a1ce4e",
+   "path": "versions/ep229/gemini-4-neon/81ad4fce1aae.html",
+   "commit": "89a3970a3ef52e1b11faa60af9488a9d0db09e4d",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/89a3970a3ef52e1b11faa60af9488a9d0db09e4d/versions/ep229/gemini-4-neon/81ad4fce1aae.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep229/gemini-4-neon"
+  }
+ ]
+}

@@ -8594,8 +8594,8 @@
    "credit": "Prompt by Prompt Lab",
    "author": "Prompt Lab",
    "source_url": "https://airaptr.github.io/prompt-lab/",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
-   "video_id": "",
+   "short_url": "https://youtube.com/shorts/lUb9rnGmah0",
+   "video_id": "lUb9rnGmah0",
    "guide": null,
    "verdict": "Opus and Neon cross town, park and river",
    "added": "2026-12-09T00:00:00Z",
@@ -8651,8 +8651,8 @@
    "credit": "Prompt by Prompt Lab",
    "author": "Prompt Lab",
    "source_url": "https://airaptr.github.io/prompt-lab/",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
-   "video_id": "",
+   "short_url": "https://youtube.com/shorts/7V7dPktN930",
+   "video_id": "7V7dPktN930",
    "guide": null,
    "verdict": "Neon and Astra land a bright shooting star",
    "added": "2026-12-09T00:00:00Z",
@@ -8748,6 +8748,228 @@
    ],
    "vote_number": 156,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/156"
+  },
+  {
+   "id": "ep232",
+   "ep": 232,
+   "slug": "raindrop-ripples",
+   "title": "Rain rippling a lily pond",
+   "hook_title": "raindrops rippling a lily pond, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. Raindrops land on a still pond, each making ripple rings that cross and overlap, with lily pads and reeds at the edges.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Three rainy ponds: low and grey, flat teal, top-down",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "6m 0s",
+     "credits": "83.11",
+     "look": "Low view over grey water, cattails both sides, pink lilies, rings colliding",
+     "bytes": 19068,
+     "remote_assets": [],
+     "sha256": "21b410318c19fc5fb2d332ae2f069b5dae6de858f2cb70c8a04e3254a4a65837",
+     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "4m 28s",
+     "credits": "58.84",
+     "look": "'Rain on the pond': thin rings on teal water, lilies in two corners",
+     "bytes": 11635,
+     "remote_assets": [],
+     "sha256": "92964e85895d87f4b85f33d392258233ecf2506b5f8aa64a400c21b31b027866",
+     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "6m 57s",
+     "credits": "292.8",
+     "look": "Top-down pond ringed with lily pads and cattails, ripples overlapping",
+     "bytes": 40603,
+     "remote_assets": [],
+     "sha256": "e2c55251419ec6bd4d6d638626bf151cdefb4efbd30ee9b5c2578752312fd254",
+     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
+    }
+   ],
+   "vote_number": 157,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/157"
+  },
+  {
+   "id": "ep233",
+   "ep": 233,
+   "slug": "mountain-sunrise",
+   "title": "Sunrise on snowy peaks",
+   "hook_title": "first light on snowy mountain peaks, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. The first light touches snowy mountain peaks, turning them pink and gold, while fog in the valleys slowly lifts.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Astra and Neon light the peaks; Opus stays dark",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "7m 24s",
+     "credits": "86.38",
+     "look": "A dark blue screen and a brief 'FIRST LIGHT' title; no mountains",
+     "bytes": 15364,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "c50a82e0afc0fe070571872f33214cab6682174bb313adeb19206bbabb7dcdbd",
+     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "8m 26s",
+     "credits": "109.86",
+     "look": "Jagged snowy peaks lit pink and gold, a pale sun, fog over pine hills",
+     "bytes": 671164,
+     "remote_assets": [],
+     "sha256": "f2bd8130efd69b2d0ff45cb708aa27227d6003bccc85278c58c4ef7560e5e1c4",
+     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "10m 5s",
+     "credits": "380.05",
+     "look": "Smooth snowy peaks under a pink sky, fog filling the valley floor",
+     "bytes": 35727,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "05e98cfdd4514a78d0c5a3d0faf3f5744f6b8084857e25c6ad7abd19248766cc",
+     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
+    }
+   ],
+   "vote_number": 158,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/158"
+  },
+  {
+   "id": "ep234",
+   "ep": 234,
+   "slug": "farmers-market",
+   "title": "A market seen from above",
+   "hook_title": "a colorful market seen from above, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. A colorful market seen from above: stalls of fruit and flowers, little people walking between them, and awnings flapping in the breeze.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Two 3D markets and one flat postcard",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "7m 18s",
+     "credits": "95",
+     "look": "'Saturday Market': low-poly striped stalls in rows, bunting, trees",
+     "bytes": 24255,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "da82ed0e4c41c46db201b11f9a85c337a907b1322b95659c38aeb6fee539f125",
+     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "5m 19s",
+     "credits": "78.53",
+     "look": "'Sunday Market' postcard: flat stalls of fruit and flowers, walkers",
+     "bytes": 13436,
+     "remote_assets": [],
+     "sha256": "d61e3883e5fd6898f8220cd1b7818d8fc9ac5a1456cd2f458a50be2014cea64b",
+     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "7m 50s",
+     "credits": "257.52",
+     "look": "3D plaza with a fountain, striped stalls, bunting, potted trees",
+     "bytes": 50916,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "58ccf2c6b9c5dca73788012074aaab1c381cb40efe60d4eb9fc878eed2104656",
+     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
+    }
+   ],
+   "vote_number": 159,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/159"
+  },
+  {
+   "id": "ep235",
+   "ep": 235,
+   "slug": "electric-circuit",
+   "title": "A circuit that lights a bulb",
+   "hook_title": "a simple circuit: switch, glowing current, bulb, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. A simple circuit with a battery, a switch and a bulb: the switch closes, glowing dots flow through the wires, and the bulb lights up. Labels name each part.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "A flat glowing loop, a lab plate, a 3D knife switch",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "4m 57s",
+     "credits": "38.77",
+     "look": "Flat glowing loop; the switch swings open and the bulb goes off",
+     "bytes": 12595,
+     "remote_assets": [],
+     "sha256": "3593eb72b722f5bdbe9abc3f6ad3e9d45e0a0d4c81a03dcb73b881fb0a3243d9",
+     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "5m 8s",
+     "credits": "74.01",
+     "look": "'Fieldwork' lab plate: green battery, brass switch, bulb on a green loop",
+     "bytes": 11571,
+     "remote_assets": [],
+     "sha256": "07f0eefed5b5596bd55c689b9b0ba969924b318e2a486ec5cc5222541a1c6554",
+     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "7m 55s",
+     "credits": "343.48",
+     "look": "3D board with copper wires; a red-handled knife switch lifts open",
+     "bytes": 38256,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js"
+     ],
+     "sha256": "14ac66af3202efcd52dbf39b3ba783c5eae580f6e53f2fe36d574521d95a143a",
+     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
+    }
+   ],
+   "vote_number": 160,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/160"
   }
  ]
 }
