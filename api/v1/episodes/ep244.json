@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep244",
+ "ep": 244,
+ "slug": "crystal-jar",
+ "title": "Crystals growing in a jar",
+ "hook_title": "crystals growing on a string in a glass jar, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. Sparkling crystals form on a string inside a glass jar, growing larger with sharp clean faces as the camera circles.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Neon's crystal spikes, Astra's violet cluster, Opus glows white",
+ "added": "2026-12-09T00:00:00Z",
+ "vote_number": 169,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/169",
+ "seq": 166,
+ "link": "https://airaptr.github.io/prompt-lab/#ep244",
+ "prev": "ep243",
+ "next": null,
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep244.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep244.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "4m 31s",
+   "credits": "89.77",
+   "look": "Pencil over a glowing white jar; the crystals are hard to see",
+   "bytes": 25369,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "3b4fcb0d4b86",
+   "sha256": "3b4fcb0d4b8622be668beba4817ea267af5f878b14a36aee51ae8e16c91750d8",
+   "path": "versions/ep244/claude-opus-5.5/3b4fcb0d4b86.html",
+   "commit": "b5b6303f4b8b082014ed2f62be0891ddffeb5af3",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/b5b6303f4b8b082014ed2f62be0891ddffeb5af3/versions/ep244/claude-opus-5.5/3b4fcb0d4b86.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep244/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "1m 48s",
+   "credits": "47.71",
+   "look": "'Crystal Bloom' page: a violet crystal cluster on a string",
+   "bytes": 14468,
+   "remote_assets": [],
+   "sha8": "87107edd4fc2",
+   "sha256": "87107edd4fc2534c351e4745e421aca64ab040dba618c1c8b0ba922379da5b19",
+   "path": "versions/ep244/gpt-6.2-astra/87107edd4fc2.html",
+   "commit": "b5b6303f4b8b082014ed2f62be0891ddffeb5af3",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/b5b6303f4b8b082014ed2f62be0891ddffeb5af3/versions/ep244/gpt-6.2-astra/87107edd4fc2.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep244/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "4m 38s",
+   "credits": "53.23",
+   "look": "Blue and violet crystal spikes on a string, more on the jar floor",
+   "bytes": 37056,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+   ],
+   "sha8": "b4e88ae71126",
+   "sha256": "b4e88ae71126f38cb5ab9f8de779005861c3c2f4327df2b1089da9a301f5c99c",
+   "path": "versions/ep244/gemini-4-neon/b4e88ae71126.html",
+   "commit": "b5b6303f4b8b082014ed2f62be0891ddffeb5af3",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/b5b6303f4b8b082014ed2f62be0891ddffeb5af3/versions/ep244/gemini-4-neon/b4e88ae71126.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep244/gemini-4-neon"
+  }
+ ]
+}
