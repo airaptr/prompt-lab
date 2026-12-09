@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep226",
+ "ep": 226,
+ "slug": "lantern-river",
+ "title": "Paper lanterns on a river",
+ "hook_title": "paper lanterns on a night river under a stone bridge, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Build this: hundreds of glowing paper lanterns drifting down a calm river at night, their light rippling on the water, a stone bridge overhead, the camera floating with them.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Opus and Astra float lanterns under a bridge; Neon glows white",
+ "added": "2026-12-08T00:00:00Z",
+ "vote_number": 151,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/151",
+ "seq": 151,
+ "link": "https://airaptr.github.io/prompt-lab/#ep226",
+ "prev": "ep225",
+ "next": "ep227",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep226.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep226.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "9m 14s",
+   "credits": "150.03",
+   "look": "Dark 3D river, orange lanterns, gold streaks on the water, stone arch",
+   "bytes": 23924,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "e239766fd9b4",
+   "sha256": "e239766fd9b43d1ce9d401175c26c8e7782827a1c8110b0389128c5a7d112335",
+   "path": "versions/ep226/claude-opus-5.5/e239766fd9b4.html",
+   "commit": "5578e8899e226977ecc9c4ec30281d7c0309764b",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/5578e8899e226977ecc9c4ec30281d7c0309764b/versions/ep226/claude-opus-5.5/e239766fd9b4.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep226/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "2m 6s",
+   "credits": "66.35",
+   "look": "Painted river, patterned paper lanterns, arched bridge, full moon",
+   "bytes": 11794,
+   "remote_assets": [],
+   "sha8": "2fb2bb3d85e5",
+   "sha256": "2fb2bb3d85e50b5bf20c7c0b5827b0f2e9df6a1b60beeaffafa0c534e9a23fa7",
+   "path": "versions/ep226/gpt-6.2-astra/2fb2bb3d85e5.html",
+   "commit": "5578e8899e226977ecc9c4ec30281d7c0309764b",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/5578e8899e226977ecc9c4ec30281d7c0309764b/versions/ep226/gpt-6.2-astra/2fb2bb3d85e5.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep226/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "6m 16s",
+   "credits": "280.08",
+   "look": "Dark arch above a bright white glow that hides the lanterns",
+   "bytes": 55978,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "985daed6b9c2",
+   "sha256": "985daed6b9c257ea383496689ca3699f5df2cfc41288acea2e4c0a1da667f254",
+   "path": "versions/ep226/gemini-4-neon/985daed6b9c2.html",
+   "commit": "5578e8899e226977ecc9c4ec30281d7c0309764b",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/5578e8899e226977ecc9c4ec30281d7c0309764b/versions/ep226/gemini-4-neon/985daed6b9c2.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep226/gemini-4-neon"
+  }
+ ]
+}
