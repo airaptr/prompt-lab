@@ -9481,61 +9481,6 @@
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/172"
   },
   {
-   "id": "ep250",
-   "ep": 250,
-   "slug": "stadium-cutaway",
-   "title": "A soccer stadium, cut open",
-   "hook_title": "a soccer stadium cutaway diorama with a day and night switch, three AIs",
-   "prompt": "Build a cinematic, photorealistic 3D diorama of a packed soccer stadium on game day, shown as a floating cutaway block from a three-quarter overhead view on a dark background...\nDiego | AI 🚀 - e/acc\n@diegocabezas01\nPrompt: Build a cinematic, photorealistic 3D diorama of a packed soccer stadium on game day, shown as a floating cutaway block from a three-quarter overhead view on a dark background. You can use any files, libraries, and build tools you need, but the project must run with one command and generate everything through code, with no downloaded images or 3D models. Cut the stadium open like a cross-section to reveal its levels: the pitch with players running a match, crowds in the stands doing a wave, concourses with food stands and fans walking, and below, locker rooms, tunnels, and a parking lot filling with cars and buses. Use original teams with no real names, logos, or kits. Add a day and night toggle button: day shows sunlight and sharp shadows, night turns on the floodlights, the scoreboard glow, and the city lights around it, with a smooth transition between them. Everything runs in a seamless loop. Make the camera interactive: click and drag to orbit a full 360 degrees, scroll to zoom in and out, and resume the slow automatic orbit after a few seconds of no input. Support touch too (drag to orbit, pinch to zoom). Choose the techniques yourself, then render, inspect, and iteratively improve the crowd motion and the wave, the players' movement, the floodlights and their glare at night, the sun shadows during the day, the smooth day to night transition, the cross-section edges, and the camera movement until it feels convincing.",
-   "credit": "Prompt by @diegocabezas01",
-   "author": "@diegocabezas01",
-   "source_url": "https://x.com/diegocabezas01/status/2130357992663241173",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
-   "video_id": "",
-   "guide": null,
-   "verdict": "Three daytime stadiums, each with a day/night switch",
-   "added": "2026-12-09T00:00:00Z",
-   "builds": [
-    {
-     "model": "claude-opus-5.5",
-     "name": "Claude Opus 5.5",
-     "time": "2h 39m 36s",
-     "credits": "2091.4",
-     "look": "Cut-open block with soil layers, parked cars and food stands",
-     "bytes": 774446,
-     "remote_assets": [],
-     "sha256": "de2e08aeb986f45a7971c5161a0257f6f6c9008e6d85c581b3f623e7c006b6f9",
-     "commit": "63303fd9ee83ea8901715d9fb9968f5b05002962"
-    },
-    {
-     "model": "gpt-6.2-astra",
-     "name": "GPT 6.2 Astra",
-     "time": "14m 9s",
-     "credits": "225.27",
-     "look": "'Cinder Park': stacked floors, fans on the concourse, Day/Night buttons",
-     "bytes": 31246,
-     "remote_assets": [],
-     "sha256": "60f10f6e879f9bc3c3d9027f67e74ff655bb936324aaa5a46ed73bbbe95c493d",
-     "commit": "63303fd9ee83ea8901715d9fb9968f5b05002962"
-    },
-    {
-     "model": "gemini-4-neon",
-     "name": "Gemini 4 Neon",
-     "time": "10m 14s",
-     "credits": "176.19",
-     "look": "Close orbit: red and blue players, three food stands, a level legend",
-     "bytes": 100322,
-     "remote_assets": [
-      "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js"
-     ],
-     "sha256": "e88212a00b6dbebad6ccc0f66f3e8f535d3ba788b81c5c6f3ae70eedb419a077",
-     "commit": "63303fd9ee83ea8901715d9fb9968f5b05002962"
-    }
-   ],
-   "vote_number": 173,
-   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/173"
-  },
-  {
    "id": "ep251",
    "ep": 251,
    "slug": "lava-lamp",
@@ -9645,6 +9590,117 @@
    ],
    "vote_number": 175,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/175"
+  },
+  {
+   "id": "ep254",
+   "ep": 254,
+   "slug": "autumn-leaves",
+   "title": "Autumn leaves in a park",
+   "hook_title": "autumn leaves falling from a maple onto a park bench, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. Orange, red and yellow leaves drift down from a big maple tree onto a park bench and a path, swirling when the wind picks up.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Daylight park, moonlit lake, sunset glow",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "9m 51s",
+     "credits": "111.6",
+     "look": "Big low-poly maple in daylight, a bench, a lamp post, leaves on the path",
+     "bytes": 26723,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+     ],
+     "sha256": "2ff44e8f2eef662e03e1416d33ecc468fe5caa774b6a11b3fc81392ff766ee52",
+     "commit": "3f7e331af702945e2dac0ee6ad1e0840fd8dfcbf"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "5m 57s",
+     "credits": "72.25",
+     "look": "Night park: full moon over a lake, glowing lamps, a bench on a curving path",
+     "bytes": 12740,
+     "remote_assets": [],
+     "sha256": "be9b6fc10e042698faf1621ca8578c27bc3869537dbfffd20c9e4b72c6515bb0",
+     "commit": "3f7e331af702945e2dac0ee6ad1e0840fd8dfcbf"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "8m 20s",
+     "credits": "255.94",
+     "look": "Orange sunset sky, a red maple over a bench, big leaves close to the camera",
+     "bytes": 53590,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "cbd3441fcb7c2d4b466c2b30b8d357f3bd74057c9570681189bb54083fc96a78",
+     "commit": "3f7e331af702945e2dac0ee6ad1e0840fd8dfcbf"
+    }
+   ],
+   "vote_number": 176,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/176"
+  },
+  {
+   "id": "ep255",
+   "ep": 255,
+   "slug": "jellyfish-bloom",
+   "title": "A glowing jellyfish bloom",
+   "hook_title": "a glowing jellyfish bloom in deep water, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. Dozens of glowing jellyfish pulse slowly upward through deep blue water, their trailing tentacles swaying.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Three glowing swarms in dark blue water",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "4m 52s",
+     "credits": "102.76",
+     "look": "Dozens of small jellies in teal, pink and gold with thread-thin tentacles",
+     "bytes": 19486,
+     "remote_assets": [],
+     "sha256": "2fd46ef065088130a4ed26efcbbd65b4e41b1e9176777377f1de9c00a56712b7",
+     "commit": "3f7e331af702945e2dac0ee6ad1e0840fd8dfcbf"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "1m 23s",
+     "credits": "37.71",
+     "look": "Big teal and purple frilly jellies, a 'Jellyfish Bloom' title, a cam clock",
+     "bytes": 10278,
+     "remote_assets": [],
+     "sha256": "06d48fe3a652a1ee85e2867002b1f0ec9491dc161595b08a74722cfa1aa549e5",
+     "commit": "3f7e331af702945e2dac0ee6ad1e0840fd8dfcbf"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "3m 26s",
+     "credits": "45.24",
+     "look": "Blue, violet and pink bells with bright cores, light rays and bubbles",
+     "bytes": 33265,
+     "remote_assets": [],
+     "sha256": "d5307ca999c21627c310a7eaf626e8a48822b1a39d2c59e5194f76cf9c664a66",
+     "commit": "3f7e331af702945e2dac0ee6ad1e0840fd8dfcbf"
+    }
+   ],
+   "vote_number": 177,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/177"
   }
  ]
 }

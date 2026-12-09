@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep254",
+ "ep": 254,
+ "slug": "autumn-leaves",
+ "title": "Autumn leaves in a park",
+ "hook_title": "autumn leaves falling from a maple onto a park bench, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. Orange, red and yellow leaves drift down from a big maple tree onto a park bench and a path, swirling when the wind picks up.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Daylight park, moonlit lake, sunset glow",
+ "added": "2026-12-09T00:00:00Z",
+ "vote_number": 176,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/176",
+ "seq": 171,
+ "link": "https://airaptr.github.io/prompt-lab/#ep254",
+ "prev": "ep253",
+ "next": "ep255",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep254.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep254.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "9m 51s",
+   "credits": "111.6",
+   "look": "Big low-poly maple in daylight, a bench, a lamp post, leaves on the path",
+   "bytes": 26723,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "2ff44e8f2eef",
+   "sha256": "2ff44e8f2eef662e03e1416d33ecc468fe5caa774b6a11b3fc81392ff766ee52",
+   "path": "versions/ep254/claude-opus-5.5/2ff44e8f2eef.html",
+   "commit": "3f7e331af702945e2dac0ee6ad1e0840fd8dfcbf",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/3f7e331af702945e2dac0ee6ad1e0840fd8dfcbf/versions/ep254/claude-opus-5.5/2ff44e8f2eef.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep254/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "5m 57s",
+   "credits": "72.25",
+   "look": "Night park: full moon over a lake, glowing lamps, a bench on a curving path",
+   "bytes": 12740,
+   "remote_assets": [],
+   "sha8": "be9b6fc10e04",
+   "sha256": "be9b6fc10e042698faf1621ca8578c27bc3869537dbfffd20c9e4b72c6515bb0",
+   "path": "versions/ep254/gpt-6.2-astra/be9b6fc10e04.html",
+   "commit": "3f7e331af702945e2dac0ee6ad1e0840fd8dfcbf",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/3f7e331af702945e2dac0ee6ad1e0840fd8dfcbf/versions/ep254/gpt-6.2-astra/be9b6fc10e04.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep254/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "8m 20s",
+   "credits": "255.94",
+   "look": "Orange sunset sky, a red maple over a bench, big leaves close to the camera",
+   "bytes": 53590,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "cbd3441fcb7c",
+   "sha256": "cbd3441fcb7c2d4b466c2b30b8d357f3bd74057c9570681189bb54083fc96a78",
+   "path": "versions/ep254/gemini-4-neon/cbd3441fcb7c.html",
+   "commit": "3f7e331af702945e2dac0ee6ad1e0840fd8dfcbf",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/3f7e331af702945e2dac0ee6ad1e0840fd8dfcbf/versions/ep254/gemini-4-neon/cbd3441fcb7c.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep254/gemini-4-neon"
+  }
+ ]
+}

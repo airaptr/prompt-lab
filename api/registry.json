@@ -6,24 +6,24 @@
  "pages": "https://airaptr.github.io/prompt-lab/",
  "raw": "https://raw.githubusercontent.com/airaptr/prompt-lab/main/",
  "summary": {
-  "episodes": 171,
-  "builds": 513,
+  "episodes": 172,
+  "builds": 516,
   "models": 3
  },
  "entries": [
   {
    "name": "badge",
    "path": "api/v1/badge.json",
-   "sha256": "fbe973e559b87e1ec27fef9edcf172218306e41994f34c09e5e4726cf1aae6f5",
-   "sha8": "fbe973e559b8",
-   "version": "api/versions/badge/fbe973e559b8.json"
+   "sha256": "b1d95dabab13ab1987dd59317f1440092bb061dd576fe41504cf71da43fb604e",
+   "sha8": "b1d95dabab13",
+   "version": "api/versions/badge/b1d95dabab13.json"
   },
   {
    "name": "index",
    "path": "api/v1/index.json",
-   "sha256": "1b711f6201519a35f034715db330e1960cf88878686736b4f45f4b5b6d3581b0",
-   "sha8": "1b711f620151",
-   "version": "api/versions/index/1b711f620151.json"
+   "sha256": "23dae8ed710acde50bfaac3edf4c2b56d1f4e91dbe25a96833b14e23976c5749",
+   "sha8": "23dae8ed710a",
+   "version": "api/versions/index/23dae8ed710a.json"
   },
   {
    "name": "leaderboard",
@@ -35,9 +35,9 @@
   {
    "name": "search",
    "path": "api/v1/search.json",
-   "sha256": "fd49e80805b1f673be61758b8223d4cd84ab3549c0627bd6dfe744c202bb0e26",
-   "sha8": "fd49e80805b1",
-   "version": "api/versions/search/fd49e80805b1.json"
+   "sha256": "a2820e62dbf81a537788a328c1a4dc9dc6c8b11f3b00af062d2fb73e4fdab27a",
+   "sha8": "a2820e62dbf8",
+   "version": "api/versions/search/a2820e62dbf8.json"
   },
   {
    "name": "stats",
@@ -49,9 +49,9 @@
   {
    "name": "status",
    "path": "api/v1/status.json",
-   "sha256": "cfd973ee1c5cba2f088aca1b55af740a8642d42a463f22d817943548779ebc55",
-   "sha8": "cfd973ee1c5c",
-   "version": "api/versions/status/cfd973ee1c5c.json"
+   "sha256": "e76a720b189190fa0fb2ca8b7c83023b06aa730685b22894f5e71ce58938e9d7",
+   "sha8": "e76a720b1891",
+   "version": "api/versions/status/e76a720b1891.json"
   },
   {
    "name": "suggestions",
@@ -63,9 +63,9 @@
   {
    "name": "builds/index",
    "path": "api/v1/builds/index.json",
-   "sha256": "55c6ec39c36baaba3123e9500fdb228f3884e4b4c8ce0848563f29170555d6e7",
-   "sha8": "55c6ec39c36b",
-   "version": "api/versions/builds/index/55c6ec39c36b.json"
+   "sha256": "56c64a6984d9f39891ef719152d651e2cf922f4488259bb18f4205f87eff5c25",
+   "sha8": "56c64a6984d9",
+   "version": "api/versions/builds/index/56c64a6984d9.json"
   },
   {
    "name": "episodes/ep100",
@@ -889,9 +889,9 @@
   {
    "name": "episodes/ep248",
    "path": "api/v1/episodes/ep248.json",
-   "sha256": "d4456553b3d75d4913d9d7c20ba7079e33c17e19e97ed2ef1e54e703e2abc8e6",
-   "sha8": "d4456553b3d7",
-   "version": "api/versions/episodes/ep248/d4456553b3d7.json"
+   "sha256": "0b0700aca9c91e3496a70513df56fff42ce351e1e6a627916cc591f811e04203",
+   "sha8": "0b0700aca9c9",
+   "version": "api/versions/episodes/ep248/0b0700aca9c9.json"
   },
   {
    "name": "episodes/ep25",
@@ -910,16 +910,30 @@
   {
    "name": "episodes/ep251",
    "path": "api/v1/episodes/ep251.json",
-   "sha256": "bf739c4847315b89a973fd33e911c54be8af1f309b814023f9a550fdcb010636",
-   "sha8": "bf739c484731",
-   "version": "api/versions/episodes/ep251/bf739c484731.json"
+   "sha256": "97ceee07f4fe09a7513299b419eb90d6aa0f747643bc431c4eff22c8058d0893",
+   "sha8": "97ceee07f4fe",
+   "version": "api/versions/episodes/ep251/97ceee07f4fe.json"
   },
   {
    "name": "episodes/ep253",
    "path": "api/v1/episodes/ep253.json",
-   "sha256": "5cde48040879eb1b8034c6350281c702f46709ee23318c15141c8a6cac496ae4",
-   "sha8": "5cde48040879",
-   "version": "api/versions/episodes/ep253/5cde48040879.json"
+   "sha256": "2938889c0a88a2c11a3a626dd4c7d62bd6a11b14b0f8915d571d3057c9a9da48",
+   "sha8": "2938889c0a88",
+   "version": "api/versions/episodes/ep253/2938889c0a88.json"
+  },
+  {
+   "name": "episodes/ep254",
+   "path": "api/v1/episodes/ep254.json",
+   "sha256": "eeeef906cbb00f3b00aa1305572825ccc2f43f6822e3f6b5e827a15a2524d846",
+   "sha8": "eeeef906cbb0",
+   "version": "api/versions/episodes/ep254/eeeef906cbb0.json"
+  },
+  {
+   "name": "episodes/ep255",
+   "path": "api/v1/episodes/ep255.json",
+   "sha256": "3c33f39f3cd5c3270686297663ab1e79e4e843e0e50386ad161903506610c0bb",
+   "sha8": "3c33f39f3cd5",
+   "version": "api/versions/episodes/ep255/3c33f39f3cd5.json"
   },
   {
    "name": "episodes/ep29",

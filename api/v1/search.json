@@ -1,8 +1,44 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-09T00:00:00Z",
- "count": 171,
+ "count": 172,
  "episodes": [
+  {
+   "fastest_s": 83,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/177",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep255",
+   "ep": 255,
+   "title": "A glowing jellyfish bloom",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep255.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep255",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 357,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/176",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep254",
+   "ep": 254,
+   "title": "Autumn leaves in a park",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep254.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep254",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 102,
    "fastest_model": "gpt-6.2-astra",
@@ -37,24 +73,6 @@
    ],
    "doc": "api/v1/episodes/ep251.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep251",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
-  },
-  {
-   "fastest_s": 614,
-   "fastest_model": "gemini-4-neon",
-   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/173",
-   "added": "2026-12-09T00:00:00Z",
-   "id": "ep250",
-   "ep": 250,
-   "title": "A soccer stadium, cut open",
-   "author": "@diegocabezas01",
-   "models": [
-    "claude-opus-5.5",
-    "gpt-6.2-astra",
-    "gemini-4-neon"
-   ],
-   "doc": "api/v1/episodes/ep250.json",
-   "link": "https://airaptr.github.io/prompt-lab/#ep250",
    "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
   },
   {

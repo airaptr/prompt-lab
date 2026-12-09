@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep253",
+ "ep": 253,
+ "slug": "geyser",
+ "title": "A geyser erupts in the snow",
+ "hook_title": "a geyser erupting in a snowy valley, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. Steam drifts from a pool in a snowy valley, the water bubbles, and then a tall column of boiling water shoots into the sky and rains back down.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Three snowy pools, three eruptions",
+ "added": "2026-12-09T00:00:00Z",
+ "vote_number": 175,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/175",
+ "seq": 170,
+ "link": "https://airaptr.github.io/prompt-lab/#ep253",
+ "prev": "ep251",
+ "next": "ep254",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep253.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep253.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "6m 2s",
+   "credits": "128.79",
+   "look": "Low-poly pines round a rocky pool; a steam column, 'ERUPTION!' then 'SETTLING'",
+   "bytes": 26729,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://unpkg.com/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "4cf9d56d479a",
+   "sha256": "4cf9d56d479adbe5dce4643cfa85d528a4a7ad05a371c111dc3970860af4c0e0",
+   "path": "versions/ep253/claude-opus-5.5/4cf9d56d479a.html",
+   "commit": "128be6bea99244597e5aa66f1db5bbd4b9384f79",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/128be6bea99244597e5aa66f1db5bbd4b9384f79/versions/ep253/claude-opus-5.5/4cf9d56d479a.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep253/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "1m 42s",
+   "credits": "55.91",
+   "look": "'Vapor Basin': a moonlit turquoise pool sends up a thin jet of drops",
+   "bytes": 12765,
+   "remote_assets": [],
+   "sha8": "f0c4ec329480",
+   "sha256": "f0c4ec329480e703a978aa0176bbd55d90e860ce7c2b47e2d5a0a17602848aa7",
+   "path": "versions/ep253/gpt-6.2-astra/f0c4ec329480.html",
+   "commit": "128be6bea99244597e5aa66f1db5bbd4b9384f79",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/128be6bea99244597e5aa66f1db5bbd4b9384f79/versions/ep253/gpt-6.2-astra/f0c4ec329480.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep253/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "4m 37s",
+   "credits": "66",
+   "look": "Rock-ringed pool steams under dark pines, then a white jet shoots up",
+   "bytes": 49347,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "a9f9eb7ecf2b",
+   "sha256": "a9f9eb7ecf2bbc89c5b756ee1858228e4d975ddf40be4724fac684274ed6275b",
+   "path": "versions/ep253/gemini-4-neon/a9f9eb7ecf2b.html",
+   "commit": "128be6bea99244597e5aa66f1db5bbd4b9384f79",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/128be6bea99244597e5aa66f1db5bbd4b9384f79/versions/ep253/gemini-4-neon/a9f9eb7ecf2b.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep253/gemini-4-neon"
+  }
+ ]
+}
