@@ -16,10 +16,10 @@
  "added": "2026-12-09T00:00:00Z",
  "vote_number": 164,
  "vote_url": "https://github.com/airaptr/prompt-lab/discussions/164",
- "seq": 162,
+ "seq": 161,
  "link": "https://airaptr.github.io/prompt-lab/#ep239",
  "prev": "ep238",
- "next": null,
+ "next": "ep240",
  "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep239.html",
  "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep239.md",
  "builds": [

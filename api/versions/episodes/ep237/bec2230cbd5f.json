@@ -1,0 +1,76 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep237",
+ "ep": 237,
+ "slug": "saturn-rings",
+ "title": "Through Saturn's rings",
+ "hook_title": "a flight through Saturn's rings, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. The camera glides through Saturn's rings, past tumbling chunks of ice and rock, with the giant planet glowing in the background.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Neon inside the rings, Astra a ringed Saturn, Opus mostly rock",
+ "added": "2026-12-09T00:00:00Z",
+ "vote_number": 162,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/162",
+ "seq": 159,
+ "link": "https://airaptr.github.io/prompt-lab/#ep237",
+ "prev": "ep236",
+ "next": "ep238",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep237.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep237.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "3m 10s",
+   "credits": "68.77",
+   "look": "Low-poly white and tan boulders fill the view under a starry sky",
+   "bytes": 16557,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "a0a2790c2a6b",
+   "sha256": "a0a2790c2a6b58e6f0a9580cd8820c2752e4e641c33fca19976cabbbacbc86da",
+   "path": "versions/ep237/claude-opus-5.5/a0a2790c2a6b.html",
+   "commit": "6aed17482c0da8cdcb267f32ed0d37496bce9d60",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/6aed17482c0da8cdcb267f32ed0d37496bce9d60/versions/ep237/claude-opus-5.5/a0a2790c2a6b.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep237/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "1m 35s",
+   "credits": "41.92",
+   "look": "'Ring passage': striped Saturn with wide rings, grey and brown rocks in front",
+   "bytes": 11372,
+   "remote_assets": [],
+   "sha8": "4bb95641a667",
+   "sha256": "4bb95641a667ead38150918523bab9b42ced0453d077237eddc41915cb45bd20",
+   "path": "versions/ep237/gpt-6.2-astra/4bb95641a667.html",
+   "commit": "6aed17482c0da8cdcb267f32ed0d37496bce9d60",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/6aed17482c0da8cdcb267f32ed0d37496bce9d60/versions/ep237/gpt-6.2-astra/4bb95641a667.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep237/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "5m 10s",
+   "credits": "64.32",
+   "look": "Golden Saturn behind the ring plane, dark low-poly rocks in the foreground",
+   "bytes": 38784,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+   ],
+   "sha8": "deb3656522e8",
+   "sha256": "deb3656522e829685ce2ff4d87a2981815c40cae43663ea0934144e4c3f8485f",
+   "path": "versions/ep237/gemini-4-neon/deb3656522e8.html",
+   "commit": "6aed17482c0da8cdcb267f32ed0d37496bce9d60",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/6aed17482c0da8cdcb267f32ed0d37496bce9d60/versions/ep237/gemini-4-neon/deb3656522e8.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep237/gemini-4-neon"
+  }
+ ]
+}

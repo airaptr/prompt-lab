@@ -8803,63 +8803,6 @@
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/157"
   },
   {
-   "id": "ep234",
-   "ep": 234,
-   "slug": "farmers-market",
-   "title": "A market seen from above",
-   "hook_title": "a colorful market seen from above, three AIs",
-   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. A colorful market seen from above: stalls of fruit and flowers, little people walking between them, and awnings flapping in the breeze.",
-   "credit": "Prompt by Prompt Lab",
-   "author": "Prompt Lab",
-   "source_url": "https://airaptr.github.io/prompt-lab/",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
-   "video_id": "",
-   "guide": null,
-   "verdict": "Two 3D markets and one flat postcard",
-   "added": "2026-12-09T00:00:00Z",
-   "builds": [
-    {
-     "model": "claude-opus-5.5",
-     "name": "Claude Opus 5.5",
-     "time": "7m 18s",
-     "credits": "95",
-     "look": "'Saturday Market': low-poly striped stalls in rows, bunting, trees",
-     "bytes": 24255,
-     "remote_assets": [
-      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
-     ],
-     "sha256": "da82ed0e4c41c46db201b11f9a85c337a907b1322b95659c38aeb6fee539f125",
-     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
-    },
-    {
-     "model": "gpt-6.2-astra",
-     "name": "GPT 6.2 Astra",
-     "time": "5m 19s",
-     "credits": "78.53",
-     "look": "'Sunday Market' postcard: flat stalls of fruit and flowers, walkers",
-     "bytes": 13436,
-     "remote_assets": [],
-     "sha256": "d61e3883e5fd6898f8220cd1b7818d8fc9ac5a1456cd2f458a50be2014cea64b",
-     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
-    },
-    {
-     "model": "gemini-4-neon",
-     "name": "Gemini 4 Neon",
-     "time": "7m 50s",
-     "credits": "257.52",
-     "look": "3D plaza with a fountain, striped stalls, bunting, potted trees",
-     "bytes": 50916,
-     "remote_assets": [
-      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
-     ],
-     "sha256": "58ccf2c6b9c5dca73788012074aaab1c381cb40efe60d4eb9fc878eed2104656",
-     "commit": "e1b15f58d4468b6f2982233a4c1b0baac62aece0"
-    }
-   ],
-   "vote_number": 159,
-   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/159"
-  },
-  {
    "id": "ep235",
    "ep": 235,
    "slug": "electric-circuit",
@@ -8869,8 +8812,8 @@
    "credit": "Prompt by Prompt Lab",
    "author": "Prompt Lab",
    "source_url": "https://airaptr.github.io/prompt-lab/",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
-   "video_id": "",
+   "short_url": "https://youtube.com/shorts/ucGbzraPT80",
+   "video_id": "ucGbzraPT80",
    "guide": null,
    "verdict": "A flat glowing loop, a lab plate, a 3D knife switch",
    "added": "2026-12-09T00:00:00Z",
@@ -8924,8 +8867,8 @@
    "credit": "Prompt by Prompt Lab",
    "author": "Prompt Lab",
    "source_url": "https://airaptr.github.io/prompt-lab/",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
-   "video_id": "",
+   "short_url": "https://youtube.com/shorts/kq0Kq7P_9c8",
+   "video_id": "kq0Kq7P_9c8",
    "guide": null,
    "verdict": "Three domed buildings, three glowing fountains",
    "added": "2026-12-09T00:00:00Z",
@@ -9140,6 +9083,114 @@
    ],
    "vote_number": 164,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/164"
+  },
+  {
+   "id": "ep240",
+   "ep": 240,
+   "slug": "old-tv-static",
+   "title": "An old TV playing a cartoon",
+   "hook_title": "an old box TV playing a black-and-white cartoon, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. An old box TV shows static, the dial turns, and the picture flickers into a black-and-white cartoon, with the room glowing from the screen.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Three old TVs, three black-and-white cartoons",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "13m 39s",
+     "credits": "179.32",
+     "look": "Dark den, TV on legs: static, a 'WHISTLE STOP!' card, a cartoon cat",
+     "bytes": 30954,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "512661076bb346e45fdfb014f63b48ba470107e4e769941ab35b97c309448660",
+     "commit": "b9d5f06cf3f826fca9045ff813463932f7e3479f"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "5m 34s",
+     "credits": "75.27",
+     "look": "Red 'Moonbeam' TV playing 'The Teapot Trot', a smiling teapot on legs",
+     "bytes": 17736,
+     "remote_assets": [],
+     "sha256": "4c2cc6b953dbd5ec5f5f58b982915362a9867ad81446b1290eecd0d429de2004",
+     "commit": "b9d5f06cf3f826fca9045ff813463932f7e3479f"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "9m 41s",
+     "credits": "88.25",
+     "look": "'TELELUX' TV on a dresser: a cartoon cat with music notes",
+     "bytes": 64552,
+     "remote_assets": [],
+     "sha256": "00e0097e3ffd52aff1d2127af1fd39aea640b546253cfd3d8dbc880d55fa01d7",
+     "commit": "b9d5f06cf3f826fca9045ff813463932f7e3479f"
+    }
+   ],
+   "vote_number": 165,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/165"
+  },
+  {
+   "id": "ep241",
+   "ep": 241,
+   "slug": "kaleidoscope",
+   "title": "A kaleidoscope that plays itself",
+   "hook_title": "a kaleidoscope of colored glass that plays by itself, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. Colored glass pieces tumble and the mirrors turn them into ever-changing symmetrical patterns that bloom and fold.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Three kaleidoscopes that change on their own",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "8m 33s",
+     "credits": "72.88",
+     "look": "Edge-to-edge pastel glass rings, colors shifting pink, green, gold",
+     "bytes": 10695,
+     "remote_assets": [],
+     "sha256": "9d44ab56102e65bdfca20a5d485696eb92781acf2c7e92931fb150e49a361eed",
+     "commit": "b9d5f06cf3f826fca9045ff813463932f7e3479f"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "5m 3s",
+     "credits": "64.45",
+     "look": "'Chromatic Bloom': faceted red, gold and blue gems in a round frame",
+     "bytes": 8597,
+     "remote_assets": [],
+     "sha256": "fd53c4d4099fcf74484f7315ac597546a3bc1169564e6f6c5614a00eab51d3aa",
+     "commit": "b9d5f06cf3f826fca9045ff813463932f7e3479f"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "8m 55s",
+     "credits": "117.9",
+     "look": "Gold-rimmed circle of soft shapes: dots, tiles, a pink star",
+     "bytes": 31880,
+     "remote_assets": [],
+     "sha256": "7de31cdf907275564f9ac3e29f7ffbb910b5516dfd53afb3992102b90b87d193",
+     "commit": "b9d5f06cf3f826fca9045ff813463932f7e3479f"
+    }
+   ],
+   "vote_number": 166,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/166"
   }
  ]
 }

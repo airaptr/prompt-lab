@@ -1,8 +1,44 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-09T00:00:00Z",
- "count": 162,
+ "count": 163,
  "episodes": [
+  {
+   "fastest_s": 303,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/166",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep241",
+   "ep": 241,
+   "title": "A kaleidoscope that plays itself",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep241.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep241",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 334,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/165",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep240",
+   "ep": 240,
+   "title": "An old TV playing a cartoon",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep240.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep240",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 256,
    "fastest_model": "gpt-6.2-astra",
@@ -73,7 +109,7 @@
    ],
    "doc": "api/v1/episodes/ep236.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep236",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/kq0Kq7P_9c8"
   },
   {
    "fastest_s": 297,
@@ -91,25 +127,7 @@
    ],
    "doc": "api/v1/episodes/ep235.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep235",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
-  },
-  {
-   "fastest_s": 319,
-   "fastest_model": "gpt-6.2-astra",
-   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/159",
-   "added": "2026-12-09T00:00:00Z",
-   "id": "ep234",
-   "ep": 234,
-   "title": "A market seen from above",
-   "author": "Prompt Lab",
-   "models": [
-    "claude-opus-5.5",
-    "gpt-6.2-astra",
-    "gemini-4-neon"
-   ],
-   "doc": "api/v1/episodes/ep234.json",
-   "link": "https://airaptr.github.io/prompt-lab/#ep234",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/ucGbzraPT80"
   },
   {
    "fastest_s": 268,
