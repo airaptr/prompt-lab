@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-09T00:00:00Z",
- "count": 170,
+ "count": 171,
  "episodes": [
+  {
+   "fastest_s": 102,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/175",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep253",
+   "ep": 253,
+   "title": "A geyser erupts in the snow",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep253.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep253",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 80,
    "fastest_model": "gpt-6.2-astra",
