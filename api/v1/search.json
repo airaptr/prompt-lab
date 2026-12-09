@@ -1,8 +1,44 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-09T00:00:00Z",
- "count": 166,
+ "count": 168,
  "episodes": [
+  {
+   "fastest_s": 250,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/172",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep248",
+   "ep": 248,
+   "title": "Two galaxies collide",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep248.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep248",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 479,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/171",
+   "added": "2026-12-09T00:00:00Z",
+   "id": "ep247",
+   "ep": 247,
+   "title": "A wooden marble run",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep247.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep247",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 144,
    "fastest_model": "gpt-6.2-astra",
@@ -37,7 +73,7 @@
    ],
    "doc": "api/v1/episodes/ep243.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep243",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/y3hCrzNS7nQ"
   },
   {
    "fastest_s": 305,
@@ -55,7 +91,7 @@
    ],
    "doc": "api/v1/episodes/ep242.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep242",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/VKk1BzhLzb4"
   },
   {
    "fastest_s": 303,
@@ -73,7 +109,7 @@
    ],
    "doc": "api/v1/episodes/ep241.json",
    "link": "https://airaptr.github.io/prompt-lab/#ep241",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+   "short_url": "https://youtube.com/shorts/iQeEYifyWwY"
   },
   {
    "fastest_s": 334,

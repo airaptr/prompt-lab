@@ -9149,8 +9149,8 @@
    "credit": "Prompt by Prompt Lab",
    "author": "Prompt Lab",
    "source_url": "https://airaptr.github.io/prompt-lab/",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
-   "video_id": "",
+   "short_url": "https://youtube.com/shorts/iQeEYifyWwY",
+   "video_id": "iQeEYifyWwY",
    "guide": null,
    "verdict": "Three kaleidoscopes that change on their own",
    "added": "2026-12-09T00:00:00Z",
@@ -9202,8 +9202,8 @@
    "credit": "Prompt by Prompt Lab",
    "author": "Prompt Lab",
    "source_url": "https://airaptr.github.io/prompt-lab/",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
-   "video_id": "",
+   "short_url": "https://youtube.com/shorts/VKk1BzhLzb4",
+   "video_id": "VKk1BzhLzb4",
    "guide": null,
    "verdict": "A yellow duck in bubbles in all three; Astra draws a cartoon",
    "added": "2026-12-09T00:00:00Z",
@@ -9260,8 +9260,8 @@
    "credit": "Prompt by Prompt Lab",
    "author": "Prompt Lab",
    "source_url": "https://airaptr.github.io/prompt-lab/",
-   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
-   "video_id": "",
+   "short_url": "https://youtube.com/shorts/y3hCrzNS7nQ",
+   "video_id": "y3hCrzNS7nQ",
    "guide": null,
    "verdict": "Three skies full of balloons at dawn",
    "added": "2026-12-09T00:00:00Z",
@@ -9364,6 +9364,121 @@
    ],
    "vote_number": 170,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/170"
+  },
+  {
+   "id": "ep247",
+   "ep": 247,
+   "slug": "marble-run",
+   "title": "A wooden marble run",
+   "hook_title": "a self-running wooden marble run with loops, spirals and a lift, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. Colorful marbles race down a twisting wooden track with loops, drops, spirals and a lift that carries them back to the top.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Three wooden runs, each with a lift, loop and spiral",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "13m 57s",
+     "credits": "186.24",
+     "look": "Wooden track among pine trees: a lift, a loop, a spiral round a post",
+     "bytes": 21760,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+     ],
+     "sha256": "2af096534c9c4e8d3cef0fb34f9b00d763507db9365f26d8bb7a36a256201716",
+     "commit": "dcb9401e6f9b8bc56e90836247a69eec76cfafec"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "7m 59s",
+     "credits": "129.05",
+     "look": "'Marble Machine' board: green lift tower, loop and helix, all labelled",
+     "bytes": 21734,
+     "remote_assets": [],
+     "sha256": "6fa297b9ee8b1641cda7e294fd45cb691937827e412ffab10fe7e66f051fa9cb",
+     "commit": "dcb9401e6f9b8bc56e90836247a69eec76cfafec"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "8m 47s",
+     "credits": "188.36",
+     "look": "'KINETIC TIMBER': lift with shelves, loop and spiral, a close marble chase",
+     "bytes": 41617,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+     ],
+     "sha256": "7147b5918afc28af259684418a8ba4992a771f5df7d65024365e11cb7a24ba38",
+     "commit": "dcb9401e6f9b8bc56e90836247a69eec76cfafec"
+    }
+   ],
+   "vote_number": 171,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/171"
+  },
+  {
+   "id": "ep248",
+   "ep": 248,
+   "slug": "galaxy-collision",
+   "title": "Two galaxies collide",
+   "hook_title": "two spiral galaxies drift together and merge, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. Two spiral galaxies drift together, their arms stretch into long tails of stars, and they slowly merge into one bright glowing core.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Opus and Neon reach one core; Astra's spirals stay two",
+   "added": "2026-12-09T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "6m 55s",
+     "credits": "76.63",
+     "look": "Two white-hot galaxies touch and blend into one glowing core",
+     "bytes": 15395,
+     "remote_assets": [
+      "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "https://unpkg.com/three@0.160.0/examples/jsm/"
+     ],
+     "sha256": "2074459aee1b42c5708eafe5f6ba90719865366f4ec5feede2f9b5feb9a09400",
+     "commit": "dcb9401e6f9b8bc56e90836247a69eec76cfafec"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "4m 10s",
+     "credits": "67.45",
+     "look": "'Tidal Encounter': a cyan and an orange spiral, thin star streams",
+     "bytes": 9651,
+     "remote_assets": [],
+     "sha256": "fd71dd087f446d892d9502f7a81b0af7119b79dfa4576b57144f6fd96c28331e",
+     "commit": "dcb9401e6f9b8bc56e90836247a69eec76cfafec"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "9m 20s",
+     "credits": "190.51",
+     "look": "A white star swirl stretches into long tails around a bright core",
+     "bytes": 46901,
+     "remote_assets": [],
+     "sha256": "aed8502b49604c89cc22b5c87dc0d05a655c8d769b5b788a713169f512247130",
+     "commit": "dcb9401e6f9b8bc56e90836247a69eec76cfafec"
+    }
+   ],
+   "vote_number": 172,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/172"
   }
  ]
 }

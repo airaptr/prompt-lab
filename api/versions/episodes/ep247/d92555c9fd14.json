@@ -1,0 +1,78 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep247",
+ "ep": 247,
+ "slug": "marble-run",
+ "title": "A wooden marble run",
+ "hook_title": "a self-running wooden marble run with loops, spirals and a lift, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. Colorful marbles race down a twisting wooden track with loops, drops, spirals and a lift that carries them back to the top.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Three wooden runs, each with a lift, loop and spiral",
+ "added": "2026-12-09T00:00:00Z",
+ "vote_number": 171,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/171",
+ "seq": 167,
+ "link": "https://airaptr.github.io/prompt-lab/#ep247",
+ "prev": "ep245",
+ "next": "ep248",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep247.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep247.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "13m 57s",
+   "credits": "186.24",
+   "look": "Wooden track among pine trees: a lift, a loop, a spiral round a post",
+   "bytes": 21760,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "2af096534c9c",
+   "sha256": "2af096534c9c4e8d3cef0fb34f9b00d763507db9365f26d8bb7a36a256201716",
+   "path": "versions/ep247/claude-opus-5.5/2af096534c9c.html",
+   "commit": "dcb9401e6f9b8bc56e90836247a69eec76cfafec",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/dcb9401e6f9b8bc56e90836247a69eec76cfafec/versions/ep247/claude-opus-5.5/2af096534c9c.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep247/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "7m 59s",
+   "credits": "129.05",
+   "look": "'Marble Machine' board: green lift tower, loop and helix, all labelled",
+   "bytes": 21734,
+   "remote_assets": [],
+   "sha8": "6fa297b9ee8b",
+   "sha256": "6fa297b9ee8b1641cda7e294fd45cb691937827e412ffab10fe7e66f051fa9cb",
+   "path": "versions/ep247/gpt-6.2-astra/6fa297b9ee8b.html",
+   "commit": "dcb9401e6f9b8bc56e90836247a69eec76cfafec",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/dcb9401e6f9b8bc56e90836247a69eec76cfafec/versions/ep247/gpt-6.2-astra/6fa297b9ee8b.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep247/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "8m 47s",
+   "credits": "188.36",
+   "look": "'KINETIC TIMBER': lift with shelves, loop and spiral, a close marble chase",
+   "bytes": 41617,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+   ],
+   "sha8": "7147b5918afc",
+   "sha256": "7147b5918afc28af259684418a8ba4992a771f5df7d65024365e11cb7a24ba38",
+   "path": "versions/ep247/gemini-4-neon/7147b5918afc.html",
+   "commit": "dcb9401e6f9b8bc56e90836247a69eec76cfafec",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/dcb9401e6f9b8bc56e90836247a69eec76cfafec/versions/ep247/gemini-4-neon/7147b5918afc.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep247/gemini-4-neon"
+  }
+ ]
+}

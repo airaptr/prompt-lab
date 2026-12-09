@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep242",
+ "ep": 242,
+ "slug": "rubber-duck-bath",
+ "title": "A rubber duck in a bubble bath",
+ "hook_title": "a rubber duck in a bubble bath, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. A yellow rubber duck bobs in a bubble bath as bubbles float up, catch the light and pop.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://youtube.com/shorts/VKk1BzhLzb4",
+ "video_id": "VKk1BzhLzb4",
+ "guide": null,
+ "verdict": "A yellow duck in bubbles in all three; Astra draws a cartoon",
+ "added": "2026-12-09T00:00:00Z",
+ "vote_number": 167,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/167",
+ "seq": 164,
+ "link": "https://airaptr.github.io/prompt-lab/#ep242",
+ "prev": "ep241",
+ "next": "ep243",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep242.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep242.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "7m 38s",
+   "credits": "97.69",
+   "look": "Round white tub on pale tiles, yellow duck, rainbow bubbles, white pop rings",
+   "bytes": 22725,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "c9cb4dfa0da4",
+   "sha256": "c9cb4dfa0da43f1cdff9f0121c075652acf42eaff403e32cfdef56c0e991e386",
+   "path": "versions/ep242/claude-opus-5.5/c9cb4dfa0da4.html",
+   "commit": "ac06e296c3ae30a7be510c3bb7272289d74985fa",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/ac06e296c3ae30a7be510c3bb7272289d74985fa/versions/ep242/claude-opus-5.5/c9cb4dfa0da4.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep242/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "5m 5s",
+   "credits": "66.48",
+   "look": "'Sunday Soak.' cartoon: big duck in a mint clawfoot tub, pink tiles, striped towel",
+   "bytes": 14058,
+   "remote_assets": [],
+   "sha8": "8e99b1bf687c",
+   "sha256": "8e99b1bf687c6a2c1849ff227f56b93c59ef6ab4e73f99c7917233e93b36b9bd",
+   "path": "versions/ep242/gpt-6.2-astra/8e99b1bf687c.html",
+   "commit": "ac06e296c3ae30a7be510c3bb7272289d74985fa",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/ac06e296c3ae30a7be510c3bb7272289d74985fa/versions/ep242/gpt-6.2-astra/8e99b1bf687c.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep242/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "7m 1s",
+   "credits": "49.24",
+   "look": "Close-up pale duck in white foam on blue water, gold faucet, big rainbow bubbles",
+   "bytes": 39311,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "4e040ada20ee",
+   "sha256": "4e040ada20ee77c9b75121c200024a519af007a5ebdb7b567c3fd4168837f322",
+   "path": "versions/ep242/gemini-4-neon/4e040ada20ee.html",
+   "commit": "ac06e296c3ae30a7be510c3bb7272289d74985fa",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/ac06e296c3ae30a7be510c3bb7272289d74985fa/versions/ep242/gemini-4-neon/4e040ada20ee.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep242/gemini-4-neon"
+  }
+ ]
+}

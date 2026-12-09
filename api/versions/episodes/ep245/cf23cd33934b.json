@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep245",
+ "ep": 245,
+ "slug": "ocean-currents",
+ "title": "A globe of ocean currents",
+ "hook_title": "a turning globe of glowing ocean currents, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. A slowly turning globe with glowing flowing lines showing the major ocean currents, warm ones red and cold ones blue.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Opus and Astra show red and blue; Neon's lines glow mostly white",
+ "added": "2026-12-09T00:00:00Z",
+ "vote_number": 170,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/170",
+ "seq": 166,
+ "link": "https://airaptr.github.io/prompt-lab/#ep245",
+ "prev": "ep243",
+ "next": "ep247",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep245.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep245.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "3m 21s",
+   "credits": "79.93",
+   "look": "Dark globe in starry space, red and blue dotted currents with name tags",
+   "bytes": 18684,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "f9e607476089",
+   "sha256": "f9e60747608941cae16518ee69c0f4d463bf405fe2b84e3026f42a2b5a673dc9",
+   "path": "versions/ep245/claude-opus-5.5/f9e607476089.html",
+   "commit": "c8d513ebe2a82840b13f878cbd93f121b77a1564",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/c8d513ebe2a82840b13f878cbd93f121b77a1564/versions/ep245/claude-opus-5.5/f9e607476089.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep245/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "2m 24s",
+   "credits": "70.57",
+   "look": "'PELAGIC' atlas page: red and blue currents, a Gulf Stream card",
+   "bytes": 45728,
+   "remote_assets": [],
+   "sha8": "116dfe70477f",
+   "sha256": "116dfe70477fc399fa932f7f60a4eb4c661ca370af061008974fc3b965a19e8c",
+   "path": "versions/ep245/gpt-6.2-astra/116dfe70477f.html",
+   "commit": "c8d513ebe2a82840b13f878cbd93f121b77a1564",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/c8d513ebe2a82840b13f878cbd93f121b77a1564/versions/ep245/gpt-6.2-astra/116dfe70477f.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep245/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "3m 48s",
+   "credits": "46.75",
+   "look": "Bright blue glowing globe; its current lines look mostly white",
+   "bytes": 37490,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"
+   ],
+   "sha8": "53cd469c54dc",
+   "sha256": "53cd469c54dc2fa335866f9911107720cd95ff0bb1eb5896e87ff3335c8c300f",
+   "path": "versions/ep245/gemini-4-neon/53cd469c54dc.html",
+   "commit": "c8d513ebe2a82840b13f878cbd93f121b77a1564",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/c8d513ebe2a82840b13f878cbd93f121b77a1564/versions/ep245/gemini-4-neon/53cd469c54dc.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep245/gemini-4-neon"
+  }
+ ]
+}
