@@ -4,12 +4,12 @@
  "generated": "2026-12-10T00:00:00Z",
  "description": "Same prompt, three AI models, one shot each. Flip through every build live.",
  "summary": {
-  "episodes": 189,
-  "builds": 567,
+  "episodes": 191,
+  "builds": 573,
   "models": 3
  },
  "first": "ep17",
- "last": "ep281",
+ "last": "ep283",
  "models": [
   {
    "model": "claude-opus-5.5",

@@ -1,8 +1,44 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-10T00:00:00Z",
- "count": 189,
+ "count": 191,
  "episodes": [
+  {
+   "fastest_s": 315,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/197",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep283",
+   "ep": 283,
+   "title": "A pendulum wave",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep283.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep283",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 350,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/196",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep282",
+   "ep": 282,
+   "title": "A kite festival on a hill",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep282.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep282",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 387,
    "fastest_model": "gpt-6.2-astra",
