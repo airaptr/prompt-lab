@@ -10039,6 +10039,63 @@
    ],
    "vote_number": 183,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/183"
+  },
+  {
+   "id": "ep265",
+   "ep": 265,
+   "slug": "tornado-plains",
+   "title": "A tornado over farmland",
+   "hook_title": "a tornado over farmland that plays by itself, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click to start. A dark storm cloud starts to spin over farmland, a funnel lowers and touches down, kicking up dust, then lifts and fades as the sky clears.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Two touch down in dust; Astra's funnel lowers to the hills",
+   "added": "2026-12-10T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "2m 59s",
+     "credits": "58.38",
+     "look": "Low-poly farm in rain, red barn and silo; funnel touches down in a dust ring",
+     "bytes": 17015,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "cac499c4cbcbe2477708993fb16667c27809fad9ae7f3c5b9b8fbf22e0136553",
+     "commit": "2b60600991aeeac0cd8910eeea4bf751b2fe66ae"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "1m 59s",
+     "credits": "39.72",
+     "look": "'Prairie Vortex' title card: red barn, windmill, funnel lowering to the hills",
+     "bytes": 11371,
+     "remote_assets": [],
+     "sha256": "121c6c36e3770e40e4ad394f5ae6144e33f885357099085a6c27d3f1e03342b9",
+     "commit": "2b60600991aeeac0cd8910eeea4bf751b2fe66ae"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "5m 28s",
+     "credits": "68.74",
+     "look": "Swirling sky over wheat and a silo; a white funnel and a big dust cloud",
+     "bytes": 61085,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "8d0cb3b420dacf49b2d675cf0885c5fee1644854bb8f2332ba6f03782041bb5f",
+     "commit": "2b60600991aeeac0cd8910eeea4bf751b2fe66ae"
+    }
+   ],
+   "vote_number": 184,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/184"
   }
  ]
 }

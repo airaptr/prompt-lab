@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-10T00:00:00Z",
- "count": 178,
+ "count": 179,
  "episodes": [
+  {
+   "fastest_s": 119,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/184",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep265",
+   "ep": 265,
+   "title": "A tornado over farmland",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep265.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep265",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 679,
    "fastest_model": "gemini-4-neon",
