@@ -9983,6 +9983,62 @@
    ],
    "vote_number": 182,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/182"
+  },
+  {
+   "id": "ep262",
+   "ep": 262,
+   "slug": "car-factory-cutaway",
+   "title": "A car factory, cut open",
+   "hook_title": "an automated car factory cutaway at night, three AIs",
+   "prompt": "Build a cinematic, photorealistic 3D diorama of an automated car factory at night, shown as a floating cutaway block from a three-quarter overhead view on a dark background...\n\nDiego | AI 🚀 - e/acc\n@diegocabezas01\nPrompt: Build a cinematic, photorealistic 3D diorama of an automated car factory at night, shown as a floating cutaway block from a three-quarter overhead view on a dark background. You can use any files, libraries, and build tools you need, but the project must run with one command and generate everything through code, with no downloaded images or 3D models. Cut the building open like a cross-section to reveal several levels: on the main floor, a bare car frame moves down the assembly line while robot arms weld it in bursts of sparks, the doors and panels are fitted, it passes through a glowing paint booth in a cloud of spray, and gets its wheels and windows. Above, an overhead conveyor carries car bodies between stations. Below, a parts warehouse where small robots deliver engines and tires up on lifts. At the end, the finished car rolls out the factory doors under its own headlights onto a lit test track outside, looping seamlessly. Add workers in safety vests, pipes, cables, and steel beams in the cut walls. Use an original car design with no real brands or logos. Make the camera interactive: click and drag to orbit a full 360 degrees, scroll to zoom in and out, and resume the slow automatic orbit after a few seconds of no input. Support touch too (drag to orbit, pinch to zoom). Choose the techniques yourself, then render, inspect, and iteratively improve the robot arm motion, the sparks and their glow, the paint mist, the metallic and glossy paint materials, the parts moving between levels, the contrast between warm sparks and cold factory lighting, the cross-section edges, and the camera movement until it feels convincing.",
+   "credit": "Prompt by @diegocabezas01",
+   "author": "@diegocabezas01",
+   "source_url": "https://x.com/diegocabezas01/status/2130647903018549257",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Lit test track, hanging car bodies, red paint mist",
+   "added": "2026-12-10T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "1h 1m 8s",
+     "credits": "1804.39",
+     "look": "Long cutaway hall with steel beams; cars on a lit oval track outside",
+     "bytes": 703784,
+     "remote_assets": [],
+     "sha256": "ea92e0fc8457eca8a04a808ab12346461d98514856fbd2148b3ceb0b5e1586dc",
+     "commit": "094083d98e74dbb8ecded34442761683e0625436"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "14m 49s",
+     "credits": "283.1",
+     "look": "Low-poly block: orange robot arms, car bodies hanging overhead",
+     "bytes": 35236,
+     "remote_assets": [],
+     "sha256": "fe335558b3a0733621a5687e00deeeb5ead637e9a1540bdee12fb10ed2b1e4de",
+     "commit": "094083d98e74dbb8ecded34442761683e0625436"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "11m 19s",
+     "credits": "269.14",
+     "look": "Orange weld glow, red mist in the paint booth, red cars with headlights",
+     "bytes": 83857,
+     "remote_assets": [
+      "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "https://unpkg.com/three@0.160.0/examples/jsm/"
+     ],
+     "sha256": "4fc4c65954fcce34398b01c8104e2230294eca4497786d197e5b2f047152ca91",
+     "commit": "094083d98e74dbb8ecded34442761683e0625436"
+    }
+   ],
+   "vote_number": 183,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/183"
   }
  ]
 }

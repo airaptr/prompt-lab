@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-10T00:00:00Z",
- "count": 177,
+ "count": 178,
  "episodes": [
+  {
+   "fastest_s": 679,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/183",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep262",
+   "ep": 262,
+   "title": "A car factory, cut open",
+   "author": "@diegocabezas01",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep262.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep262",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 120,
    "fastest_model": "gpt-6.2-astra",
