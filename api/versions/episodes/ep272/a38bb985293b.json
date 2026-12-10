@@ -1,0 +1,76 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep272",
+ "ep": 272,
+ "slug": "lighthouse-storm",
+ "title": "A lighthouse in a storm",
+ "hook_title": "a lighthouse beam in a storm with a small boat, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click to start. A lighthouse on a rocky point sweeps its beam through rain and fog while huge waves smash the rocks below. A small boat rides the swell toward the light.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Beam in all three; boats in Astra and Neon; Astra paints a poster",
+ "added": "2026-12-10T00:00:00Z",
+ "vote_number": 187,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/187",
+ "seq": 182,
+ "link": "https://airaptr.github.io/prompt-lab/#ep272",
+ "prev": "ep271",
+ "next": "ep273",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep272.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep272.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "8m 40s",
+   "credits": "168.96",
+   "look": "Striped tower on dark rocks, twin beams in heavy rain, a dim light speck far left",
+   "bytes": 33306,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "6ef550c82b2f",
+   "sha256": "6ef550c82b2fb2424ac79e430a50d07e0e0e6a52ede72f12dfee4b3caa4de036",
+   "path": "versions/ep272/claude-opus-5.5/6ef550c82b2f.html",
+   "commit": "4205d55418ead474be633c7cfea7f7303f205342",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/4205d55418ead474be633c7cfea7f7303f205342/versions/ep272/claude-opus-5.5/6ef550c82b2f.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep272/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "3m 29s",
+   "credits": "59.45",
+   "look": "Painted 'The Long Watch': red-band tower on a cliff, a curling wave, a red boat",
+   "bytes": 14188,
+   "remote_assets": [],
+   "sha8": "6314b80dbe3a",
+   "sha256": "6314b80dbe3a014eaa300b88a529941c7ab132f183a9fc357407cc8dfe3bde55",
+   "path": "versions/ep272/gpt-6.2-astra/6314b80dbe3a.html",
+   "commit": "4205d55418ead474be633c7cfea7f7303f205342",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/4205d55418ead474be633c7cfea7f7303f205342/versions/ep272/gpt-6.2-astra/6314b80dbe3a.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep272/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "5m 42s",
+   "credits": "92.36",
+   "look": "Low-poly striped tower on a dark rock, a red boat with a mast lamp up front",
+   "bytes": 63153,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "3139cca4e3bc",
+   "sha256": "3139cca4e3bc680ae58738335a497bafc299d7b0ea8a480bf3cfd0dc93c20aeb",
+   "path": "versions/ep272/gemini-4-neon/3139cca4e3bc.html",
+   "commit": "4205d55418ead474be633c7cfea7f7303f205342",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/4205d55418ead474be633c7cfea7f7303f205342/versions/ep272/gemini-4-neon/3139cca4e3bc.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep272/gemini-4-neon"
+  }
+ ]
+}

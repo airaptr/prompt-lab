@@ -10207,6 +10207,284 @@
    ],
    "vote_number": 186,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/186"
+  },
+  {
+   "id": "ep272",
+   "ep": 272,
+   "slug": "lighthouse-storm",
+   "title": "A lighthouse in a storm",
+   "hook_title": "a lighthouse beam in a storm with a small boat, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click to start. A lighthouse on a rocky point sweeps its beam through rain and fog while huge waves smash the rocks below. A small boat rides the swell toward the light.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Beam in all three; boats in Astra and Neon; Astra paints a poster",
+   "added": "2026-12-10T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "8m 40s",
+     "credits": "168.96",
+     "look": "Striped tower on dark rocks, twin beams in heavy rain, a dim light speck far left",
+     "bytes": 33306,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "6ef550c82b2fb2424ac79e430a50d07e0e0e6a52ede72f12dfee4b3caa4de036",
+     "commit": "4205d55418ead474be633c7cfea7f7303f205342"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "3m 29s",
+     "credits": "59.45",
+     "look": "Painted 'The Long Watch': red-band tower on a cliff, a curling wave, a red boat",
+     "bytes": 14188,
+     "remote_assets": [],
+     "sha256": "6314b80dbe3a014eaa300b88a529941c7ab132f183a9fc357407cc8dfe3bde55",
+     "commit": "4205d55418ead474be633c7cfea7f7303f205342"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "5m 42s",
+     "credits": "92.36",
+     "look": "Low-poly striped tower on a dark rock, a red boat with a mast lamp up front",
+     "bytes": 63153,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "3139cca4e3bc680ae58738335a497bafc299d7b0ea8a480bf3cfd0dc93c20aeb",
+     "commit": "4205d55418ead474be633c7cfea7f7303f205342"
+    }
+   ],
+   "vote_number": 187,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/187"
+  },
+  {
+   "id": "ep273",
+   "ep": 273,
+   "slug": "paper-lanterns",
+   "title": "Paper lanterns over the water",
+   "hook_title": "hundreds of paper lanterns rising over the water, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click to start. Hundreds of glowing paper lanterns lift off from a riverbank and float up into a dark sky, their light reflected in the water.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Three lantern skies above reflecting water",
+   "added": "2026-12-10T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": null,
+     "credits": null,
+     "look": "Orange lanterns rise from a dark shore; crescent moon, wavy reflections",
+     "bytes": 26046,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+     ],
+     "sha256": "63da57364dcb20079a4384303922cf27e010cb7264f42d8ed4642bbf7bacfcf1",
+     "commit": "4205d55418ead474be633c7cfea7f7303f205342"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": null,
+     "credits": null,
+     "look": "'Lantern Drift' title card: big lanterns, snowy peaks, a lit house by the lake",
+     "bytes": 23474,
+     "remote_assets": [],
+     "sha256": "3b767026cf71a4a537f617019707db2d2ebc527212cc85a0b66383ba56cf2852",
+     "commit": "4205d55418ead474be633c7cfea7f7303f205342"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": null,
+     "credits": null,
+     "look": "Bright cream lanterns stream up from a riverbank between cliffs",
+     "bytes": 78227,
+     "remote_assets": [],
+     "sha256": "d10e2bd1abd3277ecc0facf6d2e78c4338cee237e903566537318040d4e95dcf",
+     "commit": "4205d55418ead474be633c7cfea7f7303f205342"
+    }
+   ],
+   "vote_number": 188,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/188"
+  },
+  {
+   "id": "ep274",
+   "ep": 274,
+   "slug": "windmill-farm",
+   "title": "A wind farm in the storm",
+   "hook_title": "a wind farm on rolling hills with a power counter, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click to start. Tall white wind turbines spin on rolling hills as storm clouds pass and the light changes. A small counter shows power going up as the wind grows.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Opus and Astra show turbines; Neon's screen is dark",
+   "added": "2026-12-10T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "7m 15s",
+     "credits": "40.59",
+     "look": "Rows of turbines with red blade tips on green hills; FARM OUTPUT 2.1 to 101.0 MW",
+     "bytes": 16267,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "1963f7011d6f21a4abbf9dd498ee205c0c7f9f15b4b3ebec45764837596a46b0",
+     "commit": "4205d55418ead474be633c7cfea7f7303f205342"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "5m 15s",
+     "credits": "60.79",
+     "look": "'Gale Ridge': white turbines on green hills under dark swirling clouds, 12.3 to 15.7 MW",
+     "bytes": 12474,
+     "remote_assets": [],
+     "sha256": "cc0c9409b55032d7cb155ca27e95fb97c971f559922854290604b06984a307f7",
+     "commit": "4205d55418ead474be633c7cfea7f7303f205342"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "7m 7s",
+     "credits": "67.85",
+     "look": "A dark, empty screen and a GRID OUTPUT box at 12.4 MW; no turbines",
+     "bytes": 34812,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "33f01cac69c64bdfecbd8449de8c196b2cbfa10abca70df9954a39688da882c7",
+     "commit": "4205d55418ead474be633c7cfea7f7303f205342"
+    }
+   ],
+   "vote_number": 189,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/189"
+  },
+  {
+   "id": "ep276",
+   "ep": 276,
+   "slug": "skating-pond",
+   "title": "Skaters on a frozen pond",
+   "hook_title": "skaters on a frozen pond at dusk with string lights and snow, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click to start. At dusk, small figures skate in loops on a frozen pond, leaving curved white trails in the ice, with string lights and falling snow.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Skaters, trails and string lights in all three; Astra paints a poster",
+   "added": "2026-12-10T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": null,
+     "credits": null,
+     "look": "3D pond ringed by colored string lights on posts, faint skate lines, a lit cabin",
+     "bytes": 31257,
+     "remote_assets": [],
+     "sha256": "94c8bb3176a0be79c2f2b1694e8388fa3d9fce5c08d12147c37f622d64492464",
+     "commit": "4205d55418ead474be633c7cfea7f7303f205342"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": null,
+     "credits": null,
+     "look": "Painted 'Pinefall Pond': skaters on thin white loops, pink mountains, a red cabin",
+     "bytes": 25748,
+     "remote_assets": [],
+     "sha256": "afc96e9f51172904fea05351f860f9e1fa52bfb96a1cef7019bb8562097b7f96",
+     "commit": "4205d55418ead474be633c7cfea7f7303f205342"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": null,
+     "credits": null,
+     "look": "Bright white trails tangled across the ice, warm bulb lights, a moon, a cabin",
+     "bytes": 59319,
+     "remote_assets": [],
+     "sha256": "02a8c65d72f4ab2f21f3193d86b933ceccd4d0c6f4b65aa59ba33a5abd6e8c84",
+     "commit": "4205d55418ead474be633c7cfea7f7303f205342"
+    }
+   ],
+   "vote_number": 190,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/190"
+  },
+  {
+   "id": "ep277",
+   "ep": 277,
+   "slug": "chain-reaction",
+   "title": "A marble chain reaction machine",
+   "hook_title": "a marble chain reaction machine: ramps, bells, levers, bulb, flag, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click to start. Marbles roll down ramps, ring bells, tip levers, light a bulb and finally raise a flag that says DONE. The camera follows the action.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Bells in all three; Astra's bulb glows, Neon tips dominoes",
+   "added": "2026-12-10T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": null,
+     "credits": null,
+     "look": "A marble on wood ramps on a pegboard, a gold bell, a stage bar on top",
+     "bytes": 44274,
+     "remote_assets": [],
+     "sha256": "80d703419f6d2ddc4b82871e8b16db6b9a59f1eeb643d537dff608674bfcd7e5",
+     "commit": "4205d55418ead474be633c7cfea7f7303f205342"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": null,
+     "credits": null,
+     "look": "'Chain Reaction' isometric rig: two bells, a lit bulb, an orange flag",
+     "bytes": 35593,
+     "remote_assets": [],
+     "sha256": "ed7fad56be41fc6d69094801b30269b5e8927d44a4b60e04f5e95a3d62ff8f4a",
+     "commit": "4205d55418ead474be633c7cfea7f7303f205342"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": null,
+     "credits": null,
+     "look": "Brass and wood posts, a bulb, white dominoes, a 'Bell-crank' stage",
+     "bytes": 80841,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"
+     ],
+     "sha256": "314dd2b8ef9073a0f4d67a61d83ee79df8ac0e5871023ea24aac72f3530028c6",
+     "commit": "4205d55418ead474be633c7cfea7f7303f205342"
+    }
+   ],
+   "vote_number": 191,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/191"
   }
  ]
 }

@@ -1,8 +1,98 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-10T00:00:00Z",
- "count": 181,
+ "count": 186,
  "episodes": [
+  {
+   "fastest_s": null,
+   "fastest_model": null,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/191",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep277",
+   "ep": 277,
+   "title": "A marble chain reaction machine",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep277.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep277",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": null,
+   "fastest_model": null,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/190",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep276",
+   "ep": 276,
+   "title": "Skaters on a frozen pond",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep276.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep276",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 315,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/189",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep274",
+   "ep": 274,
+   "title": "A wind farm in the storm",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep274.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep274",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": null,
+   "fastest_model": null,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/188",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep273",
+   "ep": 273,
+   "title": "Paper lanterns over the water",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep273.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep273",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 209,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/187",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep272",
+   "ep": 272,
+   "title": "A lighthouse in a storm",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep272.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep272",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": null,
    "fastest_model": null,
