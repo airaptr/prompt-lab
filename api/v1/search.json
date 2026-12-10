@@ -1,8 +1,44 @@
 {
  "schema": "prompt-lab-search/1.0",
- "generated": "2026-12-09T00:00:00Z",
- "count": 173,
+ "generated": "2026-12-10T00:00:00Z",
+ "count": 175,
  "episodes": [
+  {
+   "fastest_s": 306,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/180",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep258",
+   "ep": 258,
+   "title": "A neon street in the rain",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep258.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep258",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 177,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/179",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep257",
+   "ep": 257,
+   "title": "A carousel at night",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep257.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep257",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 106,
    "fastest_model": "gpt-6.2-astra",

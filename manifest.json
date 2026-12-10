@@ -9756,6 +9756,122 @@
    ],
    "vote_number": 178,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/178"
+  },
+  {
+   "id": "ep257",
+   "ep": 257,
+   "slug": "carousel-night",
+   "title": "A carousel at night",
+   "hook_title": "a lit carousel turning at night on wet ground, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click or a file to start, and keep the picture moving the whole time. A brightly lit carousel turns with painted horses rising and falling, lights twinkling and reflections on wet ground around it.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Gold in the rain, a painted poster, a lamplit plaza",
+   "added": "2026-12-10T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "3m 3s",
+     "credits": "65.97",
+     "look": "Glowing gold carousel in falling rain, mirrored in the dark ground below",
+     "bytes": 19194,
+     "remote_assets": [
+      "https://unpkg.com/three@0.160.0/build/three.module.js",
+      "https://unpkg.com/three@0.160.0/examples/jsm/"
+     ],
+     "sha256": "4c33c59b64a0cebd0c1ce23e8f64c75f4e35c6851e90998b42e08dbd1f7703cb",
+     "commit": "db025830b9d570792ebbc33f7499be5de41e3843"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "2m 57s",
+     "credits": "64.41",
+     "look": "'Carrousel de Minuit': painted horses, a red-and-cream striped roof, a rippled reflection",
+     "bytes": 13871,
+     "remote_assets": [],
+     "sha256": "9f2aa3f9b6c0608b114c52daf23a6bf28e8819c5ed67918ed5433f1adbe1b469",
+     "commit": "db025830b9d570792ebbc33f7499be5de41e3843"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "6m 41s",
+     "credits": "80.61",
+     "look": "Dark red carousel on a wet brick plaza with street lamps, a bench and trees",
+     "bytes": 54456,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "15c97d03b974c3ff424c7b8154b1f36184cdb6f8aa7b0094aba387c1d6309314",
+     "commit": "db025830b9d570792ebbc33f7499be5de41e3843"
+    }
+   ],
+   "vote_number": 179,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/179"
+  },
+  {
+   "id": "ep258",
+   "ep": 258,
+   "slug": "neon-city-rain",
+   "title": "A neon street in the rain",
+   "hook_title": "a rainy neon street at night with a lone umbrella, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click to start. A street at night with neon signs reflected in puddles, rain falling, and a lone umbrella walking past. The camera slowly pushes forward.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Three rainy neon streets, each with an umbrella walker",
+   "added": "2026-12-10T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": "1h 19m 58s",
+     "credits": "1654.04",
+     "look": "GAME, NOODLE and PHO signs mirrored in the wet street, a red umbrella",
+     "bytes": 101140,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net",
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js"
+     ],
+     "sha256": "4e42fbfb36a2084f688d143cff1133c05bc637e36f57b6fe5ee0e89c4875f581",
+     "commit": "db025830b9d570792ebbc33f7499be5de41e3843"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": "43m 25s",
+     "credits": "559.34",
+     "look": "Illustrated alley: pink Tsubame and cyan HOTEL signs, a red umbrella",
+     "bytes": 72973,
+     "remote_assets": [],
+     "sha256": "60efcff80a3614b4d0f74eb5fb634b4641e4a8ded3722d599d2647ba5685b1a8",
+     "commit": "db025830b9d570792ebbc33f7499be5de41e3843"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": "5m 6s",
+     "credits": "65.34",
+     "look": "HOTEL and CYBER signs, lamp light cones, a dark umbrella on the crosswalk",
+     "bytes": 43880,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js"
+     ],
+     "sha256": "de7fe84b0383f370836fdc529b5cea0b4f0bb422aade0cd4cb8c9a4216000343",
+     "commit": "db025830b9d570792ebbc33f7499be5de41e3843"
+    }
+   ],
+   "vote_number": 180,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/180"
   }
  ]
 }
