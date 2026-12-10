@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-10T00:00:00Z",
- "count": 187,
+ "count": 188,
  "episodes": [
+  {
+   "fastest_s": 157,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/193",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep279",
+   "ep": 279,
+   "title": "A hummingbird in slow motion",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep279.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep279",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 165,
    "fastest_model": "gpt-6.2-astra",

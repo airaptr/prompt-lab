@@ -1,0 +1,77 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep279",
+ "ep": 279,
+ "slug": "hummingbird",
+ "title": "A hummingbird in slow motion",
+ "hook_title": "a hummingbird at a red flower, slowed down to see each wing beat, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click to start. A hummingbird hovers in front of a red flower, wings a blur, darts away and back. Slow motion shows each wing beat, then real speed again.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Astra and Neon slow the wing beats; Opus shows no bird",
+ "added": "2026-12-10T00:00:00Z",
+ "vote_number": 193,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/193",
+ "seq": 188,
+ "link": "https://airaptr.github.io/prompt-lab/#ep279",
+ "prev": "ep278",
+ "next": null,
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep279.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep279.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "5m 50s",
+   "credits": "110.94",
+   "look": "A soft green blur with a 'REAL SPEED 1×' label; no bird or flower shows",
+   "bytes": 24930,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+   ],
+   "sha8": "a8d5b2469fbf",
+   "sha256": "a8d5b2469fbf638506b20d193cebe1a61fa70a3811403e376a101b726fc77dd0",
+   "path": "versions/ep279/claude-opus-5.5/a8d5b2469fbf.html",
+   "commit": "64df08ce39e4aab38d5a449e0b0f207d44fc2734",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/64df08ce39e4aab38d5a449e0b0f207d44fc2734/versions/ep279/claude-opus-5.5/a8d5b2469fbf.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep279/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "2m 37s",
+   "credits": "45.39",
+   "look": "'Hover study' plate: a bird at red blooms, label goes Real time, Slow motion, Real time",
+   "bytes": 13623,
+   "remote_assets": [],
+   "sha8": "23a35f0e43f4",
+   "sha256": "23a35f0e43f45da6666b6d0d6f5ebeb197f96a8bfce18667881fe6220508b10e",
+   "path": "versions/ep279/gpt-6.2-astra/23a35f0e43f4.html",
+   "commit": "64df08ce39e4aab38d5a449e0b0f207d44fc2734",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/64df08ce39e4aab38d5a449e0b0f207d44fc2734/versions/ep279/gpt-6.2-astra/23a35f0e43f4.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep279/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "5m 50s",
+   "credits": "72.49",
+   "look": "3D green bird darts from a big red flower and back, then 0.06× slow motion",
+   "bytes": 48384,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"
+   ],
+   "sha8": "62d340c16f5e",
+   "sha256": "62d340c16f5ef0f7d3d4f49e5fdb0899f805055261035d37a812b91873ba2bd7",
+   "path": "versions/ep279/gemini-4-neon/62d340c16f5e.html",
+   "commit": "64df08ce39e4aab38d5a449e0b0f207d44fc2734",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/64df08ce39e4aab38d5a449e0b0f207d44fc2734/versions/ep279/gemini-4-neon/62d340c16f5e.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep279/gemini-4-neon"
+  }
+ ]
+}
