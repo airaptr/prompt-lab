@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-10T00:00:00Z",
- "count": 180,
+ "count": 181,
  "episodes": [
+  {
+   "fastest_s": null,
+   "fastest_model": null,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/186",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep271",
+   "ep": 271,
+   "title": "A city subway map",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep271.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep271",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 282,
    "fastest_model": "gpt-6.2-astra",
