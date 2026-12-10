@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-10T00:00:00Z",
- "count": 176,
+ "count": 177,
  "episodes": [
+  {
+   "fastest_s": 120,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/182",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep260",
+   "ep": 260,
+   "title": "A penguin huddle in a blizzard",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep260.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep260",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": null,
    "fastest_model": null,
