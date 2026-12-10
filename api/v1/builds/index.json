@@ -1,7 +1,7 @@
 {
  "schema": "prompt-lab-builds/1.0",
  "generated": "2026-12-10T00:00:00Z",
- "count": 525,
+ "count": 528,
  "served_from": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/<commit>/ (raw only, never Pages; text/plain, so fetch, check sha256, inject)",
  "builds": [
   {
@@ -3678,6 +3678,27 @@
    "sha256": "de7fe84b0383f370836fdc529b5cea0b4f0bb422aade0cd4cb8c9a4216000343",
    "bytes": 43880,
    "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/db025830b9d570792ebbc33f7499be5de41e3843/versions/ep258/gemini-4-neon/de7fe84b0383.html"
+  },
+  {
+   "episode": "ep259",
+   "model": "claude-opus-5.5",
+   "sha256": "e1cbdba776231e54ecf4c3e25fd34f28a3089f7b81255586673c656842336136",
+   "bytes": 54631,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/049b20ed5f307991616b80caf571f296f08b6315/versions/ep259/claude-opus-5.5/e1cbdba77623.html"
+  },
+  {
+   "episode": "ep259",
+   "model": "gpt-6.2-astra",
+   "sha256": "fae24d98270d1d74f29f184e1b69ded95d50d38235eb74d6b371946859e2301b",
+   "bytes": 39041,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/049b20ed5f307991616b80caf571f296f08b6315/versions/ep259/gpt-6.2-astra/fae24d98270d.html"
+  },
+  {
+   "episode": "ep259",
+   "model": "gemini-4-neon",
+   "sha256": "23afd60d6f814d547051d6d467b8f38d56247368c283d9050511c9480c78b5f1",
+   "bytes": 76771,
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/049b20ed5f307991616b80caf571f296f08b6315/versions/ep259/gemini-4-neon/23afd60d6f81.html"
   }
  ]
 }

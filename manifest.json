@@ -9872,6 +9872,61 @@
    ],
    "vote_number": 180,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/180"
+  },
+  {
+   "id": "ep259",
+   "ep": 259,
+   "slug": "sailing-regatta",
+   "title": "A sailboat race round a buoy",
+   "hook_title": "a sailboat regatta round a buoy, three AIs",
+   "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click to start. A fleet of sailboats races around a buoy, sails filling and tilting with the wind, with spray at the bows and a sunny sea.",
+   "credit": "Prompt by Prompt Lab",
+   "author": "Prompt Lab",
+   "source_url": "https://airaptr.github.io/prompt-lab/",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+   "video_id": "",
+   "guide": null,
+   "verdict": "Aerial fleet, race desk, buoy up close",
+   "added": "2026-12-10T00:00:00Z",
+   "builds": [
+    {
+     "model": "claude-opus-5.5",
+     "name": "Claude Opus 5.5",
+     "time": null,
+     "credits": null,
+     "look": "Eight yachts on a hazy sea with live standings; a chase cam by an orange buoy",
+     "bytes": 54631,
+     "remote_assets": [],
+     "sha256": "e1cbdba776231e54ecf4c3e25fd34f28a3089f7b81255586673c656842336136",
+     "commit": "049b20ed5f307991616b80caf571f296f08b6315"
+    },
+    {
+     "model": "gpt-6.2-astra",
+     "name": "GPT 6.2 Astra",
+     "time": null,
+     "credits": null,
+     "look": "A 'Regatta' race desk: six boats on a ring of wakes round an orange buoy",
+     "bytes": 39041,
+     "remote_assets": [],
+     "sha256": "fae24d98270d1d74f29f184e1b69ded95d50d38235eb74d6b371946859e2301b",
+     "commit": "049b20ed5f307991616b80caf571f296f08b6315"
+    },
+    {
+     "model": "gemini-4-neon",
+     "name": "Gemini 4 Neon",
+     "time": null,
+     "credits": null,
+     "look": "Close-up boats by a red-and-white buoy, choppy blue sea, gulls and hills",
+     "bytes": 76771,
+     "remote_assets": [
+      "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+     ],
+     "sha256": "23afd60d6f814d547051d6d467b8f38d56247368c283d9050511c9480c78b5f1",
+     "commit": "049b20ed5f307991616b80caf571f296f08b6315"
+    }
+   ],
+   "vote_number": 181,
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/181"
   }
  ]
 }
