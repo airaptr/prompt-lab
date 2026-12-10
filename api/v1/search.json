@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-10T00:00:00Z",
- "count": 186,
+ "count": 187,
  "episodes": [
+  {
+   "fastest_s": 165,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/192",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep278",
+   "ep": 278,
+   "title": "A two-stage rocket climb",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep278.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep278",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": null,
    "fastest_model": null,
