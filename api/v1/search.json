@@ -1,24 +1,42 @@
 {
  "schema": "prompt-lab-search/1.0",
  "generated": "2026-12-10T00:00:00Z",
- "count": 188,
+ "count": 189,
  "episodes": [
   {
-   "fastest_s": 157,
+   "fastest_s": 387,
    "fastest_model": "gpt-6.2-astra",
-   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/193",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/195",
    "added": "2026-12-10T00:00:00Z",
-   "id": "ep279",
-   "ep": 279,
-   "title": "A hummingbird in slow motion",
+   "id": "ep281",
+   "ep": 281,
+   "title": "A pinball table that plays itself",
    "author": "Prompt Lab",
    "models": [
     "claude-opus-5.5",
     "gpt-6.2-astra",
     "gemini-4-neon"
    ],
-   "doc": "api/v1/episodes/ep279.json",
-   "link": "https://airaptr.github.io/prompt-lab/#ep279",
+   "doc": "api/v1/episodes/ep281.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep281",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
+  {
+   "fastest_s": 302,
+   "fastest_model": "gpt-6.2-astra",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/194",
+   "added": "2026-12-10T00:00:00Z",
+   "id": "ep280",
+   "ep": 280,
+   "title": "A sand mandala, built and swept",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep280.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep280",
    "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
   },
   {
