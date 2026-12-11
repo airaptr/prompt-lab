@@ -1,8 +1,26 @@
 {
  "schema": "prompt-lab-search/1.0",
- "generated": "2026-12-10T00:00:00Z",
- "count": 191,
+ "generated": "2026-12-11T00:00:00Z",
+ "count": 192,
  "episodes": [
+  {
+   "fastest_s": 397,
+   "fastest_model": "gemini-4-neon",
+   "vote_url": "https://github.com/airaptr/prompt-lab/discussions/198",
+   "added": "2026-12-11T00:00:00Z",
+   "id": "ep285",
+   "ep": 285,
+   "title": "Waves on a black sand beach",
+   "author": "Prompt Lab",
+   "models": [
+    "claude-opus-5.5",
+    "gpt-6.2-astra",
+    "gemini-4-neon"
+   ],
+   "doc": "api/v1/episodes/ep285.json",
+   "link": "https://airaptr.github.io/prompt-lab/#ep285",
+   "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts"
+  },
   {
    "fastest_s": 315,
    "fastest_model": "gpt-6.2-astra",

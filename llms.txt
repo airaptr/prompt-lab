@@ -9,7 +9,7 @@ fetch it, check its sha256, then open or inject it (iframe srcdoc/blob), never i
 
 ## Start here
 - https://airaptr.github.io/prompt-lab/api/v1/index.json: where to start, counts and every endpoint.
-- https://airaptr.github.io/prompt-lab/api/v1/search.json: one line per prompt (191), newest first. Find the right one here.
+- https://airaptr.github.io/prompt-lab/api/v1/search.json: one line per prompt (192), newest first. Find the right one here.
 - https://airaptr.github.io/prompt-lab/api/v1/episodes/<id>.json: everything about one prompt: text, credit, source post, the Short, the step-by-step guide, prev/next, and its builds (model, time, credits, sha256, raw url).
 - https://airaptr.github.io/prompt-lab/api/v1/builds/index.json: every build file with sha256 and its commit-pinned raw URL.
 - https://airaptr.github.io/prompt-lab/api/v1/stats.json: per prompt: upvotes (thumbs-up on its GitHub Discussion, vote_url) and YouTube views, harvested hourly.
@@ -24,6 +24,7 @@ fetch it, check its sha256, then open or inject it (iframe srcdoc/blob), never i
 
 ## Prompts
 
+- ep285: Waves on a black sand beach (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep285.json
 - ep283: A pendulum wave (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep283.json
 - ep282: A kite festival on a hill (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep282.json
 - ep281: A pinball table that plays itself (claude-opus-5.5, gpt-6.2-astra, gemini-4-neon): https://airaptr.github.io/prompt-lab/api/v1/episodes/ep281.json

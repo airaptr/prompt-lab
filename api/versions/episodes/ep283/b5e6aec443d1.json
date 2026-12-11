@@ -1,0 +1,76 @@
+{
+ "schema": "prompt-lab-episode/1.0",
+ "id": "ep283",
+ "ep": 283,
+ "slug": "pendulum-wave",
+ "title": "A pendulum wave",
+ "hook_title": "a pendulum wave that falls in and out of step, three AIs",
+ "prompt": "Build ONE self-contained index.html (inline CSS and JS; three.js from a CDN is allowed). It must play by itself with no input, look finished within 2 seconds of loading, and run smoothly on a laptop. Never wait for a click to start. A row of pendulums of slightly different lengths swing together, falling in and out of step into snakes, waves and chaos, then line up again.",
+ "credit": "Prompt by Prompt Lab",
+ "author": "Prompt Lab",
+ "source_url": "https://airaptr.github.io/prompt-lab/",
+ "short_url": "https://www.youtube.com/@ai_raptr_prompt_lab/shorts",
+ "video_id": "",
+ "guide": null,
+ "verdict": "Three rows of pendulums drift from wave to tangle",
+ "added": "2026-12-10T00:00:00Z",
+ "vote_number": 197,
+ "vote_url": "https://github.com/airaptr/prompt-lab/discussions/197",
+ "seq": 191,
+ "link": "https://airaptr.github.io/prompt-lab/#ep283",
+ "prev": "ep282",
+ "next": "ep285",
+ "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep283.html",
+ "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep283.md",
+ "builds": [
+  {
+   "model": "claude-opus-5.5",
+   "name": "Claude Opus 5.5",
+   "time": "5m 32s",
+   "credits": "41.03",
+   "look": "Glowing pink-to-teal balls on a dark frame, stage names like SNAKES and CHAOS",
+   "bytes": 12344,
+   "remote_assets": [
+    "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+   ],
+   "sha8": "8212bf9b3b44",
+   "sha256": "8212bf9b3b4414a9f9bf6be885e4402855a0f3e7a433761d30e0e377073deb76",
+   "path": "versions/ep283/claude-opus-5.5/8212bf9b3b44.html",
+   "commit": "a8b48bb41f1fb459f73c529fe5a567682c430c3f",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/a8b48bb41f1fb459f73c529fe5a567682c430c3f/versions/ep283/claude-opus-5.5/8212bf9b3b44.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep283/claude-opus-5.5"
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "name": "GPT 6.2 Astra",
+   "time": "5m 15s",
+   "credits": "59.69",
+   "look": "15 glass balls on a slanted bar in teal underwater light",
+   "bytes": 12220,
+   "remote_assets": [],
+   "sha8": "349a5bd5feda",
+   "sha256": "349a5bd5fedabcbcc846fefa439f6f1527f1aa70579dab5a831c939bc045e3e2",
+   "path": "versions/ep283/gpt-6.2-astra/349a5bd5feda.html",
+   "commit": "a8b48bb41f1fb459f73c529fe5a567682c430c3f",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/a8b48bb41f1fb459f73c529fe5a567682c430c3f/versions/ep283/gpt-6.2-astra/349a5bd5feda.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep283/gpt-6.2-astra"
+  },
+  {
+   "model": "gemini-4-neon",
+   "name": "Gemini 4 Neon",
+   "time": "7m 6s",
+   "credits": "177.1",
+   "look": "Pastel balls with brass caps on an A-frame, with swing trails",
+   "bytes": 41730,
+   "remote_assets": [
+    "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+   ],
+   "sha8": "c0f17fb4a9ed",
+   "sha256": "c0f17fb4a9ed003c9f721a332c7fc206f6782bf150bb407a07a3cdfb2c1444dc",
+   "path": "versions/ep283/gemini-4-neon/c0f17fb4a9ed.html",
+   "commit": "a8b48bb41f1fb459f73c529fe5a567682c430c3f",
+   "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/a8b48bb41f1fb459f73c529fe5a567682c430c3f/versions/ep283/gemini-4-neon/c0f17fb4a9ed.html",
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep283/gemini-4-neon"
+  }
+ ]
+}
