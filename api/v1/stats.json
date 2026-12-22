@@ -1,6 +1,6 @@
 {
  "schema": "prompt-lab-stats/1.0",
- "generated": "2026-12-22T03:54:05Z",
+ "generated": "2026-12-22T11:29:41Z",
  "episodes": {
   "ep17": {
    "upvotes": 0,
@@ -259,7 +259,7 @@
   },
   "ep85": {
    "upvotes": 0,
-   "views": 7,
+   "views": 8,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/46"
   },
   "ep88": {
