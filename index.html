@@ -160,7 +160,8 @@ html,body{height:100%;background:var(--bg);color:var(--ink);font:15px/1.35 -appl
   function openTalk() {
     $('comments').classList.add('open'); ev('comments');
     $('ctitle').textContent = `EP ${ep.ep} · comments`;
-    $('pick').innerHTML = `Pick the winner: react on <a href="${esc(ep.vote_url)}" target="_blank" rel="noopener">this prompt's post</a> with 🚀 for Claude Opus 5.5, 🎉 for GPT 6.2 Astra or ❤️ for Gemini 4 Neon. 👍 upvotes the prompt.`;
+    const fam = (re, first) => esc((ep.builds.find(b => re.test(b.model)) || { name: first }).name);   // the versions this episode raced
+    $('pick').innerHTML = `Pick the winner: react on <a href="${esc(ep.vote_url)}" target="_blank" rel="noopener">this prompt's post</a> with 🚀 for ${fam(/^claude-opus-/, 'Claude Opus')}, 🎉 for ${fam(/^gpt-.*-astra$/, 'GPT Astra')} or ❤️ for ${fam(/^gemini-.*-neon$/, 'Gemini Neon')}. 👍 upvotes the prompt.`;
     const g = $('giscus'); g.innerHTML = '';
     if (!ep.vote_number) return;
     const sc = document.createElement('script'); sc.src = 'https://giscus.app/client.js'; sc.async = true; sc.crossOrigin = 'anonymous';

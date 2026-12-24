@@ -62,11 +62,15 @@ def write_guides(r, m, pages):
     note = m.get("prompt_note", "")
     full = r["prompt"] + ("\n\n" + note if note else "")
     q = "'" + full.replace("'", "'\"'\"'") + "'"
-    cmd = lambda model: f"copilot --model {model} --allow-all-tools --no-ask-user -p {q}"
+    flags = lambda b: "".join(f" --{k} {b[k]}" for k in ("context", "effort") if b.get(k))   # the settings the build really ran with
+    cmd = lambda b: f"copilot --model {b['model']}{flags(b)} --allow-all-tools --no-ask-user -p {q}"
+    even = "Every AI ran with long context and its own highest effort level." if any(flags(b) for b in r["builds"]) else ""
+    where = ("where MODEL is " + ", ".join(b["model"] for b in r["builds"]) if not even else
+             "where MODEL is one of: " + "; ".join(b["model"] + flags(b) for b in r["builds"]))
     play = f"{pages}/#{r['id']}"
     cards = "".join(
         f'<div class="card"><div><b>{E(b["name"])}</b><small>Paste in an empty folder&rsquo;s terminal</small></div>'
-        f'<button class="btn" data-copy="{E(cmd(b["model"]))}" data-ok="Command for {E(b["name"])} copied">Copy the command</button></div>'
+        f'<button class="btn" data-copy="{E(cmd(b))}" data-ok="Command for {E(b["name"])} copied">Copy the command</button></div>'
         for b in r["builds"])
     rows = "".join(f"<tr><td>{E(b['name'])}</td><td>{E(b.get('time') or '?')}</td><td>{E(str(b.get('credits') or '?'))}</td><td>{E(b.get('look') or '')}</td></tr>"
                    for b in r["builds"])
@@ -112,8 +116,8 @@ def write_guides(r, m, pages):
 <h2>3. Run it on each AI</h2>
 <p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it. Short on time? Run only {E(fast['name'])}.</p>
 <div class="cards">{cards}</div>
-<div class="print-only"><p class="lead">In each folder, type: <b>copilot --model MODEL --allow-all-tools --no-ask-user -p</b> followed by the prompt in quotes, where MODEL is {E(", ".join(b["model"] for b in r["builds"]))}.</p></div>
-<p class="lead" style="margin-top:10px">We add one short note to the end of the prompt, the same for every AI: &ldquo;{E(note)}&rdquo;</p>
+<div class="print-only"><p class="lead">In each folder, type: <b>copilot --model MODEL --allow-all-tools --no-ask-user -p</b> followed by the prompt in quotes, {E(where)}.</p></div>
+<p class="lead" style="margin-top:10px">We add one short note to the end of the prompt, the same for every AI: &ldquo;{E(note)}&rdquo;{" " + even if even else ""}</p>
 <h2>4. Open the result</h2>
 <p class="lead">Double-click <b>index.html</b> in each folder, then put them side by side.</p>
 <h2>Secret mission</h2>
@@ -143,8 +147,9 @@ document.addEventListener('click', async function (e) {{
           "## 1. The prompt (copy word for word)", "", "```", r["prompt"], "```", "",
           "## 2. Install GitHub Copilot CLI", "", "Install from https://github.com/github/copilot-cli, run `copilot` once and sign in.", "",
           "## 3. Run it on each model, one shot each (one empty folder per model)", "", "```"]
-    md += [cmd(b["model"]) + "\n" for b in r["builds"]]
-    md += ["```", "", "## 4. Open index.html in each folder", "", "## What we got (one run each)", "",
+    md += [cmd(b) + "\n" for b in r["builds"]]
+    md += ["```", ""] + ([even, ""] if even else [])
+    md += [ "## 4. Open index.html in each folder", "", "## What we got (one run each)", "",
            "| Model | Time | AI credits | What it made |", "|---|---|---|---|"]
     md += [f"| {b['name']} | {b.get('time') or '?'} | {b.get('credits') or '?'} | {b.get('look') or ''} |" for b in r["builds"]]
     gd = os.path.join(ROOT, "guide"); os.makedirs(gd, exist_ok=True)
@@ -192,6 +197,11 @@ def main():
                 "models": [b["model"] for b in r["builds"]], "doc": f"api/v1/episodes/{r['id']}.json",
                 "link": r["link"], "short_url": r.get("short_url")}
 
+    # each episode's votes belong to the models it raced (harvest_stats.py); name them only while every episode raced the same three
+    import sys; sys.dont_write_bytecode = True   # the hourly job commits everything here
+    from harvest_stats import FIRST, picks_of
+    picks_say = ("rocket = Claude Opus 5.5, party = GPT 6.2 Astra, heart = Gemini 4 Neon" if all(picks_of(r) in (FIRST, {}) for r in recs) else
+                 "rocket = its Claude Opus, party = its GPT Astra, heart = its Gemini Neon; each prompt's votes count for the versions it raced")
     builds = sum(len(r["builds"]) for r in recs)
     first = recs[0]["id"] if recs else None; last = recs[-1]["id"] if recs else None
     summ = {"episodes": len(recs), "builds": builds, "models": len(m["models"])}
@@ -297,7 +307,7 @@ def main():
             f"- {pages}/api/v1/builds/index.json: every build file with sha256 and its commit-pinned raw URL.",
             f"- {pages}/api/v1/stats.json: per prompt: upvotes (thumbs-up on its GitHub Discussion, vote_url) and YouTube views, harvested hourly.",
             f"- {pages}/api/v1/episodes.atom: Atom feed of every episode, newest first (subscribe for new prompts).",
-            f"- {pages}/api/v1/leaderboard.json: fans' pick per prompt (react on its discussion: rocket = Claude Opus 5.5, party = GPT 6.2 Astra, heart = Gemini 4 Neon) and overall human wins per model.",
+            f"- {pages}/api/v1/leaderboard.json: fans' pick per prompt (react on its discussion: {picks_say}) and overall human wins per model.",
             f"- {pages}/api/v1/suggestions.json: prompts people suggested (GitHub Discussions, Ideas category), most upvoted first.",
             "- Community versions: people submit their own build by pull request to the data repo (community/<id>/<handle>/index.html). Only merged (maintainer-approved) ones appear, as extra builds named 'Community · @handle'.",
             f"- {pages}/guide/<id>.html (people) and {pages}/guide/<id>.md (AIs): step-by-step guide to run one prompt yourself on each model.",

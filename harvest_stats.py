@@ -23,7 +23,15 @@ def views(vid):
         return None
 
 
-PICK = {"ROCKET": "claude-opus-5.5", "HOORAY": "gpt-6.2-astra", "HEART": "gemini-4-neon"}   # winner vote
+FIRST = {"ROCKET": "claude-opus-5.5", "HOORAY": "gpt-6.2-astra", "HEART": "gemini-4-neon"}   # the three models of every episode up to EP 285
+FAMILY = {"ROCKET": r"claude-opus-[\d.]+", "HOORAY": r"gpt-[\d.]+-astra", "HEART": r"gemini-[\d.]+-neon"}
+
+
+def picks_of(e):
+    """Winner vote: reaction -> the model of that family which THIS episode raced, so votes never move to another version."""
+    ids = [b["model"] for b in e["builds"]]
+    got = {r: next((m for m in ids if re.fullmatch(f, m)), None) for r, f in FAMILY.items()}
+    return {r: m for r, m in got.items() if m}
 
 
 def suggestions():
@@ -58,13 +66,14 @@ def main():
     old = json.load(open(sp)) if os.path.exists(sp) else {}
     nums = [e["vote_number"] for e in m["episodes"] if e.get("vote_number")]
     up, picks, sugg = {}, {}, None
+    raced = {e.get("vote_number"): picks_of(e) for e in m["episodes"]}
     if nums and os.environ.get("GITHUB_TOKEN"):
         body = " ".join(f'd{n}:discussion(number:{n}){{reactionGroups{{content reactors{{totalCount}}}}}}' for n in nums)
         repo = gql('{repository(owner:"airaptr",name:"prompt-lab"){' + body + '}}')["data"]["repository"]
         for n in nums:
             g = {x["content"]: x["reactors"]["totalCount"] for x in ((repo.get(f"d{n}") or {}).get("reactionGroups") or [])}
             up[n] = g.get("THUMBS_UP", 0)
-            picks[n] = {model: g.get(r, 0) for r, model in PICK.items()}
+            picks[n] = {model: g.get(r, 0) for r, model in raced[n].items()}
         sugg = suggestions()
     eps = {}
     for e in m["episodes"]:
@@ -78,17 +87,20 @@ def main():
     os.makedirs(os.path.dirname(sp), exist_ok=True)
     with open(sp, "w") as f: json.dump(new, f, indent=1); f.write("\n")
     if picks:
-        per, total = {}, {mdl: 0 for mdl in PICK.values()}
+        per, total = {}, {mdl: 0 for e in m["episodes"] for mdl in picks_of(e).values()}
+        mixed = any(picks_of(e) != FIRST for e in m["episodes"])
         for e in m["episodes"]:
             p = picks.get(e.get("vote_number"))
             if not p: continue
             win = max(p, key=p.get) if any(p.values()) else None
             per[e["id"]] = {"votes": p, "winner": win}
+            if picks_of(e) != FIRST: per[e["id"]]["reactions"] = picks_of(e)
             if win: total[win] += 1
         write_stable(os.path.join(ROOT, "api", "v1", "leaderboard.json"), {
             "schema": "prompt-lab-leaderboard/1.0", "generated": NOW,
-            "how": "React on an episode's discussion: rocket = Claude Opus 5.5, party = GPT 6.2 Astra, heart = Gemini 4 Neon.",
-            "reactions": PICK, "human_wins": total, "episodes": per})
+            "how": "React on an episode's discussion: rocket = Claude Opus 5.5, party = GPT 6.2 Astra, heart = Gemini 4 Neon."
+                   + (" An episode with its own 'reactions' raced newer versions: its votes count for those." if mixed else ""),
+            "reactions": FIRST, "human_wins": total, "episodes": per})
     if sugg is not None:
         write_stable(os.path.join(ROOT, "api", "v1", "suggestions.json"), {
             "schema": "prompt-lab-suggestions/1.0", "generated": NOW, "count": len(sugg),
