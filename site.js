@@ -27,18 +27,23 @@
   }
 
   // ------------------------------------------------------------ one lane: it can run one build
-  function Lane(el, build, lab, open) {
+  // touched(how): 'name' = its name, 'open' = its picture while nothing runs in it, 'in' = its running build
+  function Lane(el, build, lab, touched) {
     const box = $('.box', el), over = $('.over', box), tag = $('.tag span', box), say = $('.say', box), who = $('.who', el);
-    let frame = null, run = 0, timer = 0, gone = () => {}, sizing = 0;
+    let frame = null, run = 0, timer = 0, gone = () => {}, sizing = 0, fetching = null;
 
     function state(name, text) {
       box.dataset.state = name; say.textContent = text || '';
-      tag.textContent = name === 'live' ? (mouse.matches ? 'Play with it' : 'Play it full screen')
-        : name === 'failed' ? 'Try again'
+      const row = el.parentNode.classList.contains('row-live') && build.bytes <= BIG;   // in a row that plays by itself a click enlarges
+      tag.parentNode.classList.toggle('bare', row);
+      tag.textContent = name === 'failed' ? 'Try again'
+        : row ? 'Enlarge and try it'
+        : name === 'live' ? (mouse.matches ? 'Play with it' : 'Open full screen')
         : name === 'loading' ? 'Loading' + (build.bytes > 1e6 ? ' ' + size(build.bytes) : '') + '\u2026'
         : 'Play' + (build.bytes > BIG ? ' (' + size(build.bytes) + ')' : '');
       over.setAttribute('aria-label', build.name + ', ' + build.title + ': ' + tag.textContent);
     }
+    const word = () => { if (box.dataset.state !== 'failed') state(box.dataset.state); };
     // Builds are drawn at a comfortable size and scaled into the lane, so a narrow lane still shows the whole scene.
     function fit() {
       const w = box.clientWidth, h = box.clientHeight;
@@ -47,12 +52,14 @@
       frame.style.width = Math.ceil(w / k) + 'px'; frame.style.height = Math.ceil(h / k) + 'px';
       frame.style.transform = 'scale(' + k + ')';
     }
-    new ResizeObserver(() => { clearTimeout(sizing); sizing = setTimeout(fit, 120); }).observe(box);
+    new ResizeObserver(() => { if (!sizing) sizing = setTimeout(() => { sizing = 0; fit(); }, 110); }).observe(box);
 
     function letGo() {
       if (!el.classList.contains('mine')) return;
+      const had = frame && document.activeElement === frame;
       el.classList.remove('mine');
-      if (frame) { frame.inert = true; over.focus({ preventScroll: true }); }
+      if (frame) frame.inert = true;
+      if (had) over.focus({ preventScroll: true });
     }
     function take() {   // hand mouse and keyboard to the build; Escape or "Let go" gives them back
       if (!frame) return;
@@ -60,23 +67,25 @@
     }
     function stop() {
       run++; clearTimeout(timer); gone(); letGo();
+      if (fetching) { fetching.abort(); fetching = null; }
       if (frame) { frame.remove(); frame = null; }
       state('still');
     }
-    // Resolves when the build shows (or fails), so several can start one after another.
-    async function start() {
-      stop(); const me = run;
+    // Resolves when the build shows (or fails), so several can start one after another. calmly: ms to leave a lane that is still opening.
+    async function start(calmly) {
+      stop(); const me = run, { signal } = fetching = new AbortController();
       state('loading');
       let url;
       try {
-        // GitHub's file host drops a request now and then: ask once more before giving up. The lane needs its 0.4 s to open anyway.
-        const file = lab.buildUrl(build).catch(() => wait(1200).then(() => lab.buildUrl(build)));
-        [url] = await Promise.all([file, wait(calm ? 0 : 460)]);
+        // GitHub's file host drops a request now and then: ask once more before giving up.
+        const file = lab.buildUrl(build, { signal }).catch(e => { if (signal.aborted) throw e; return wait(1200).then(() => lab.buildUrl(build, { signal })); });
+        [url] = await Promise.all([file, wait(calmly || 0)]);
       } catch (_) {
         if (me === run) state('failed', navigator.onLine === false ? 'You are offline.' : 'This build did not arrive.');
         return;
       }
       if (me !== run) return;
+      fetching = null;
       // A new iframe for every run: changing one iframe's address would add steps to the Back button.
       const f = frame = document.createElement('iframe');
       f.title = build.name + '\u2019s build of \u201c' + build.title + '\u201d';
@@ -98,21 +107,19 @@
       const s = box.dataset.state;
       if (s === 'live' && !mouse.matches) return;   // a finger needs room: follow the link to the full-screen player
       e.preventDefault();
-      if (s === 'live') take();
-      else if (s !== 'loading') { if (el.classList.contains('open')) start(); else open(true); }
+      if (s !== 'loading' || el.parentNode.classList.contains('row-live')) touched(s === 'live' ? 'in' : 'open');
     });
-    who.addEventListener('click', () => { if (el.classList.contains('open')) open(false); else open(true); });
-    el.addEventListener('click', e => { if (el.classList.contains('shut') && !e.target.closest('.who,.over')) open(true); });
-    $('.again', el).addEventListener('click', start);
+    who.addEventListener('click', () => touched('name'));
+    el.addEventListener('click', e => { if (el.classList.contains('shut') && !e.target.closest('.who,.over')) touched('open'); });
+    $('.again', el).addEventListener('click', () => touched('again'));
     $('.free', el).addEventListener('click', letGo);
     state('still');
     return {
-      el, build, start, stop,
+      el, build, start, stop, take, letGo, word,
       get busy() { return !!frame || box.dataset.state === 'loading'; },
       show(on, shut) {   // open, or closed beside an open one, or simply one of equals
         el.classList.toggle('open', on); el.classList.toggle('shut', shut);
-        who.setAttribute('aria-pressed', String(on)); over.tabIndex = shut ? -1 : 0;
-        if (!on) stop();
+        who.setAttribute('aria-pressed', String(on)); over.tabIndex = shut ? -1 : 0; word();
       }
     };
   }
@@ -123,122 +130,125 @@
     const builds = JSON.parse($('script[type="application/json"]', el).textContent), row = $('.lanes', el);
     const mode = el.dataset.start, first = +el.dataset.first || 0, page = document.body.classList.contains('prompt-page');
     const lab = window.PromptLab.create({ base: el.dataset.up });
-    let film = $('.film', row), now = null, seen = false, loaded = document.readyState === 'complete', away = 0, turn = 0, byHand = false, reel = () => {};
-    const side = () => mode === 'all' && wide.matches && mouse.matches && strong && !calm && !saving;   // room and power to run a whole row at once
-    // touching a closed lane opens it; touching the name of the only open one shows the whole row again
-    const lanes = $$('.lane[data-i]', row).map((l, i) => Lane(l, builds[i], lab, hand => { if (hand || now === 'all') open(i, true); else if (side()) open('all'); }));
-    const gentle = b => moving && b.bytes <= BIG;
-
-    // k: a lane's number, 'film', 'all' side by side, or null = all the same width and nothing running
-    function open(k, hand) {
-      now = k; byHand = !!hand; turn++;
-      const one = typeof k === 'number';
-      lanes.forEach((l, i) => l.show(k === 'all' || k === i, one ? k !== i : k === 'film'));
-      if (film) {
-        film.classList.toggle('open', k === 'film'); film.classList.toggle('shut', k !== 'film');
-        $('.who', film).setAttribute('aria-pressed', String(k === 'film' || wide.matches));
+    let now = null, moved = 0, seen = false, loaded = document.readyState === 'complete', away = 0, turn = 0, byHand = false, tired = false, loops = null;
+    const side = () => wide.matches && mouse.matches && strong && !calm && !saving;   // room and power to run a whole row at once
+    const lanes = $$('.lane[data-i]', row).map((l, i) => Lane(l, builds[i], lab, how => {
+      if (how === 'in') { open(i, true); lanes[i].take(); }                       // it grows, keeps running, and is yours
+      else if (how === 'name' && now === i && rowful()) open('all');              // the name of the only open lane: the whole row again
+      else if (how === 'again' || (how === 'open' && now === 'all' && builds[i].bytes > BIG) || (how === 'name' && now === i)) {   // start (or restart) it where it is
+        if (how === 'name' && lanes[i].busy) return;
+        claim(); byHand = true; lanes[i].start();
       }
-      row.classList.toggle('some', one || k === 'film');
-      tell(); reel();
+      else open(i, true, how === 'open');   // "Play (27 MB)" was on the picture: a tap there means yes, a tap on the name does not
+    }));
+    const rowful = () => side() && (mode === 'all' || mode === 'wait');
+    const gentle = b => moving && b.bytes <= BIG;
+    const opening = () => calm || !wide.matches ? 0 : Math.max(0, 460 - (performance.now() - moved));   // lanes take 0.4 s to change width
+
+    // k: a lane's number, 'all' side by side, or null = all the same and nothing running
+    function open(k, hand, sure) {
+      now = k; byHand = !!hand; turn++; moved = performance.now();
+      const one = typeof k === 'number';
+      lanes.forEach((l, i) => { const on = k === 'all' || k === i; if (!on) l.stop(); else if (!one) l.letGo(); l.show(one && on, one && !on); });
+      row.classList.toggle('some', one); if (hand) tired = false;
+      row.classList.toggle('row-live', k === 'all' && moving && !tired);
+      lanes.forEach(l => l.word()); tell(); stir();
       if (!hand || !one) return wake();
       claim(); count('play/' + builds[k].id + '/' + builds[k].model);
       if (page) history.replaceState(null, '', '#' + builds[k].model);
-      if (builds[k].bytes <= BIG) lanes[k].start();
+      if ((sure || builds[k].bytes <= BIG) && !lanes[k].busy) lanes[k].start(opening());
     }
     function claim() { labs.forEach(x => { if (x !== me) x.rest(); }); }
     async function wake() {   // start what is on screen and may start by itself, one after another
       const t = ++turn;
-      if (!seen || !loaded || !moving || labs.some(x => x !== me && x.held())) return;
-      if (now === null) {
-        if (mode !== 'all') return;
-        // the front page on a phone: three pictures first, then the first lane opens once its build has arrived
-        try { await lab.buildUrl(builds[first]); await wait(700); } catch (_) { return; }
-        if (t === turn && now === null && seen && moving) open(first);
-        return;
-      }
-      for (const l of lanes) {
+      if (!seen || !loaded || !moving || now === null || labs.some(x => x !== me && x.held())) return;
+      if (now === 'all' && !tired) builds.forEach(b => { if (gentle(b)) lab.buildUrl(b).catch(() => {}); });   // fetch together, start in turn
+      for (let i = 0; i < lanes.length; i++) {
         if (t !== turn || !seen || !moving) return;   // a newer call has taken over
-        if (l.el.classList.contains('open') && !l.busy && gentle(l.build)) { claim(); await l.start(); }
+        if ((now === i || (now === 'all' && (!tired || i === first))) && !lanes[i].busy && gentle(builds[i])) { claim(); await lanes[i].start(opening()); }
       }
+      if (t !== turn || now !== 'all' || byHand || tired) return;
+      let frames = 0; const t0 = performance.now();   // too much for this computer? then only one keeps running
+      while (performance.now() - t0 < 2000) { await new Promise(requestAnimationFrame); frames++; }
+      if (t !== turn || now !== 'all' || frames >= 12) return;
+      tired = true; row.classList.remove('row-live');
+      lanes.forEach((l, i) => { if (i !== first) l.stop(); l.word(); });
     }
-    function tell() {   // on a prompt's page, the words under the lanes follow the open lane
+    function tell() {   // on a prompt's page, the words under the lanes follow what is on them
       if (!page) return;
-      const b = builds[typeof now === 'number' ? now : first], filmed = $('[data-filmed]');
-      $('.made').hidden = now === 'film' || now === 'all'; if (filmed) filmed.hidden = now !== 'film';
+      const b = builds[typeof now === 'number' ? now : first], what = typeof now === 'number' ? 'one' : 'all';
+      $$('[data-when]').forEach(x => { x.hidden = x.dataset.when !== what; });
       $('[data-name]').textContent = b.name; $('[data-look]').textContent = b.look; $('[data-line]').textContent = b.line;
-      if (all) all.textContent = now === 'all' ? 'One at a time' : all.dataset.label;
+      if (all) all.hidden = !rowful() || now === 'all';
+    }
+    // On a phone the pictures of a waiting row move a little: small looping pictures, fetched last, gone at the first touch.
+    async function stir() {
+      const go = now === null && moving && seen && loaded && !wide.matches && builds.every(b => b.loop);
+      if (!go) { if (loops) loops.forEach(i => i.remove()); loops = null; return; }
+      if (loops) return;
+      const mine = loops = builds.map(b => { const i = new Image(208, 500); i.alt = ''; i.src = b.loop; return i; });
+      try { await Promise.all(mine.map(i => i.decode())); } catch (_) { return; }
+      if (loops === mine) mine.forEach((i, k) => $('.poster', lanes[k].el).append(i));   // all at once, so they move together
     }
     const all = page ? $('[data-all]') : null;
-    if (all) {
-      all.dataset.label = all.textContent;
-      all.addEventListener('click', async () => {
-        if (now === 'all') return open(first, true);
-        open('all'); byHand = true; claim();
-        if (!moving) for (const l of lanes) if (now === 'all' && l.build.bytes <= BIG) await l.start();   // paused, but asked for
-      });
-    }
-
-    // the film: silent and by itself while on screen, sound on a tap
-    if (film && film.hasAttribute('data-local') && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) { film.remove(); film = null; }
-    if (!film) el.classList.remove('has-film');
-    else {
-      const v = $('video', film), snd = $('.sound', film);
-      let inView = false, asked = false;
-      const showing = () => wide.matches || film.classList.contains('open');
-      film.hidden = false; v.controls = false;
-      reel = () => {
-        if (!film) return;
-        const run = inView && showing() && (moving || asked);
-        if (run) v.play().catch(() => {}); else v.pause();
-        snd.textContent = !run && !(moving || asked) ? 'Play the short' : v.muted ? 'Tap for sound' : 'Mute';
-      };
-      const tap = () => {
-        if (!showing()) return open('film');
-        if (!moving && !asked) { asked = true; v.muted = false; } else v.muted = !v.muted;
-        reel();
-      };
-      film.addEventListener('click', tap);
-      new IntersectionObserver(es => { inView = es[es.length - 1].isIntersecting; reel(); }, { threshold: .3 }).observe(film);
-      v.addEventListener('error', () => {   // the film is gone: no empty lane
-        if (!film) return;
-        film.remove(); film = null; el.classList.remove('has-film'); if (now === 'film') open(first);
-      });
-    }
+    if (all) all.addEventListener('click', async () => {
+      open('all', true); claim();
+      if (!moving) for (const l of lanes) if (now === 'all' && !l.busy && l.build.bytes <= BIG) await l.start();   // paused, but asked for
+    });
 
     const me = {
       rest() { byHand = false; turn++; lanes.forEach(l => l.stop()); },
       held: () => byHand && seen,
       nudge: () => { if (seen) wake(); },
-      pause() { if (!moving) me.rest(); reel(); wake(); }
+      pause() { if (!moving) me.rest(); row.classList.toggle('row-live', now === 'all' && moving && !tired); lanes.forEach(l => l.word()); stir(); wake(); }
     };
     labs.push(me);
     new IntersectionObserver(es => {
       const e = es[es.length - 1]; clearTimeout(away);
-      if (e.intersectionRatio >= .3) { if (!seen) { seen = true; wake(); } }
+      if (e.intersectionRatio >= .3) { if (!seen) { seen = true; stir(); wake(); } }
       else if (!e.isIntersecting) {   // off screen: stop using the battery, and let whatever is on screen have its turn
-        seen = false; away = setTimeout(me.rest, 2500); labs.forEach(x => { if (x !== me) x.nudge(); });
+        seen = false; stir(); away = setTimeout(me.rest, 2500); labs.forEach(x => { if (x !== me) x.nudge(); });
       }
     }, { threshold: [0, .3] }).observe(row);
-    if (!loaded) addEventListener('load', () => { loaded = true; setTimeout(wake, 200); });
-    wide.addEventListener('change', () => {
-      if (now === 'all' && !wide.matches) open(first); else if (now === 'film' && wide.matches) open(first); else reel();
-    });
-
+    if (!loaded) addEventListener('load', () => { loaded = true; setTimeout(() => { stir(); wake(); }, 200); });
+    // how it begins, and again when a window or a turned phone crosses between small and big
+    const begin = () => open(mode === 'still' ? null : rowful() ? 'all' : mode === 'wait' && !wide.matches ? null : first);
+    wide.addEventListener('change', () => { if (typeof now !== 'number' || !byHand) begin(); else tell(); });
     const asked = page ? builds.findIndex(b => '#' + b.model === decodeURIComponent(location.hash)) : -1;
-    if (asked >= 0) open(asked);
-    else if (mode === 'one') open(film && !wide.matches ? 'film' : first);
-    else open(side() ? 'all' : null);
+    if (asked >= 0) open(asked); else begin();
   }
+
+  // ------------------------------------------------------------ the film: silent and by itself while on screen, sound on a tap
+  let reel = () => {};
+  (function () {
+    const block = $('.reel'), slot = $('.filmslot'), band = $('.band');
+    const gone = () => { if (block) block.remove(); if (band) band.classList.remove('with-film'); reel = () => {}; };
+    if (!block || (block.hasAttribute('data-local') && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname))) return gone();
+    const v = $('video', block), sound = $('.sound', block), home = block.previousElementSibling, tap = mouse.matches ? 'Click' : 'Tap';
+    let inView = false, asked = false;
+    const seat = () => { if (wide.matches) slot.append(block); else home.after(block); };   // beside the prompt where there is room
+    reel = quiet => {
+      if (quiet) { asked = false; v.muted = true; }
+      if (inView && (moving || asked)) v.play().catch(() => {}); else v.pause();
+      sound.textContent = !moving && !asked ? 'Play it' : v.muted ? tap + ' for sound' : 'Sound off';
+    };
+    block.hidden = false; v.controls = false; seat(); reel();
+    $('.film', block).addEventListener('click', () => { if (!moving && !asked) { asked = true; v.muted = false; } else v.muted = !v.muted; reel(); });
+    new IntersectionObserver(es => { inView = es[es.length - 1].isIntersecting; reel(); }, { threshold: .3 }).observe(v);
+    wide.addEventListener('change', seat);
+    v.addEventListener('error', gone);
+  })();
 
   // ------------------------------------------------------------ one button that stops everything that moves
   const pause = $('.pause');
   if (pause) {
     const show = () => {
-      pause.setAttribute('aria-pressed', String(!moving)); pause.lastElementChild.textContent = moving ? 'Pause' : 'Play';
+      document.documentElement.classList.toggle('paused', !moving);
+      pause.setAttribute('aria-pressed', String(!moving)); pause.lastElementChild.textContent = moving ? 'Pause all' : 'Play';
       pause.setAttribute('aria-label', moving ? 'Pause everything that moves' : 'Let things play by themselves');
     };
     show();
-    pause.addEventListener('click', () => { moving = !moving; memory.set(!moving); show(); labs.forEach(l => l.pause()); });
+    pause.addEventListener('click', () => { moving = !moving; memory.set(!moving); show(); labs.forEach(l => l.pause()); reel(!moving); });
   }
 
   // ------------------------------------------------------------ the front page types its prompt out, once
@@ -262,11 +272,13 @@
       toast(c.dataset.done); count(c.dataset.event); return;
     }
     const u = e.target.closest('[data-unfold]');
-    if (u) { $('.long').classList.remove('long'); u.remove(); return; }
+    if (u) { const box = $('.long'); box.classList.remove('long'); u.remove(); box.tabIndex = -1; box.focus({ preventScroll: true }); return; }
     const r = e.target.closest('[data-random]');
-    if (r) {
-      const s = await (await fetch(r.dataset.random + 'api/v1/search.json')).json(), all = s.episodes || s.newest;
-      location.href = r.dataset.random + 'p/' + all[Math.floor(Math.random() * all.length)].id + '/';
+    if (r) {   // the list is already on the front page and on the AIs' pages; elsewhere it is one small file away
+      let ids = $$('[data-grid] li').map(x => x.dataset.id);
+      try { if (!ids.length) { const s = await (await fetch(r.dataset.random + 'api/v1/search.json')).json(); ids = (s.episodes || s.newest).map(x => x.id); } }
+      catch (_) { return toast('You seem to be offline.'); }
+      location.href = r.dataset.random + 'p/' + ids[Math.floor(Math.random() * ids.length)] + '/';
     }
   });
 
@@ -290,12 +302,20 @@
     const plain = t => ' ' + t.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
     const themeName = {}; chips.forEach(c => { themeName[c.dataset.theme] = c.firstChild.textContent; });
     const cards = items.map(li => {
-      const a = $('a', li), small = $('small', li), d = li.dataset, made = extra.made[d.id] || [];
-      return { li, a, small, made, theme: d.theme, href: a.getAttribute('href'), note: small.textContent,
-        text: plain([li.textContent, d.words, d.id, d.id.slice(2), themeName[d.theme], ...made].join(' ')) };
+      const a = $('a', li), small = $('small', li), d = li.dataset, made = extra.made[d.id] || [], said = $$('b,small,q,.txt span', li).map(x => x.textContent);
+      return { li, a, small, made, pic: $('.pic', li), mark: $('.mark', li), theme: d.theme, href: a.getAttribute('href'), note: small.textContent,
+        text: plain([...said, d.words, d.id, d.id.slice(2), themeName[d.theme], ...made].join(' ')) };
     });
+    // With one AI chosen, a card shows that AI's own picture, or else its colour and what it made in words.
+    function dress(c, col) {
+      const own = col < 0 || (c.mark && c.mark.classList.contains('L' + col % 6));
+      let face = $('.face', c.pic);
+      if (!own && !face) { face = document.createElement('span'); c.pic.append(face); }
+      if (face) { face.hidden = own; if (!own) { face.className = 'face said d L' + col % 6 + (c.made[col].length > 62 ? ' long-look' : ''); face.textContent = c.made[col]; } }
+      c.small.textContent = col >= 0 && own ? c.made[col] : c.note;
+    }
     const url = new URLSearchParams(location.search);
-    let theme = url.get('theme') || '', open = false;
+    let theme = url.get('theme') || '', open = url.has('all');
     if (!(theme in themeName)) theme = '';
     q.value = url.get('q') || ''; if (ai) { ai.value = url.get('ai') || ''; if (ai.selectedIndex < 0) ai.value = ''; }
 
@@ -308,20 +328,20 @@
         if (ok) n++;
         c.li.hidden = !ok || (!narrowed && !open && n > FIRST);
         if (ai) {   // with one AI chosen, each card says what that AI made and opens on it
-          c.a.setAttribute('href', c.href + (who ? '#' + who : '')); c.small.textContent = (who && c.made[col]) || c.note;
+          c.a.setAttribute('href', c.href + (who ? '#' + who : '')); if (ok) dress(c, col);
         }
       });
       chips.forEach(c => c.setAttribute('aria-pressed', String(c.dataset.theme === theme)));
       found.textContent = !narrowed ? '' : n ? n + (n === 1 ? ' prompt' : ' prompts') : 'Nothing matches. Try one plain word, like \u201cocean\u201d.';
       all.hidden = narrowed || open || items.length <= FIRST;
       if (typed) {   // keep the choice in the address, so Back and shared links bring it back
-        const p = new URLSearchParams(); if (q.value.trim()) p.set('q', q.value.trim()); if (theme) p.set('theme', theme); if (who) p.set('ai', who);
-        history.replaceState(null, '', location.pathname + (String(p) ? '?' + p : '') + location.hash);
+        const p = new URLSearchParams(); if (open) p.set('all', ''); if (q.value.trim()) p.set('q', q.value.trim()); if (theme) p.set('theme', theme); if (who) p.set('ai', who);
+        history.replaceState(null, '', location.pathname + (String(p) ? '?' + String(p).replace('all=', 'all') : '') + location.hash);
       }
     }
     form.addEventListener('input', () => apply(true));
     form.addEventListener('click', e => { const c = e.target.closest('[data-theme]'); if (c) { theme = c.dataset.theme === theme ? '' : c.dataset.theme; apply(true); } });
-    all.addEventListener('click', () => { open = true; apply(false); if (cards[FIRST]) cards[FIRST].a.focus({ preventScroll: true }); });
+    all.addEventListener('click', () => { open = true; apply(true); if (cards[FIRST]) cards[FIRST].a.focus({ preventScroll: true }); });
     apply(false);
   }
 

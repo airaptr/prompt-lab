@@ -24,7 +24,7 @@
   }
  ],
  "prompt_note": "Work in the current folder, don't ask questions, and save the result as one self-contained index.html. Write the file in a few smaller steps rather than one huge write.",
- "featured": [{"id": "ep108", "say": "a goat riding a unicycle crashes into a fruit stall"}, "ep265", "ep180", "ep151"],
+ "featured": ["ep108", "ep265", "ep180", "ep151"],
  "episodes": [
   {
    "id": "ep17",
