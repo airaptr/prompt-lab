@@ -474,7 +474,7 @@ def prompt_page(site, r):
         name = " ".join(f"<span>{E(x)}</span>" for x in split_name(b["name"]) if x)
         name = f"<h3><a href=\"{up}m/{E(b['model'])}/\">{name}</a></h3>" if b["lane"] != "Lx" else f"<h3>{name}</h3>"
         return (f'<li class="fact {b["lane"]}">{name}{big}<p>{"<br>".join(rest)}</p>' + (f"<p>{one_try(raw)}</p>" if one_try(raw) else "")
-                + f'<p>{E(b["look"])}</p><p class="links"><a href="{E(b["play"])}">Full screen<span class="sr">: {E(b["name"])}</span></a> <a href="{E(code(raw))}">Its code<span class="sr">, by {E(b["name"])}</span></a></p></li>\n')
+                + f'<p>{E(b["look"])}</p><p class="links"><a href="{E(b["play"])}">Full screen<span class="sr">: {E(b["name"])}</span></a> <a href="{E(code(raw))}">Its code<span class="sr">, by {E(b["name"])}</span></a> <a href="{E(b["url"])}" data-save="{E(r["id"] + "-" + b["model"])}.html" data-sha="{E(b["sha256"])}" data-up="{up}">Save it<span class="sr">: {E(b["name"])}&rsquo;s page as one HTML file</span></a></p></li>\n')
 
     votes = "".join(f'<li class="{b["lane"]}"><a href="{E(r["vote_url"])}"><i aria-hidden="true">{REACT[b["model"]]}</i><b class="d">{E(b["name"])}</b><small data-votes="{E(b["model"])}"></small></a></li>\n'
                     for b in builds if REACT.get(b["model"])) if r.get("vote_url") else ""
@@ -513,7 +513,7 @@ def prompt_page(site, r):
 <p class="fine">{"We wrote these words from " + E(r["author"]) + "&rsquo;s idea. " if r["credit"].startswith("Our prompt, idea from") else ""}All {n} AIs got them. At the end we add one short note, the same for all of them: &ldquo;{E(note)}&rdquo;{" Added here " + day(when) + "." if shared and when else ""}</p>{'<div class="filmslot"></div>' if film else ''}</section>
 <section id="facts"><h2 class="sr">What each run took</h2><ul class="cols"{cols}>
 {"".join(column(b, raw) for b, raw in zip(builds, r["builds"]))}</ul>
-<p class="plain fine">Time is how long the AI worked. AI credits are what GitHub Copilot counted for the run. Titles and names inside a scene were put there by the AI, not by us.</p></section>
+<p class="plain fine">Time is how long the AI worked. AI credits are what GitHub Copilot counted for the run. Titles and names inside a scene were put there by the AI, not by us. &ldquo;Save it&rdquo; gives you that AI&rsquo;s own file, unchanged. Some of them load a drawing library from the web, so open it while you are online.</p></section>
 {vote}<section class="run" id="run"><h2>Run it yourself</h2>
 <ol><li>Install <a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a>, type <code>copilot</code> in a terminal and sign in once.</li>
 <li>Make an empty folder for each AI and open a terminal in it.</li>

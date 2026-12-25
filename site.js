@@ -271,6 +271,15 @@
       catch (_) { const t = document.createElement('textarea'); t.value = text; t.style.position = 'fixed'; document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); c.focus(); }
       toast(c.dataset.done); count(c.dataset.event); return;
     }
+    const d = e.target.closest('a[data-save]');   // the same checked file the lanes run; without JavaScript the link still shows it
+    if (d && !e.metaKey && !e.ctrlKey) {
+      e.preventDefault(); if (d.dataset.busy) return; d.dataset.busy = '1'; toast('Getting the file\u2026');
+      try {
+        const a = document.createElement('a'); a.href = await window.PromptLab.create({ base: d.dataset.up }).buildUrl({ url: d.href, sha256: d.dataset.sha, path: d.dataset.save });
+        a.download = d.dataset.save; document.body.append(a); a.click(); a.remove(); toast('Saved ' + d.dataset.save); count('save-build/' + d.dataset.save);
+      } catch (_) { toast(navigator.onLine === false ? 'You seem to be offline.' : 'The file did not arrive. Try again.'); }
+      delete d.dataset.busy; return;
+    }
     const u = e.target.closest('[data-unfold]');
     if (u) { const box = $('.long'); box.classList.remove('long'); u.remove(); box.tabIndex = -1; box.focus({ preventScroll: true }); return; }
     const r = e.target.closest('[data-random]');
