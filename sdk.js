@@ -22,10 +22,10 @@
       }
       return json.get(path);
     }
-    function buildUrl(b) {
+    function buildUrl(b, opts) {   // opts.signal (an AbortSignal) stops a download nobody waits for any more
       if (!builds.has(b.sha256)) {
         builds.set(b.sha256, (async () => {
-          const r = await fetch(b.url);
+          const r = await fetch(b.url, opts && opts.signal ? { signal: opts.signal } : undefined);
           if (!r.ok) throw new Error('build ' + r.status);
           const buf = await r.arrayBuffer();
           const h = await sha256hex(buf);

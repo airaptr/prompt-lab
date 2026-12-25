@@ -16,6 +16,10 @@
   {
    "name": "upvote",
    "open": "vote_url (a GitHub Discussion; give it a thumbs-up)"
+  },
+  {
+   "name": "open_prompt_page",
+   "open": "https://airaptr.github.io/prompt-lab/p/{id}/"
   }
  ]
 }

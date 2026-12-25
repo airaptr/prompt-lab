@@ -19,7 +19,14 @@
  "player": {
   "url": "https://airaptr.github.io/prompt-lab/",
   "deep_link": "https://airaptr.github.io/prompt-lab/#<id>/<model>",
-  "sdk": "https://airaptr.github.io/prompt-lab/sdk.js"
+  "sdk": "https://airaptr.github.io/prompt-lab/sdk.js",
+  "page": "https://airaptr.github.io/prompt-lab/play.html"
+ },
+ "site": {
+  "front": "https://airaptr.github.io/prompt-lab/",
+  "prompt": "https://airaptr.github.io/prompt-lab/p/<id>/",
+  "model": "https://airaptr.github.io/prompt-lab/m/<model>/",
+  "player": "https://airaptr.github.io/prompt-lab/play.html#<id>/<model>"
  },
  "entries": [
   {

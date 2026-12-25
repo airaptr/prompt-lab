@@ -22,6 +22,7 @@
  "next": "ep219",
  "guide_page": "https://airaptr.github.io/prompt-lab/guide/ep218.html",
  "guide_md": "https://airaptr.github.io/prompt-lab/guide/ep218.md",
+ "page": "https://airaptr.github.io/prompt-lab/p/ep218/",
  "builds": [
   {
    "model": "claude-opus-5.5",
@@ -38,7 +39,8 @@
    "path": "versions/ep218/claude-opus-5.5/ab9d7824e16b.html",
    "commit": "00ad35d28975760658aece857a534ecdc3c997ae",
    "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/00ad35d28975760658aece857a534ecdc3c997ae/versions/ep218/claude-opus-5.5/ab9d7824e16b.html",
-   "deep_link": "https://airaptr.github.io/prompt-lab/#ep218/claude-opus-5.5"
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep218/claude-opus-5.5",
+   "player": "https://airaptr.github.io/prompt-lab/play.html#ep218/claude-opus-5.5"
   },
   {
    "model": "gpt-6.2-astra",
@@ -53,7 +55,8 @@
    "path": "versions/ep218/gpt-6.2-astra/31bdcfa197e5.html",
    "commit": "00ad35d28975760658aece857a534ecdc3c997ae",
    "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/00ad35d28975760658aece857a534ecdc3c997ae/versions/ep218/gpt-6.2-astra/31bdcfa197e5.html",
-   "deep_link": "https://airaptr.github.io/prompt-lab/#ep218/gpt-6.2-astra"
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep218/gpt-6.2-astra",
+   "player": "https://airaptr.github.io/prompt-lab/play.html#ep218/gpt-6.2-astra"
   },
   {
    "model": "gemini-4-neon",
@@ -70,7 +73,8 @@
    "path": "versions/ep218/gemini-4-neon/dfe63ba3cf44.html",
    "commit": "00ad35d28975760658aece857a534ecdc3c997ae",
    "url": "https://raw.githubusercontent.com/airaptr/prompt-lab-data/00ad35d28975760658aece857a534ecdc3c997ae/versions/ep218/gemini-4-neon/dfe63ba3cf44.html",
-   "deep_link": "https://airaptr.github.io/prompt-lab/#ep218/gemini-4-neon"
+   "deep_link": "https://airaptr.github.io/prompt-lab/#ep218/gemini-4-neon",
+   "player": "https://airaptr.github.io/prompt-lab/play.html#ep218/gemini-4-neon"
   }
  ]
 }

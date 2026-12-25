@@ -1,0 +1,620 @@
+{
+ "schema": "prompt-lab-stills/1.0",
+ "stills": {
+  "ep108": {
+   "file": "stills/ep108.webp",
+   "model": "claude-opus-5.5",
+   "at": 2.64,
+   "w": 480,
+   "h": 360,
+   "bytes": 28518,
+   "build": "860a48b3a966",
+   "each": {
+    "claude-opus-5.5": {
+     "file": "stills/ep108.claude-opus-5.5.webp",
+     "at": 2.64,
+     "bytes": 28518
+    },
+    "gpt-6.2-astra": {
+     "file": "stills/ep108.gpt-6.2-astra.webp",
+     "at": 24.0,
+     "bytes": 22244
+    },
+    "gemini-4-neon": {
+     "file": "stills/ep108.gemini-4-neon.webp",
+     "at": 4.0,
+     "bytes": 26122
+    }
+   },
+   "tall": {
+    "claude-opus-5.5": {
+     "file": "stills/ep108.claude-opus-5.5.tall.webp",
+     "at": 2.4,
+     "cut": "466,437,690,1200",
+     "bytes": 26694
+    },
+    "gemini-4-neon": {
+     "file": "stills/ep108.gemini-4-neon.tall.webp",
+     "at": 2.8,
+     "cut": "704,448,540,1600",
+     "bytes": 19414
+    },
+    "gpt-6.2-astra": {
+     "file": "stills/ep108.gpt-6.2-astra.tall.webp",
+     "at": 4.7,
+     "cut": "592,484,460,1200",
+     "bytes": 16736
+    }
+   },
+   "loop": {
+    "claude-opus-5.5": {
+     "start": 0.9,
+     "window": 1200,
+     "path": [
+      [
+       0.8,
+       490,
+       440,
+       730
+      ],
+      [
+       2.3,
+       480,
+       440,
+       730
+      ],
+      [
+       2.55,
+       478,
+       440,
+       740
+      ],
+      [
+       2.7,
+       470,
+       430,
+       790
+      ],
+      [
+       2.9,
+       404,
+       430,
+       860
+      ],
+      [
+       3.1,
+       362,
+       430,
+       880
+      ],
+      [
+       3.3,
+       335,
+       430,
+       880
+      ],
+      [
+       3.6,
+       340,
+       430,
+       880
+      ],
+      [
+       4.3,
+       815,
+       440,
+       800
+      ],
+      [
+       4.5,
+       900,
+       455,
+       780
+      ],
+      [
+       4.8,
+       980,
+       480,
+       760
+      ],
+      [
+       5.3,
+       1000,
+       520,
+       740
+      ]
+     ],
+     "file": "stills/ep108.claude-opus-5.5.loop.webp",
+     "bytes": 292570
+    },
+    "gpt-6.2-astra": {
+     "start": 3.3,
+     "window": 1200,
+     "path": [
+      [
+       3.2,
+       440,
+       476,
+       480
+      ],
+      [
+       3.7,
+       488,
+       476,
+       480
+      ],
+      [
+       4.3,
+       548,
+       478,
+       480
+      ],
+      [
+       4.9,
+       606,
+       482,
+       480
+      ],
+      [
+       5.2,
+       612,
+       482,
+       490
+      ],
+      [
+       5.8,
+       590,
+       505,
+       500
+      ],
+      [
+       6.4,
+       580,
+       520,
+       500
+      ],
+      [
+       7.6,
+       580,
+       524,
+       490
+      ]
+     ],
+     "file": "stills/ep108.gpt-6.2-astra.loop.webp",
+     "bytes": 171312
+    },
+    "gemini-4-neon": {
+     "start": 1.45,
+     "window": 1600,
+     "path": [
+      [
+       1.3,
+       266,
+       430,
+       570
+      ],
+      [
+       1.6,
+       330,
+       430,
+       570
+      ],
+      [
+       1.9,
+       425,
+       430,
+       580
+      ],
+      [
+       2.2,
+       540,
+       430,
+       590
+      ],
+      [
+       2.5,
+       642,
+       430,
+       590
+      ],
+      [
+       2.8,
+       752,
+       430,
+       590
+      ],
+      [
+       3.1,
+       862,
+       425,
+       600
+      ],
+      [
+       3.4,
+       850,
+       400,
+       650
+      ],
+      [
+       3.7,
+       800,
+       410,
+       680
+      ],
+      [
+       4.1,
+       800,
+       515,
+       660
+      ],
+      [
+       4.35,
+       818,
+       530,
+       640
+      ],
+      [
+       4.7,
+       768,
+       540,
+       600
+      ],
+      [
+       5.8,
+       744,
+       540,
+       565
+      ]
+     ],
+     "file": "stills/ep108.gemini-4-neon.loop.webp",
+     "bytes": 186924
+    }
+   }
+  },
+  "ep151": {
+   "file": "stills/ep151.webp",
+   "model": "gpt-6.2-astra",
+   "at": 4.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 23432,
+   "build": "cd09405770be",
+   "each": {
+    "claude-opus-5.5": {
+     "file": "stills/ep151.claude-opus-5.5.webp",
+     "at": 9.0,
+     "bytes": 19938
+    },
+    "gpt-6.2-astra": {
+     "file": "stills/ep151.gpt-6.2-astra.webp",
+     "at": 4.0,
+     "bytes": 23432
+    },
+    "gemini-4-neon": {
+     "file": "stills/ep151.gemini-4-neon.webp",
+     "at": 0.8,
+     "bytes": 24958
+    }
+   },
+   "tall": {
+    "gpt-6.2-astra": {
+     "file": "stills/ep151.gpt-6.2-astra.tall.webp",
+     "at": 4.0,
+     "cut": "590,452,785,1200",
+     "bytes": 17948
+    },
+    "claude-opus-5.5": {
+     "file": "stills/ep151.claude-opus-5.5.tall.webp",
+     "at": 9.0,
+     "cut": "602,505,620,1200",
+     "bytes": 20490
+    },
+    "gemini-4-neon": {
+     "file": "stills/ep151.gemini-4-neon.tall.webp",
+     "at": 0.8,
+     "cut": "603,480,480,1200",
+     "bytes": 26460
+    }
+   }
+  },
+  "ep180": {
+   "file": "stills/ep180.webp",
+   "model": "gpt-6.2-astra",
+   "at": 2.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 29146,
+   "build": "c53fdc1d54f7",
+   "each": {
+    "claude-opus-5.5": {
+     "file": "stills/ep180.claude-opus-5.5.webp",
+     "at": 18.0,
+     "bytes": 27096
+    },
+    "gpt-6.2-astra": {
+     "file": "stills/ep180.gpt-6.2-astra.webp",
+     "at": 2.0,
+     "bytes": 29146
+    },
+    "gemini-4-neon": {
+     "file": "stills/ep180.gemini-4-neon.webp",
+     "at": 3.6,
+     "bytes": 19396
+    }
+   },
+   "tall": {
+    "gpt-6.2-astra": {
+     "file": "stills/ep180.gpt-6.2-astra.tall.webp",
+     "at": 2.0,
+     "cut": "583,430,400,1200",
+     "bytes": 20380
+    },
+    "gemini-4-neon": {
+     "file": "stills/ep180.gemini-4-neon.tall.webp",
+     "at": 3.0,
+     "cut": "452,445,560,1200",
+     "bytes": 13246
+    },
+    "claude-opus-5.5": {
+     "file": "stills/ep180.claude-opus-5.5.tall.webp",
+     "at": 28.0,
+     "cut": "457,516,612,1200",
+     "bytes": 13198
+    }
+   }
+  },
+  "ep251": {
+   "file": "stills/ep251.webp",
+   "model": "gpt-6.2-astra",
+   "at": 18.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 9044,
+   "build": "db998f4a6799"
+  },
+  "ep253": {
+   "file": "stills/ep253.webp",
+   "model": "gemini-4-neon",
+   "at": 9.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 26262,
+   "build": "a9f9eb7ecf2b"
+  },
+  "ep254": {
+   "file": "stills/ep254.webp",
+   "model": "claude-opus-5.5",
+   "at": 5.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 29230,
+   "build": "2ff44e8f2eef"
+  },
+  "ep255": {
+   "file": "stills/ep255.webp",
+   "model": "gpt-6.2-astra",
+   "at": 6.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 25034,
+   "build": "06d48fe3a652"
+  },
+  "ep256": {
+   "file": "stills/ep256.webp",
+   "model": "gpt-6.2-astra",
+   "at": 22.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 21752,
+   "build": "0ebfd842f96b"
+  },
+  "ep257": {
+   "file": "stills/ep257.webp",
+   "model": "gemini-4-neon",
+   "at": 24.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 29022,
+   "build": "15c97d03b974"
+  },
+  "ep258": {
+   "file": "stills/ep258.webp",
+   "model": "gpt-6.2-astra",
+   "at": 1.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 28732,
+   "build": "60efcff80a36"
+  },
+  "ep259": {
+   "file": "stills/ep259.webp",
+   "model": "gemini-4-neon",
+   "at": 14.5,
+   "w": 480,
+   "h": 360,
+   "bytes": 28034,
+   "build": "23afd60d6f81"
+  },
+  "ep260": {
+   "file": "stills/ep260.webp",
+   "model": "gpt-6.2-astra",
+   "at": 5.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 28668,
+   "build": "f576b7d0f758"
+  },
+  "ep262": {
+   "file": "stills/ep262.webp",
+   "model": "gemini-4-neon",
+   "at": 4.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 23528,
+   "build": "4fc4c65954fc"
+  },
+  "ep265": {
+   "file": "stills/ep265.webp",
+   "model": "gpt-6.2-astra",
+   "at": 20.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 12766,
+   "build": "121c6c36e377",
+   "each": {
+    "claude-opus-5.5": {
+     "file": "stills/ep265.claude-opus-5.5.webp",
+     "at": 14.0,
+     "bytes": 7490
+    },
+    "gpt-6.2-astra": {
+     "file": "stills/ep265.gpt-6.2-astra.webp",
+     "at": 20.0,
+     "bytes": 12766
+    },
+    "gemini-4-neon": {
+     "file": "stills/ep265.gemini-4-neon.webp",
+     "at": 14.5,
+     "bytes": 17912
+    }
+   },
+   "tall": {
+    "claude-opus-5.5": {
+     "file": "stills/ep265.claude-opus-5.5.tall.webp",
+     "at": 10.6,
+     "cut": "605,420,700,1200",
+     "bytes": 6092
+    },
+    "gemini-4-neon": {
+     "file": "stills/ep265.gemini-4-neon.tall.webp",
+     "at": 14.55,
+     "cut": "580,470,680,1200",
+     "bytes": 11888
+    },
+    "gpt-6.2-astra": {
+     "file": "stills/ep265.gpt-6.2-astra.tall.webp",
+     "at": 20.0,
+     "cut": "585,380,620,1200",
+     "bytes": 6930
+    }
+   }
+  },
+  "ep268": {
+   "file": "stills/ep268.webp",
+   "model": "claude-opus-5.5",
+   "at": 5.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 14854,
+   "build": "199c6a3e8552"
+  },
+  "ep271": {
+   "file": "stills/ep271.webp",
+   "model": "claude-opus-5.5",
+   "at": 6.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 28204,
+   "build": "72bd78acc76f"
+  },
+  "ep272": {
+   "file": "stills/ep272.webp",
+   "model": "claude-opus-5.5",
+   "at": 22.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 26142,
+   "build": "6ef550c82b2f"
+  },
+  "ep273": {
+   "file": "stills/ep273.webp",
+   "model": "gemini-4-neon",
+   "at": 16.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 21330,
+   "build": "d10e2bd1abd3"
+  },
+  "ep274": {
+   "file": "stills/ep274.webp",
+   "model": "claude-opus-5.5",
+   "at": 22.6,
+   "w": 480,
+   "h": 360,
+   "bytes": 12910,
+   "build": "1963f7011d6f"
+  },
+  "ep276": {
+   "file": "stills/ep276.webp",
+   "model": "gemini-4-neon",
+   "at": 18.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 27032,
+   "build": "02a8c65d72f4"
+  },
+  "ep277": {
+   "file": "stills/ep277.webp",
+   "model": "gemini-4-neon",
+   "at": 15.8,
+   "w": 480,
+   "h": 360,
+   "bytes": 16096,
+   "build": "314dd2b8ef90"
+  },
+  "ep278": {
+   "file": "stills/ep278.webp",
+   "model": "claude-opus-5.5",
+   "at": 6.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 16782,
+   "build": "f48a04e3dcba"
+  },
+  "ep280": {
+   "file": "stills/ep280.webp",
+   "model": "claude-opus-5.5",
+   "at": 24.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 27598,
+   "build": "8a253f8dfa9d"
+  },
+  "ep281": {
+   "file": "stills/ep281.webp",
+   "model": "gpt-6.2-astra",
+   "at": 8.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 27280,
+   "build": "b37ef930d026"
+  },
+  "ep282": {
+   "file": "stills/ep282.webp",
+   "model": "claude-opus-5.5",
+   "at": 4.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 22928,
+   "build": "8ecfd672a285"
+  },
+  "ep283": {
+   "file": "stills/ep283.webp",
+   "model": "gemini-4-neon",
+   "at": 14.5,
+   "w": 480,
+   "h": 360,
+   "bytes": 17458,
+   "build": "c0f17fb4a9ed"
+  },
+  "ep285": {
+   "file": "stills/ep285.webp",
+   "model": "gpt-6.2-astra",
+   "at": 8.0,
+   "w": 480,
+   "h": 360,
+   "bytes": 23416,
+   "build": "ce681fbc9391"
+  }
+ }
+}

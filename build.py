@@ -5,10 +5,14 @@ Input (the only hand-authored file): manifest.json - one record per episode; eac
 content-addressed file in the DATA repo (airaptr/prompt-lab-data, no Pages, raw only) by sha256.
 Output: registry.json, api/registry.json (+ api/versions/), api/v1/{index,search,status,badge}.json,
 api/v1/episodes/<id>.json, api/v1/builds/index.json, api/v1/episodes.atom, llms.txt, sitemap.xml. search.json shards past 500. This Pages site stays tiny; the build bytes never live here.
+Pages for people (written by prompt_pages.py from the same records): index.html, p/<id>/index.html, m/<model>/index.html,
+guide/<id>.html + .md. They also use stills/stills.json (tools/stills.py) and shorts/shorts.json when those exist.
 Scale: the player reads index.json + one episode record at a time, never the whole list.
 Spec: https://github.com/kody-w/rapp-static-apis (SPEC.md)
 """
 import json, os, re, datetime
+
+import prompt_pages
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 NOW = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -39,8 +43,8 @@ def write_text(path, text):
 
 import html as _html
 
-GUIDE_CSS = """:root{--bg:#07070d;--ink:#f4f4f8;--dim:rgba(244,244,248,.68);--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.14);--hot:#ff3d6e;--acc:#4de1ff}
-@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f7f7fb;--ink:#15151c;--dim:rgba(21,21,28,.68);--card:#fff;--line:rgba(0,0,0,.12)}}
+GUIDE_CSS = """:root{--bg:#07070d;--ink:#f4f4f8;--dim:rgba(244,244,248,.68);--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.14);--hot:#d81f52;--acc:#4de1ff}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){--bg:#f7f7fb;--ink:#15151c;--dim:rgba(21,21,28,.68);--card:#fff;--line:rgba(0,0,0,.12);--acc:#006f8a}}
 *{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,'Segoe UI',system-ui,sans-serif;padding:24px 16px 60px}
 main{max-width:760px;margin:0 auto}h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:6px 0 8px}h2{font-size:21px;margin:34px 0 10px}
 .kicker{color:var(--dim);font-size:14px;letter-spacing:.08em;text-transform:uppercase}.lead{color:var(--dim)}
@@ -56,14 +60,18 @@ table{width:100%;border-collapse:collapse;font-size:15px}td,th{text-align:left;p
 @media print{:root{--bg:#fff;--ink:#15151c;--dim:#444;--card:#fff;--line:#ccc}body{padding:0}.box{max-height:none;overflow:visible}.row,.card button,#toast{display:none}.print-only{display:block}h2{break-after:avoid}.card{break-inside:avoid}}"""
 
 
+def fair_verdict(r):
+    """The one-line verdict of a record, unless it names a winner: we never do that ourselves. The record keeps its words."""
+    v = r.get("verdict") or ""
+    return "" if re.search(r"\b(?:wins?|won|winner|best|beats?)\b", v, re.I) else v
+
+
 def write_guides(r, m, pages):
     """guide/<id>.html for people (readable prompt, copy buttons hold the shell-safe command) + guide/<id>.md for AIs."""
     E = _html.escape
     note = m.get("prompt_note", "")
-    full = r["prompt"] + ("\n\n" + note if note else "")
-    q = "'" + full.replace("'", "'\"'\"'") + "'"
-    cmd = lambda model: f"copilot --model {model} --allow-all-tools --no-ask-user -p {q}"
-    play = f"{pages}/#{r['id']}"
+    cmd = lambda model: prompt_pages.run_command(model, r["prompt"], note)
+    play = r["page"]
     cards = "".join(
         f'<div class="card"><div><b>{E(b["name"])}</b><small>Paste in an empty folder&rsquo;s terminal</small></div>'
         f'<button class="btn" data-copy="{E(cmd(b["model"]))}" data-ok="Command for {E(b["name"])} copied">Copy the command</button></div>'
@@ -81,16 +89,24 @@ def write_guides(r, m, pages):
     bs = r["builds"]
     fast = min(bs, key=lambda b: secs(b.get("time"))); slow = max(bs, key=lambda b: secs(b.get("time")) if secs(b.get("time")) < 10 ** 9 else -1)
     cheap = min(bs, key=lambda b: num(b.get("credits")))
-    summary = (f"One prompt, {r['title'][:1].lower() + r['title'][1:]}, given word for word to {len(bs)} AIs, one try each. "
-               f"{fast['name']} finished first ({fast.get('time') or '?'}); {slow['name']} took longest ({slow.get('time') or '?'}). "
-               f"You can run the same thing yourself in about {fast.get('time') or 'a few minutes'} and compare.")
+    summary = f"One prompt, {r['title'][:1].lower() + r['title'][1:]}, given word for word to {len(bs)} AIs, one try each. "
+    if fast.get("time"):
+        summary += (f"{fast['name']} finished first ({fast['time']}); {slow['name']} took longest ({slow['time']}). "
+                    f"You can run the same thing yourself in about {fast['time']} and compare.")
+        need_time = f"About {E(fast['time'])} for the fastest AI ({E(fast['name'])}), up to {E(slow['time'])} for the slowest."
+        hurry = f" Short on time? Run only {E(fast['name'])}."
+    else:       # nothing was recorded for this one, so nothing is said about who was fast
+        summary += "Their times were not recorded. You can run the same thing yourself and compare."
+        need_time, hurry = "Some patience: these runs were not timed.", ""
+    need_credits = f"; the cheapest run here used {E(str(cheap['credits']))} AI credits ({E(cheap['name'])})" if cheap.get("credits") else ""
+    verdict = fair_verdict(r)
     mission = r.get("mission") or ("Make it yours: change the place, object or style in the prompt to something you know, "
                                    f"run it on {fast['name']}, and put your version next to ours.")
     page = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Run it yourself · EP {r['ep']}</title>
 <meta name="description" content="Step by step: run the Prompt Lab EP {r['ep']} prompt ({E(r['title'])}) on three AI models yourself.">
-<link rel="alternate" type="text/markdown" href="{r['id']}.md"><style>{GUIDE_CSS}</style></head>
+<link rel="canonical" href="{E(r['page'])}"><link rel="alternate" type="text/markdown" href="{r['id']}.md"><style>{GUIDE_CSS}</style></head>
 <body><main>
 <div class="kicker">Prompt Lab · EP {r['ep']} · run it yourself</div>
 <h1>{E(r['title'])}</h1>
@@ -99,10 +115,10 @@ def write_guides(r, m, pages):
 <h2>30-second summary</h2>
 <p>{E(summary)}</p>
 <h2>What you&rsquo;ll build</h2>
-<p class="lead">{E(r.get('verdict') or r['title'])}. One file, <b>index.html</b>, that opens in any browser. Here is what each AI made from the same words:</p>
+<p class="lead">{E(verdict or r['title'])}. One file, <b>index.html</b>, that opens in any browser. Here is what each AI made from the same words:</p>
 <table><tr><th>AI</th><th>Time</th><th>AI credits</th><th>What it made</th></tr>{rows}</table>
 <h2>What you need</h2>
-<ol class="steps"><li>A computer with a terminal (Mac, Windows or Linux).</li><li>A GitHub account with Copilot; the cheapest run here used {E(str(cheap.get('credits') or '?'))} AI credits ({E(cheap['name'])}).</li><li>About {E(fast.get('time') or '?')} for the fastest AI ({E(fast['name'])}), up to {E(slow.get('time') or '?')} for the slowest.</li><li>No art, no downloads: everything is drawn by code.</li></ol>
+<ol class="steps"><li>A computer with a terminal (Mac, Windows or Linux).</li><li>A GitHub account with Copilot{need_credits}.</li><li>{need_time}</li><li>No art, no downloads: everything is drawn by code.</li></ol>
 <h2>1. Copy the prompt</h2>
 <div class="box">{E(r['prompt'])}</div>
 <div class="row"><button class="btn primary" data-copy="{E(r['prompt'])}" data-ok="Prompt copied">Copy the prompt</button></div>
@@ -110,7 +126,7 @@ def write_guides(r, m, pages):
 <h2>2. Install GitHub Copilot CLI</h2>
 <ol class="steps"><li>Install it from <a href="https://github.com/github/copilot-cli">github.com/github/copilot-cli</a>.</li><li>Open a terminal, type <b>copilot</b>, and sign in once.</li></ol>
 <h2>3. Run it on each AI</h2>
-<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it. Short on time? Run only {E(fast['name'])}.</p>
+<p class="lead">Make one empty folder per AI, open a terminal in it, and paste that AI&rsquo;s command. The prompt is already inside it.{hurry}</p>
 <div class="cards">{cards}</div>
 <div class="print-only"><p class="lead">In each folder, type: <b>copilot --model MODEL --allow-all-tools --no-ask-user -p</b> followed by the prompt in quotes, where MODEL is {E(", ".join(b["model"] for b in r["builds"]))}.</p></div>
 <p class="lead" style="margin-top:10px">We add one short note to the end of the prompt, the same for every AI: &ldquo;{E(note)}&rdquo;</p>
@@ -123,7 +139,7 @@ def write_guides(r, m, pages):
 <p class="lead">Copy this page&rsquo;s link, paste it to your AI, and say &ldquo;do every step on this page&rdquo;.</p>
 <div class="row"><button class="btn" data-copy="{E(r['guide_page'])}" data-ok="Link copied">Copy this page&rsquo;s link</button></div>
 <div class="row"><a class="btn primary" href="{E(play)}">Play the three builds</a></div>
-<p class="foot"><a href="{pages}/">All prompts</a> · <a href="{r['id']}.md">Plain text version for AIs</a> · <a href="{pages}/api/v1/episodes/{r['id']}.json">Data</a></p>
+<p class="foot"><a href="{E(r['page'])}">This prompt&rsquo;s page</a> · <a href="{pages}/">All prompts</a> · <a href="{r['id']}.md">Plain text version for AIs</a> · <a href="{pages}/api/v1/episodes/{r['id']}.json">Data</a></p>
 </main><div id="toast"></div>
 <script>
 document.addEventListener('click', async function (e) {{
@@ -165,7 +181,8 @@ def main():
         return {**{k: v for k, v in b.items() if k not in ("sha256", "commit")}, "sha8": b["sha256"][:12],
                 "sha256": b["sha256"], "path": rel, "commit": b["commit"],
                 "url": f"https://raw.githubusercontent.com/{data_repo}/{b['commit']}/{rel}",
-                "deep_link": f"{pages}/#{e['id']}/{b['model']}"}
+                "deep_link": f"{pages}/#{e['id']}/{b['model']}",
+                "player": f"{pages}/play.html#{e['id']}/{b['model']}"}
 
     V1 = os.path.join(ROOT, "api", "v1")
     recs = []
@@ -174,6 +191,7 @@ def main():
              "seq": i + 1, "link": f"{pages}/#{e['id']}",
              "prev": eps[i - 1]["id"] if i else None, "next": eps[i + 1]["id"] if i + 1 < len(eps) else None,
              "guide_page": f"{pages}/guide/{e['id']}.html", "guide_md": f"{pages}/guide/{e['id']}.md",
+             "page": f"{pages}/p/{e['id']}/",
              "builds": [build_rec(e, b) for b in e["builds"]]}
         recs.append(r)
         write_guides(r, m, pages)
@@ -190,7 +208,10 @@ def main():
         return {"fastest_s": fast[0], "fastest_model": fast[1], "vote_url": r.get("vote_url"),
                 "added": r.get("added"), "id": r["id"], "ep": r["ep"], "title": r["title"], "author": r["author"],
                 "models": [b["model"] for b in r["builds"]], "doc": f"api/v1/episodes/{r['id']}.json",
-                "link": r["link"], "short_url": r.get("short_url")}
+                "link": r["link"], "short_url": r.get("short_url"), "page": r["page"]}
+
+    people = prompt_pages.write_all(m, recs)   # index.html, p/<id>/, m/<model>/
+    site = {"front": pages + "/", "prompt": pages + "/p/<id>/", "model": pages + "/m/<model>/", "player": pages + "/play.html#<id>/<model>"}
 
     builds = sum(len(r["builds"]) for r in recs)
     first = recs[0]["id"] if recs else None; last = recs[-1]["id"] if recs else None
@@ -215,11 +236,12 @@ def main():
     write_stable(os.path.join(V1, "index.json"), {
         "schema": "prompt-lab-index/1.0", "title": "Prompt Lab API", "generated": gen,
         "description": m["description"], "summary": summ, "first": first, "last": last,
-        "models": m["models"],
+        "models": [{**x, "page": f"{pages}/m/{x['model']}/"} for x in m["models"]], "site": site,
         "start": ["Find a prompt in api/v1/search.json (newest first).",
                   "Read its api/v1/episodes/<id>.json: prompt, credit, Short, guide, and builds[].",
                   "Fetch a builds[].url (raw, pinned to a commit), check its sha256, open the HTML.",
-                  "People: send them to <pages>/#<id>/<model>; the player does the same steps."],
+                  "People: send them to <pages>/#<id>/<model>; the player does the same steps.",
+                  "People, better: every prompt has its own page at <pages>/p/<id>/ that plays all its builds."],
         "endpoints": {"search": "api/v1/search.json", "episode": "api/v1/episodes/{id}.json",
                       "builds": "api/v1/builds/index.json", "feed": "api/v1/episodes.atom",
                       "stats": "api/v1/stats.json (upvotes + YouTube views per episode, harvested hourly in CI)",
@@ -241,7 +263,8 @@ def main():
                 f'<author><name>{X(r.get("author") or "Prompt Lab")}</name></author>'
                 f'<link rel="alternate" type="text/html" href="{X(r["link"])}"/>{alt}'
                 f'<link rel="describedby" type="application/json" href="{pages}/api/v1/episodes/{X(r["id"])}.json"/>'
-                f'<summary>{X((r.get("verdict") or r.get("hook_title") or r["title"]) + " (" + ", ".join(b["model"] for b in r["builds"]) + ")")}</summary></entry>')
+                f'<link rel="related" type="text/html" title="Prompt page" href="{X(r["page"])}"/>'
+                f'<summary>{X((fair_verdict(r) or r.get("hook_title") or r["title"]) + " (" + ", ".join(b["model"] for b in r["builds"]) + ")")}</summary></entry>')
     write_text(os.path.join(V1, "episodes.atom"),
                '<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">'
                f'<id>{pages}/api/v1/episodes.atom</id><title>Prompt Lab</title><subtitle>{X(m["description"])}</subtitle>'
@@ -273,7 +296,8 @@ def main():
         "schema": "rapp-static-api/1.1", "name": m["name"], "description": m["description"], "generated": gen,
         "pages_base": pages + "/", "raw_base": raw, "data_repo": m["data_repo"], "summary": summ,
         "index": f"{pages}/api/v1/index.json",
-        "player": {"url": pages + "/", "deep_link": pages + "/#<id>/<model>", "sdk": f"{pages}/sdk.js"},
+        "player": {"url": pages + "/", "deep_link": pages + "/#<id>/<model>", "sdk": f"{pages}/sdk.js", "page": pages + "/play.html"},
+        "site": site,
         "entries": [entry("index", "Where to start, counts and every endpoint.", "api/v1/index.json"),
                     entry("search", "One line per prompt, newest first.", "api/v1/search.json"),
                     entry("episodes", "Everything about one prompt (api/v1/episodes/<id>.json).",
@@ -300,16 +324,18 @@ def main():
             f"- {pages}/api/v1/leaderboard.json: fans' pick per prompt (react on its discussion: rocket = Claude Opus 5.5, party = GPT 6.2 Astra, heart = Gemini 4 Neon) and overall human wins per model.",
             f"- {pages}/api/v1/suggestions.json: prompts people suggested (GitHub Discussions, Ideas category), most upvoted first.",
             "- Community versions: people submit their own build by pull request to the data repo (community/<id>/<handle>/index.html). Only merged (maintainer-approved) ones appear, as extra builds named 'Community · @handle'.",
+            f"- {pages}/p/<id>/: the page for one prompt (people): plays every build of it, the exact prompt, the facts of each run, the vote link, the commands to run it, related prompts.",
+            f"- {pages}/m/<model>/: every prompt one AI answered ({', '.join(x['model'] for x in m['models'])}).",
             f"- {pages}/guide/<id>.html (people) and {pages}/guide/<id>.md (AIs): step-by-step guide to run one prompt yourself on each model.",
             f"- {pages}/sdk.js: one script for pages (PromptLab.index/search/episode/fetchBuild).",
             f"- {pages}/api/registry.json: every endpoint with its SHA-256 and a permanent copy under api/versions/.",
-            f"- People: {pages}/#<id>/<model> opens the player on that build.", "",
+            f"- People: {pages}/#<id>/<model> opens the player on that build (it forwards to {pages}/play.html#<id>/<model>).", "",
             "## Prompts", ""]
     for r in reversed(recs):
-        llms.append(f"- {r['id']}: {r['title']} ({', '.join(b['model'] for b in r['builds'])}): {pages}/api/v1/episodes/{r['id']}.json")
+        llms.append(f"- {r['id']}: {r['title']} ({', '.join(b['model'] for b in r['builds'])}): {pages}/api/v1/episodes/{r['id']}.json (page: {r['page']})")
     write_text(os.path.join(ROOT, "llms.txt"), "\n".join(llms) + "\n")
     locs = [pages + "/", f"{pages}/registry.json", f"{pages}/api/v1/index.json", f"{pages}/api/v1/search.json",
-            f"{pages}/llms.txt"] + [f"{pages}/api/v1/episodes/{r['id']}.json" for r in recs]
+            f"{pages}/llms.txt", f"{pages}/play.html"] + [f"{pages}/{x}" for x in people if x] + [f"{pages}/api/v1/episodes/{r['id']}.json" for r in recs]
     write_text(os.path.join(ROOT, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                + "".join(f"  <url><loc>{u}</loc></url>\n" for u in locs) + "</urlset>\n")
     write_text(os.path.join(ROOT, ".nojekyll"), "")
@@ -330,7 +356,8 @@ def main():
                  "actions": [{"name": "find_prompt", "get": f"{pages}/api/v1/search.json"},
                              {"name": "read_prompt", "get": f"{pages}/api/v1/episodes/{{id}}.json"},
                              {"name": "play_build", "get": "builds[].url (raw, check sha256, then open)"},
-                             {"name": "upvote", "open": "vote_url (a GitHub Discussion; give it a thumbs-up)"}]}, ts_keys=())
+                             {"name": "upvote", "open": "vote_url (a GitHub Discussion; give it a thumbs-up)"},
+                             {"name": "open_prompt_page", "open": f"{pages}/p/{{id}}/"}]}, ts_keys=())
     print(f"{m['name']}: {len(recs)} episodes, {builds} builds")
 
 
