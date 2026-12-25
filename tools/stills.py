@@ -19,6 +19,7 @@ It only takes pictures that are missing or whose build has changed. More ways to
     tools/stills.py ep108 --each-ai    also one picture per AI: stills/ep108.<model>.webp
     tools/stills.py --pick ep265=gemini-4-neon@18    you choose the AI and the second
     tools/stills.py --tall ep108=gpt-6.2-astra@4.6:606,482,480    a tall cut-out for phones
+    tools/stills.py --loop ep108       moving pictures for phones, along the camera paths in stills.json
     tools/stills.py --jobs 3           three pages open at once (default 2, never more than 3)
 
 Needs Playwright with its Chromium, and Pillow. The builds are not our code: they
@@ -71,6 +72,7 @@ RECORDS = STILLS / "stills.json"
 WINDOW = {"width": 960, "height": 720}  # in smaller windows the builds' labels crowd the picture
 SIZE = (480, 360)
 TALL = (360, 640)
+LOOP, LOOP_FPS, LOOP_SECONDS, LOOP_QUALITY = (208, 500), 9, 4, 36
 MAX_BYTES = 30000
 BIG_BUILD = 12000000                    # bytes; opened only when a prompt's other builds all fail
 
@@ -431,8 +433,9 @@ async def take_still(studio, episode, old, picks, each_ai):
         each = dict((old or {}).get("each", {}))  # an AI that failed this time keeps its earlier picture
         each.update((model, save("%s.%s.webp" % (episode["id"], model), model)) for model in best)
         record["each"] = {model: each[model] for model in sha256 if model in each}
-    if old and "tall" in old:
-        record["tall"] = old["tall"]  # cut out by hand, so they stay until someone cuts new ones
+    for by_hand in ("tall", "loop"):  # their spots and camera paths were set by a person, so they stay
+        if old and by_hand in old:
+            record[by_hand] = old[by_hand]
     note = "%s at %.1f s, %s bytes" % (winner, main["at"], format(main["bytes"], ","))
     return record, note + (" (%s)" % problems if problems else "")
 
@@ -450,6 +453,54 @@ async def take_tall(studio, episode, model, second, x, y, height, wide):
     name = "%s.%s.tall.webp" % (episode["id"], model)
     (STILLS / name).write_bytes(data)
     return {"file": "stills/" + name, "at": second, "cut": "%g,%g,%g,%g" % (x, y, height, wide), "bytes": len(data)}
+
+
+async def take_loop(studio, episode, model, plan):
+    """A small picture that moves, for the narrow lanes on a phone. The build's clock is turned by hand while a tall
+    crop follows plan["path"], a list of [second, centre x, centre y, height]. Returns plan with file and bytes."""
+    build = next(b for b in episode["builds"] if b["model"] == model)
+    path, wide = plan["path"], plan["window"]
+
+    def camera(second):
+        for before, after in zip(path, path[1:]):
+            if second <= after[0]:
+                part = max(0, (second - before[0]) / (after[0] - before[0]))
+                return [a + (b - a) * part for a, b in zip(before[1:], after[1:])]
+        return path[-1][1:]
+
+    async def film():
+        page = await browser.new_page(viewport={"width": wide, "height": 900}, device_scale_factor=1)
+        await page.add_init_script(BEFORE_BUILD)
+        await page.add_init_script(EXACT_CLOCK)
+        await page.goto(file.as_uri(), wait_until="domcontentloaded", timeout=30000)
+        await page.wait_for_function("window.__frames.size > 0", polling=100, timeout=20000)
+        frames, steps = [], 0
+        for number in range(LOOP_FPS * LOOP_SECONDS):
+            second = plan["start"] + number / LOOP_FPS
+            while steps < round(second * 50):
+                await ask(page, "__step()")
+                steps += 1
+            looks = [camera(second + shake / 25) for shake in range(-4, 5)]  # an average of near moments: a soft camera
+            x, y, height = (sum(values) / len(looks) for values in zip(*looks))
+            width = height * LOOP[0] / LOOP[1]
+            cut = {"x": min(max(x - width / 2, 0), wide - width), "y": min(max(y - height / 2, 0), 900 - height),
+                   "width": width, "height": height}
+            png = await page.screenshot(type="png", clip=cut, timeout=30000)
+            frames.append(Image.open(io.BytesIO(png)).convert("RGB").resize(LOOP, Image.LANCZOS))
+        return frames
+
+    async with studio["slots"]:
+        file = await fetch(studio, episode, build)
+        browser = await studio["playwright"].chromium.launch(args=FLAGS)
+        try:
+            frames = await film()
+        finally:
+            with contextlib.suppress(Exception):
+                await asyncio.wait_for(browser.close(), 30)
+    name = "%s.%s.loop.webp" % (episode["id"], model)
+    frames[0].save(STILLS / name, "WEBP", save_all=True, append_images=frames[1:], duration=round(1000 / LOOP_FPS),
+                   loop=0, quality=LOOP_QUALITY, method=6)
+    return dict(plan, file="stills/" + name, bytes=(STILLS / name).stat().st_size)
 
 
 # ---- All of them ----
@@ -494,6 +545,10 @@ def read_command(episodes):
                         help="save a tall 360x640 cut-out, stills/<id>.<model>.tall.webp: open that build at 1200x900 "
                              "and at that second cut around x,y with that height. A fourth number is the width of "
                              "the window, if 1200 is too narrow. Can be repeated")
+    parser.add_argument("--loop", action="append", default=[], metavar="ep108",
+                        help="make the moving pictures of a prompt again, stills/<id>.<model>.loop.webp: 4 seconds along "
+                             "the camera path kept in stills.json under loop. For a new one, write its path there first: "
+                             "start (second), window (width, height is 900) and path: [[second, centre x, centre y, height], ...]")
     parser.add_argument("--jobs", type=int, default=2, choices=(1, 2, 3), help="pages open at once (default 2)")
     args = parser.parse_args()
 
@@ -524,7 +579,10 @@ def read_command(episodes):
 
     newest_first = sorted(episodes, key=lambda i: -episodes[i]["ep"])
     named = set(args.prompts) | set(picks) | set(newest_first[:max(0, args.newest or 0)])
-    everything = not (named or talls or args.newest is not None)
+    for prompt_id in args.loop:
+        if not read_records().get(prompt_id, {}).get("loop"):
+            parser.error("--loop %s: write its camera paths into stills.json first (see --help)" % prompt_id)
+    everything = not (named or talls or args.loop or args.newest is not None)
     return args, picks, talls, [i for i in newest_first if everything or i in named]
 
 
@@ -572,10 +630,25 @@ async def main():
                     note = "no picture: %s" % (problem if isinstance(problem, NoPicture) else type(problem).__name__)
                 print("%s  tall %s %s" % (prompt_id, model, note), flush=True)
 
+            async def one_loop(prompt_id, model, plan):
+                nonlocal failed
+                try:
+                    entry = await take_loop(studio, episodes[prompt_id], model, plan)
+                    record = read_records()[prompt_id]
+                    record["loop"][model] = entry
+                    write_record(prompt_id, record)
+                    note = "%s bytes" % format(entry["bytes"], ",")
+                except Exception as problem:
+                    failed += 1
+                    note = "no picture: %s" % (problem if isinstance(problem, NoPicture) else type(problem).__name__)
+                print("%s  loop %s %s" % (prompt_id, model, note), flush=True)
+
+            loops = [(i, model, plan) for i in args.loop for model, plan in records[i]["loop"].items()]
             await asyncio.gather(*(one(i) for i in todo))
             await asyncio.gather(*(one_tall(*t) for t in talls))
-    if todo or talls:
-        print("%d taken, %d without a picture" % (len(todo) + len(talls) - failed, failed))
+            await asyncio.gather(*(one_loop(*each) for each in loops))
+    if todo or talls or loops:
+        print("%d taken, %d without a picture" % (len(todo) + len(talls) + len(loops) - failed, failed))
     return 1 if failed else 0
 
 

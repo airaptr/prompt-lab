@@ -17,11 +17,11 @@ def main():
     from playwright.sync_api import sync_playwright
     m = pp.load("manifest.json", {})
     site = pp.Site(m, sorted(m["episodes"], key=lambda e: e["ep"]))
-    r, say = site.best[0]
-    said = "\u2026" + say if say else pp.quote(r)
+    r = site.best[0]
+    said = pp.quote(r)
     lanes = ""
     for b in r["builds"]:
-        pic = site.still(r, b["model"], tall=True) or site.still(r, b["model"])
+        pic = site.still(r, b["model"], "tall") or site.still(r, b["model"])
         if not pic: sys.exit(f"{r['id']} has no still for {b['name']}: run tools/stills.py {r['id']} --each-ai first")
         a, z = pp.split_name(b["name"])
         lanes += f"""<div class="lane {site.lane(b['model'])}"><div class="head"><span class="who">{pp.PLAY}<span class="nm"><b class="d">{pp.E(a)}</b><small>{pp.E(z)}</small></span></span></div>
