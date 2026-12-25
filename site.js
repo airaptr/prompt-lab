@@ -1,15 +1,21 @@
-/* Prompt Lab pages: the live stage, copy buttons, search and filters. No framework.
+/* Prompt Lab pages: the lanes that run the builds, copy buttons, votes, search and filters. No framework.
  * Builds come only through sdk.js: fetched from their commit-pinned address, checked by sha256, shown from a blob.
- * One build runs at a time unless someone on a big screen asks for all of them. */
+ * One build runs at a time, unless a big screen shows all of one prompt's builds side by side. */
 (function () {
   'use strict';
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const mouse = matchMedia('(hover: hover) and (pointer: fine)');
-  const wide = matchMedia('(min-width: 900px)');
+  const mouse = matchMedia('(hover: hover) and (pointer: fine)'), wide = matchMedia('(min-width: 760px)');
   const saving = !!(navigator.connection && navigator.connection.saveData);
+  const strong = (navigator.hardwareConcurrency || 8) >= 4;
   const BIG = 3e6;   // bytes. Bigger builds never start by themselves and say their size first.
   const size = n => n >= 1e6 ? Math.round(n / 1e6) + ' MB' : Math.max(1, Math.round(n / 1e3)) + ' KB';
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  const memory = {   // Pause is remembered while the tab is open; storage can be blocked, then it just is not remembered
+    get() { try { return sessionStorage.getItem('paused'); } catch (_) { return null; } },
+    set(on) { try { if (on) sessionStorage.setItem('paused', '1'); else sessionStorage.removeItem('paused'); } catch (_) {} }
+  };
+  let moving = !calm && !saving && !memory.get();   // may things start by themselves?
 
   // the same visit counter the site already used; it counts nothing on localhost
   function count(path) {
@@ -17,46 +23,44 @@
   }
   function toast(text) {
     const t = $('#toast'); if (!t) return;
-    t.textContent = text; t.classList.add('on'); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove('on'), 1600);
+    t.textContent = text; clearTimeout(toast.h); toast.h = setTimeout(() => { t.textContent = ''; }, 1800);
   }
 
-  // ------------------------------------------------------------ one frame that runs one build at a time
-  function Pane(box, lab) {
-    const poster = $('.poster', box), over = $('.over', box), chip = $('.chip', box), say = $('.say', box);
-    let build = null, frame = null, run = 0, timer = 0, gone = () => {};
+  // ------------------------------------------------------------ one lane: it can run one build
+  function Lane(el, build, lab, open) {
+    const box = $('.box', el), over = $('.over', box), tag = $('.tag span', box), say = $('.say', box), who = $('.who', el);
+    let frame = null, run = 0, timer = 0, gone = () => {}, sizing = 0;
 
     function state(name, text) {
       box.dataset.state = name; say.textContent = text || '';
-      chip.textContent = name === 'live' ? (mouse.matches ? 'Click to play with it' : 'Tap to play full screen')
+      tag.textContent = name === 'live' ? (mouse.matches ? 'Play with it' : 'Play it full screen')
         : name === 'failed' ? 'Try again'
         : name === 'loading' ? 'Loading' + (build.bytes > 1e6 ? ' ' + size(build.bytes) : '') + '\u2026'
         : 'Play' + (build.bytes > BIG ? ' (' + size(build.bytes) + ')' : '');
-      over.setAttribute('aria-label', build.name + ', ' + build.title + ': ' + chip.textContent);
+      over.setAttribute('aria-label', build.name + ', ' + build.title + ': ' + tag.textContent);
     }
+    // Builds are drawn at a comfortable size and scaled into the lane, so a narrow lane still shows the whole scene.
+    function fit() {
+      const w = box.clientWidth, h = box.clientHeight;
+      if (!frame || !w || !h) return;
+      const k = Math.min(1, w >= h ? h / 640 : w / 430);
+      frame.style.width = Math.ceil(w / k) + 'px'; frame.style.height = Math.ceil(h / k) + 'px';
+      frame.style.transform = 'scale(' + k + ')';
+    }
+    new ResizeObserver(() => { clearTimeout(sizing); sizing = setTimeout(fit, 120); }).observe(box);
+
     function letGo() {
-      if (!box.classList.contains('mine')) return;
-      box.classList.remove('mine'); over.hidden = false;
+      if (!el.classList.contains('mine')) return;
+      el.classList.remove('mine');
       if (frame) { frame.inert = true; over.focus({ preventScroll: true }); }
     }
-    function take() {   // hand mouse and keyboard to the build; Escape gives them back
+    function take() {   // hand mouse and keyboard to the build; Escape or "Let go" gives them back
       if (!frame) return;
-      box.classList.add('mine'); over.hidden = true; frame.inert = false; frame.focus({ preventScroll: true });
+      el.classList.add('mine'); frame.inert = false; frame.focus({ preventScroll: true });
     }
     function stop() {
       run++; clearTimeout(timer); gone(); letGo();
       if (frame) { frame.remove(); frame = null; }
-      if (build) state('still');
-    }
-    function set(b) {
-      stop(); build = b;
-      box.className = 'stage ' + b.tone; over.href = b.play;
-      poster.textContent = '';
-      if (b.still) {
-        const i = new Image(480, 360); i.src = b.still; i.alt = 'What ' + b.name + ' built: ' + b.look; i.decoding = 'async'; poster.append(i);
-      } else {
-        const w = document.createElement('span'), k = document.createElement('small');
-        w.className = 'words m ' + b.tone; k.textContent = b.name + ' made'; w.append(k, b.look || b.title); poster.append(w);
-      }
       state('still');
     }
     // Resolves when the build shows (or fails), so several can start one after another.
@@ -65,8 +69,9 @@
       state('loading');
       let url;
       try {
-        // GitHub's file host drops a request now and then: ask once more before giving up
-        url = await lab.buildUrl(build).catch(() => new Promise(r => setTimeout(r, 1200)).then(() => lab.buildUrl(build)));
+        // GitHub's file host drops a request now and then: ask once more before giving up. The lane needs its 0.4 s to open anyway.
+        const file = lab.buildUrl(build).catch(() => wait(1200).then(() => lab.buildUrl(build)));
+        [url] = await Promise.all([file, wait(calm ? 0 : 460)]);
       } catch (_) {
         if (me === run) state('failed', navigator.onLine === false ? 'You are offline.' : 'This build did not arrive.');
         return;
@@ -78,11 +83,11 @@
       // Until someone takes control the build can only be watched: no focus grabbing, no swallowed scrolling, no sudden sound.
       f.inert = true;
       f.allow = "fullscreen; gamepad; accelerometer; gyroscope; xr-spatial-tracking; autoplay 'none'";
-      f.src = url;
+      f.src = url; fit();
       await new Promise(done => {
         const shown = () => { clearTimeout(timer); if (me === run) state('live'); done(); };
         f.addEventListener('load', () => {
-          try { f.contentWindow.addEventListener('keydown', e => { if (e.key === 'Escape') letGo(); }); } catch (_) {}
+          try { f.contentWindow.addEventListener('keydown', e => { if (e.key === 'Escape') letGo(); }, true); } catch (_) {}
           setTimeout(shown, 250);
         });
         timer = setTimeout(shown, 9000);   // a slow outside library must not hide a build that already draws
@@ -93,120 +98,158 @@
       const s = box.dataset.state;
       if (s === 'live' && !mouse.matches) return;   // a finger needs room: follow the link to the full-screen player
       e.preventDefault();
-      if (s === 'live') take(); else if (s !== 'loading') start();
+      if (s === 'live') take();
+      else if (s !== 'loading') { if (el.classList.contains('open')) start(); else open(true); }
     });
-    $('.free', box).addEventListener('click', letGo);
-    return { box, set, start, stop, letGo, get busy() { return !!frame || box.dataset.state === 'loading'; }, get build() { return build; } };
+    who.addEventListener('click', () => { if (el.classList.contains('open')) open(false); else open(true); });
+    el.addEventListener('click', e => { if (el.classList.contains('shut') && !e.target.closest('.who,.over')) open(true); });
+    $('.again', el).addEventListener('click', start);
+    $('.free', el).addEventListener('click', letGo);
+    state('still');
+    return {
+      el, build, start, stop,
+      get busy() { return !!frame || box.dataset.state === 'loading'; },
+      show(on, shut) {   // open, or closed beside an open one, or simply one of equals
+        el.classList.toggle('open', on); el.classList.toggle('shut', shut);
+        who.setAttribute('aria-pressed', String(on)); over.tabIndex = shut ? -1 : 0;
+        if (!on) stop();
+      }
+    };
   }
 
-  // ------------------------------------------------------------ the switch, the stage and what is said about it
+  // ------------------------------------------------------------ one prompt's lanes
+  const labs = [];
   function Lab(el) {
-    const sets = JSON.parse($('script[type="application/json"]', el).textContent);
-    const lab = window.PromptLab.create({ base: el.dataset.base });
-    const live = $('.live', el), bar = $('.switch', el), film = $('.short', el), onPromptPage = document.body.classList.contains('prompt-page');
-    let at = 0, now = sets[0].first || 0, seen = false, loaded = document.readyState === 'complete', together = false, away = 0;
-    const single = Pane(addFree($('.stage', live)), lab);
-    let panes = [single], turn = 0;
-    const builds = () => sets[at].builds;
-    const gentle = b => !calm && !saving && b.bytes <= BIG;   // may this one start by itself?
-    const on = (sel, f) => { const x = $(sel, el); if (x) x.addEventListener('click', f); return x; };
+    const builds = JSON.parse($('script[type="application/json"]', el).textContent), row = $('.lanes', el);
+    const mode = el.dataset.start, first = +el.dataset.first || 0, page = document.body.classList.contains('prompt-page');
+    const lab = window.PromptLab.create({ base: el.dataset.up });
+    let film = $('.film', row), now = null, seen = false, loaded = document.readyState === 'complete', away = 0, turn = 0, byHand = false, reel = () => {};
+    const side = () => mode === 'all' && wide.matches && mouse.matches && strong && !calm && !saving;   // room and power to run a whole row at once
+    // touching a closed lane opens it; touching the name of the only open one shows the whole row again
+    const lanes = $$('.lane[data-i]', row).map((l, i) => Lane(l, builds[i], lab, hand => { if (hand || now === 'all') open(i, true); else if (side()) open('all'); }));
+    const gentle = b => moving && b.bytes <= BIG;
 
-    function addFree(box) {
-      if (!$('.free', box)) { const f = document.createElement('button'); f.type = 'button'; f.className = 'free'; f.textContent = 'Let go (Esc)'; box.append(f); }
-      return box;
+    // k: a lane's number, 'film', 'all' side by side, or null = all the same width and nothing running
+    function open(k, hand) {
+      now = k; byHand = !!hand; turn++;
+      const one = typeof k === 'number';
+      lanes.forEach((l, i) => l.show(k === 'all' || k === i, one ? k !== i : k === 'film'));
+      if (film) {
+        film.classList.toggle('open', k === 'film'); film.classList.toggle('shut', k !== 'film');
+        $('.who', film).setAttribute('aria-pressed', String(k === 'film' || wide.matches));
+      }
+      row.classList.toggle('some', one || k === 'film');
+      tell(); reel();
+      if (!hand || !one) return wake();
+      claim(); count('play/' + builds[k].id + '/' + builds[k].model);
+      if (page) history.replaceState(null, '', '#' + builds[k].model);
+      if (builds[k].bytes <= BIG) lanes[k].start();
     }
-    function tell() {   // what is said around the stage follows what is on it
-      const b = builds()[now], short = el.dataset.view === 'short';
-      $('.made b', el).textContent = b.name; $('.look', el).textContent = b.look; $('.line', el).textContent = b.line;
-      $('[data-full]', el).href = b.play;
-      $$('button[data-i]', bar).forEach((x, i) => {
-        x.setAttribute('aria-pressed', String(together || (i === now && (!short || wide.matches))));
-        const pic = $('img', x), t = builds()[i]; if (pic && t && t.still) pic.src = t.still;
-      });
-      const f = $('[data-short]', bar); if (f) f.setAttribute('aria-pressed', String(short));
-      if (all) all.textContent = together ? 'One at a time' : all.dataset.label;
-      el.classList.toggle('together', together);
-    }
+    function claim() { labs.forEach(x => { if (x !== me) x.rest(); }); }
     async function wake() {   // start what is on screen and may start by itself, one after another
-      const me = ++turn;
-      for (const p of panes.slice()) {
-        if (me !== turn || !seen || !loaded) return;   // a newer call has taken over
-        if (!p.busy && gentle(p.build)) await p.start();
+      const t = ++turn;
+      if (!seen || !loaded || !moving || labs.some(x => x !== me && x.held())) return;
+      if (now === null) {
+        if (mode !== 'all') return;
+        // the front page on a phone: three pictures first, then the first lane opens once its build has arrived
+        try { await lab.buildUrl(builds[first]); await wait(700); } catch (_) { return; }
+        if (t === turn && now === null && seen && moving) open(first);
+        return;
+      }
+      for (const l of lanes) {
+        if (t !== turn || !seen || !moving) return;   // a newer call has taken over
+        if (l.el.classList.contains('open') && !l.busy && gentle(l.build)) { claim(); await l.start(); }
       }
     }
-    function apart() {
-      if (!together) return;
-      together = false; panes.forEach(p => p.stop());
-      live.textContent = ''; live.append(single.box); live.classList.remove('all'); panes = [single];
+    function tell() {   // on a prompt's page, the words under the lanes follow the open lane
+      if (!page) return;
+      const b = builds[typeof now === 'number' ? now : first], filmed = $('[data-filmed]');
+      $('.made').hidden = now === 'film' || now === 'all'; if (filmed) filmed.hidden = now !== 'film';
+      $('[data-name]').textContent = b.name; $('[data-look]').textContent = b.look; $('[data-line]').textContent = b.line;
+      if (all) all.textContent = now === 'all' ? 'One at a time' : all.dataset.label;
     }
-    function join() {   // big screens only: every AI's build side by side, each under its own button
-      panes.forEach(p => p.stop()); together = true; el.dataset.view = 'live';
-      live.textContent = ''; live.classList.add('all'); live.style.setProperty('--n', builds().length);
-      panes = builds().map(b => {
-        const fig = document.createElement('figure'), cap = document.createElement('figcaption'), box = single.box.cloneNode(true), line = document.createElement('span');
-        line.className = 'line'; line.textContent = b.line; cap.append(b.look + ' ', line); fig.append(box, cap); live.append(fig);
-        const p = Pane(box, lab); p.set(b); return p;
+    const all = page ? $('[data-all]') : null;
+    if (all) {
+      all.dataset.label = all.textContent;
+      all.addEventListener('click', async () => {
+        if (now === 'all') return open(first, true);
+        open('all'); byHand = true; claim();
+        if (!moving) for (const l of lanes) if (now === 'all' && l.build.bytes <= BIG) await l.start();   // paused, but asked for
       });
-      tell(); wake();
     }
-    function choose(i, byHand) {
-      apart(); now = i;
-      if (byHand) el.dataset.view = 'live';
-      single.set(builds()[i]); tell(); reel();
-      if (!byHand) return wake();
-      if (onPromptPage) history.replaceState(null, '', '#' + builds()[i].model);
-      if (builds()[i].bytes <= BIG) single.start();
-      count('play/' + builds()[i].id + '/' + builds()[i].model);
-    }
-
-    let reel = () => {};
-    const all = on('[data-all]', () => { if (together) choose(now, true); else join(); });
-    if (all) all.dataset.label = all.textContent;
-    bar.addEventListener('click', e => {
-      const b = e.target.closest('button'); if (!b) return;
-      if (b.hasAttribute('data-short')) { el.dataset.view = 'short'; single.stop(); tell(); reel(); } else choose(+b.dataset.i, true);
-    });
-    bar.addEventListener('keydown', e => {
-      const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key]; if (!d) return;
-      const row = $$('button', bar).filter(b => b.offsetParent), i = row.indexOf(document.activeElement); if (i < 0) return;
-      e.preventDefault(); row[(i + d + row.length) % row.length].focus();
-    });
-    on('[data-again]', () => { if (film && film.isConnected && el.dataset.view === 'short' && !wide.matches) { $('video', film).currentTime = 0; reel(); } else panes.forEach(p => p.start()); });
-    on('[data-next]', () => {
-      at = (at + 1) % sets.length; const s = sets[at], many = together;
-      $('[data-words]', el).textContent = s.words; $('[data-page]', el).href = s.page; now = s.first || 0;
-      if (many) join(); else { choose(now, false); if (!single.busy && builds()[now].bytes <= BIG) single.start(); }
-      count('another/' + s.id);
-    });
-    wide.addEventListener('change', () => { if (!wide.matches && together) choose(now, false); else tell(); });
 
     // the film: silent and by itself while on screen, sound on a tap
-    if (film) {
+    if (film && film.hasAttribute('data-local') && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) { film.remove(); film = null; }
+    if (!film) el.classList.remove('has-film');
+    else {
       const v = $('video', film), snd = $('.sound', film);
-      const drop = () => { film.remove(); el.classList.remove('has-short'); const f = $('[data-short]', bar); if (f) f.remove(); reel = () => {}; if (el.dataset.view === 'short') { el.dataset.view = 'live'; tell(); } };
-      if (film.hasAttribute('data-local') && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) drop();
-      else {
-        film.hidden = false; v.controls = calm; v.addEventListener('error', drop);
-        let inView = false;
-        reel = () => { if (inView && film.offsetParent && !calm && !saving) v.play().catch(() => { v.controls = true; }); else v.pause(); };
-        new IntersectionObserver(es => { inView = es[es.length - 1].isIntersecting; reel(); }, { threshold: .3 }).observe(film);
-        const flip = () => { v.muted = !v.muted; snd.textContent = v.muted ? 'Tap for sound' : 'Mute'; if (v.paused) v.play().catch(() => {}); };
-        snd.addEventListener('click', flip); v.addEventListener('click', () => { if (!v.controls) flip(); });
-      }
+      let inView = false, asked = false;
+      const showing = () => wide.matches || film.classList.contains('open');
+      film.hidden = false; v.controls = false;
+      reel = () => {
+        if (!film) return;
+        const run = inView && showing() && (moving || asked);
+        if (run) v.play().catch(() => {}); else v.pause();
+        snd.textContent = !run && !(moving || asked) ? 'Play the short' : v.muted ? 'Tap for sound' : 'Mute';
+      };
+      const tap = () => {
+        if (!showing()) return open('film');
+        if (!moving && !asked) { asked = true; v.muted = false; } else v.muted = !v.muted;
+        reel();
+      };
+      film.addEventListener('click', tap);
+      new IntersectionObserver(es => { inView = es[es.length - 1].isIntersecting; reel(); }, { threshold: .3 }).observe(film);
+      v.addEventListener('error', () => {   // the film is gone: no empty lane
+        if (!film) return;
+        film.remove(); film = null; el.classList.remove('has-film'); if (now === 'film') open(first);
+      });
     }
 
+    const me = {
+      rest() { byHand = false; turn++; lanes.forEach(l => l.stop()); },
+      held: () => byHand && seen,
+      nudge: () => { if (seen) wake(); },
+      pause() { if (!moving) me.rest(); reel(); wake(); }
+    };
+    labs.push(me);
     new IntersectionObserver(es => {
       const e = es[es.length - 1]; clearTimeout(away);
-      if (e.intersectionRatio >= .3) { seen = true; wake(); }
-      else if (!e.isIntersecting) { seen = false; away = setTimeout(() => panes.forEach(p => p.stop()), 2500); }   // off screen: stop using the battery
-    }, { threshold: [0, .3] }).observe(live);
+      if (e.intersectionRatio >= .3) { if (!seen) { seen = true; wake(); } }
+      else if (!e.isIntersecting) {   // off screen: stop using the battery, and let whatever is on screen have its turn
+        seen = false; away = setTimeout(me.rest, 2500); labs.forEach(x => { if (x !== me) x.nudge(); });
+      }
+    }, { threshold: [0, .3] }).observe(row);
     if (!loaded) addEventListener('load', () => { loaded = true; setTimeout(wake, 200); });
+    wide.addEventListener('change', () => {
+      if (now === 'all' && !wide.matches) open(first); else if (now === 'film' && wide.matches) open(first); else reel();
+    });
 
-    const asked = onPromptPage && builds().findIndex(b => '#' + b.model === decodeURIComponent(location.hash));
-    if (onPromptPage && asked >= 0) { el.dataset.view = 'live'; now = asked; }
-    single.set(builds()[now]); tell();
-    // the front page shows every AI's result at once where there is room and power for it
-    if (el.hasAttribute('data-together') && wide.matches && mouse.matches && !calm && !saving && (navigator.hardwareConcurrency || 8) >= 4) join();
+    const asked = page ? builds.findIndex(b => '#' + b.model === decodeURIComponent(location.hash)) : -1;
+    if (asked >= 0) open(asked);
+    else if (mode === 'one') open(film && !wide.matches ? 'film' : first);
+    else open(side() ? 'all' : null);
+  }
+
+  // ------------------------------------------------------------ one button that stops everything that moves
+  const pause = $('.pause');
+  if (pause) {
+    const show = () => {
+      pause.setAttribute('aria-pressed', String(!moving)); pause.lastElementChild.textContent = moving ? 'Pause' : 'Play';
+      pause.setAttribute('aria-label', moving ? 'Pause everything that moves' : 'Let things play by themselves');
+    };
+    show();
+    pause.addEventListener('click', () => { moving = !moving; memory.set(!moving); show(); labs.forEach(l => l.pause()); });
+  }
+
+  // ------------------------------------------------------------ the front page types its prompt out, once
+  const typed = $('[data-typed]');
+  if (typed && moving && scrollY < 200) {
+    const said = $('.in', typed), rest = $('.to', typed), line = said.textContent, t0 = performance.now();
+    (function type() {
+      const n = moving ? Math.round(line.length * Math.min(1, (performance.now() - t0) / 1300)) : line.length;
+      said.textContent = line.slice(0, n); rest.textContent = line.slice(n);
+      if (n < line.length) requestAnimationFrame(type);
+    })();
   }
 
   // ------------------------------------------------------------ copy, unfold, surprise
@@ -219,7 +262,7 @@
       toast(c.dataset.done); count(c.dataset.event); return;
     }
     const u = e.target.closest('[data-unfold]');
-    if (u) { u.closest('section').querySelector('.said').classList.remove('long'); u.remove(); return; }
+    if (u) { $('.long').classList.remove('long'); u.remove(); return; }
     const r = e.target.closest('[data-random]');
     if (r) {
       const s = await (await fetch(r.dataset.random + 'api/v1/search.json')).json(), all = s.episodes || s.newest;

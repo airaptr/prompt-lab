@@ -27,6 +27,11 @@ def J(o):
     return json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
 
 
+def lang(text):
+    """A language tag for the few prompts that are not in English, so screen readers and fonts get them right."""
+    return ' lang="ja"' if re.search("[\u3040-\u30ff]", text) else ' lang="zh"' if re.search("[\u4e00-\u9fff]", text) else ""
+
+
 def write_text(path, text):
     old = None
     if os.path.exists(path):
@@ -231,7 +236,7 @@ def facts(b):
     if b.get("credits"): out.append(f"{b['credits']} AI credits")
     if b.get("context"): out.append(f"{b['context']} context")
     if b.get("effort"): out.append(f"{b['effort']} effort")
-    if not b.get("time") and not b.get("credits"): out.append("time and credits not recorded")
+    if not b.get("time") and not b.get("credits"): out.append("Time and credits not recorded")
     return " \u00b7 ".join(out)
 
 
@@ -251,9 +256,17 @@ def split_name(name):
 
 # ---------------------------------------------------------------- shared pieces of HTML
 
-ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' "
-        "font-size='90'%3E%E2%9A%97%3C/text%3E%3C/svg%3E")
 COUNTER = '<script data-goatcounter="https://airaptr.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>'
+BARS = '<path fill="{0}" d="M1 0h7v22H1z"/><path fill="{1}" d="M10 0h7v22h-7z"/><path fill="{2}" d="M19 0h7v22h-7z"/><path fill="{3}" d="M0 8h27v6H0z"/>'
+LOGO = '<svg viewBox="0 0 27 22" aria-hidden="true">' + BARS.format("var(--c0)", "var(--c1)", "var(--c2)", "currentColor") + "</svg>"
+ICON = "data:image/svg+xml," + ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='-2 -4 31 30'><path fill='#f3f0e7' d='M-2-4h31v30H-2z'/>"
+                                + BARS.format("#ff7f50", "#3fd39d", "#8aa4ff", "#14120e").replace('"', "'") + "</svg>").replace("#", "%23").replace("<", "%3C").replace(">", "%3E")
+PLAY = '<svg viewBox="0 0 13 15" aria-hidden="true"><path fill="currentColor" d="M0 0l13 7.5L0 15z"/></svg>'
+ARROW = '<svg viewBox="0 0 20 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" d="M0 8h17M10.5 1.5L17 8l-6.5 6.5"/></svg>'
+AGAIN = '<svg viewBox="0 0 20 15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" d="M5.2 3.3A5.7 5.7 0 1 0 10 1.7"/><path fill="currentColor" d="M10.5-1.5v6.4L5 1.7z"/></svg>'
+FULL = '<svg viewBox="0 0 20 15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" d="M12.5 1.4h6v5M7.5 13.6h-6v-5M18.5 1.4l-6 4.6M1.5 13.6l6-4.6"/></svg>'
+CLOSE = '<svg viewBox="0 0 20 15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="3" d="M4.5 2l11 11M15.5 2l-11 11"/></svg>'
+CLICK = '<span class="touch">Touch</span><span class="mouse">Click</span>'
 
 
 class Site:
@@ -264,6 +277,7 @@ class Site:
         self.pages = m["pages_base"].rstrip("/")
         self.models = [x["model"] for x in m["models"]]
         self.names = {x["model"]: x["name"] for x in m["models"]}
+        self.n = NUMBER.get(len(self.models), str(len(self.models)))
         self.by = {r["id"]: r for r in recs}
         self.stills = {k: v for k, v in load("stills/stills.json", {}).get("stills", {}).items()
                        if os.path.exists(os.path.join(ROOT, v["file"]))}
@@ -271,17 +285,21 @@ class Site:
         self.near = related(recs)
         self.year = max([r.get("added", "")[:4] for r in recs] + [""])
         self.ver = {f: hashlib.sha256(open(os.path.join(ROOT, f), "rb").read()).hexdigest()[:8] for f in ("site.css", "site.js", "sdk.js")}
+        # manifest "featured": prompts to show first, as ids or {"id": ..., "say": "a piece of the prompt, word for word"}
+        self.best = [(x, "") if isinstance(x, str) else (x["id"], x.get("say", "")) for x in m.get("featured", [])]
+        self.best = [(self.by[i], say) for i, say in self.best if i in self.by] or [(r, "") for r in list(reversed(recs))[:4]]
 
-    def tone(self, model):
-        return f"ai{self.models.index(model) % 6}" if model in self.models else "aix"
+    def lane(self, model):
+        return f"L{self.models.index(model) % 6}" if model in self.models else "Lx"
 
-    def still(self, r, model=None):
-        """(file, model that made it) of a prompt's picture, or of one AI's picture; None when there is none."""
+    def still(self, r, model=None, tall=False):
+        """(file, model that made it) of a prompt's picture, or of one AI's own picture; None when there is none."""
         s = self.stills.get(r["id"])
         if not s: return None
-        if model is None or s["model"] == model: return s["file"], s["model"]
-        one = s.get("each", {}).get(model)
-        return (one["file"], model) if one and os.path.exists(os.path.join(ROOT, one["file"])) else None
+        if model is None: return s["file"], s["model"]
+        one = s.get("tall" if tall else "each", {}).get(model)
+        if one and os.path.exists(os.path.join(ROOT, one["file"])): return one["file"], model
+        return (s["file"], model) if s["model"] == model and not tall else None
 
     def head(self, title, desc, path, up, image=None, image_alt="", kind="website", extra="", first=""):
         url, img = f"{self.pages}/{path}", f"{self.pages}/{image or 'stills/share.jpg'}"
@@ -290,8 +308,8 @@ class Site:
 <html lang="en">
 <head>
 <meta charset="utf-8">{first}
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{E(title)}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{E(title)}{"" if "Prompt Lab" in title else " &middot; Prompt Lab"}</title>
 <meta name="description" content="{E(desc)}">
 <link rel="canonical" href="{E(url)}">
 <meta property="og:site_name" content="Prompt Lab">
@@ -302,10 +320,11 @@ class Site:
 <meta property="og:image" content="{E(img)}">
 <meta property="og:image:width" content="{w}">
 <meta property="og:image:height" content="{h}">
-<meta property="og:image:alt" content="{E(image_alt or 'Prompt Lab: same prompt, three AIs, one try each')}">
+<meta property="og:image:alt" content="{E(image_alt or f'Prompt Lab: same prompt, {self.n} AIs, one try each')}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0c0c12" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f3f0e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://raw.githubusercontent.com" crossorigin>
 <link rel="icon" href="{ICON}">
 <link rel="alternate" type="application/atom+xml" title="Prompt Lab episodes" href="{up}api/v1/episodes.atom">{extra}
 <link rel="stylesheet" href="{up}site.css?v={self.ver['site.css']}">
@@ -313,18 +332,21 @@ class Site:
 </head>
 """
 
-    def top(self, up, here=""):
-        ais = "".join(f'<a href="{up}m/{E(x)}/"{" aria-current=page" if x == here else ""}>{E(split_name(self.names[x])[1])}</a>' for x in self.models)
-        return f"""<a class="skip" href="#main">Skip to the page</a>
-<header class="top"><a class="logo" href="{up or './'}"><span aria-hidden="true">&#9879;</span> Prompt Lab</a>
-<nav aria-label="Site"><a href="{up or './'}#all">All prompts</a><span class="ais">{ais}</span><button type="button" class="needs-js" data-random="{up}">Surprise me</button></nav></header>
+    def top(self, up, here="", skip="play"):
+        home = up or "./"
+        ais = "".join(f'<a href="{up}m/{E(x)}/"{" aria-current=page" if x == here else ""}>{E(self.names[x])}</a>' for x in self.models)
+        return f"""<a class="skip" href="#{skip}">Skip to the results</a>
+<header class="bar"><a class="brand d" href="{home}">{LOGO}Prompt Lab</a>
+<nav aria-label="Site"><span class="ais">{ais}</span><a href="{home}#all">All prompts</a><button type="button" class="pause needs-js" aria-pressed="false" aria-label="Pause everything that moves"><i></i><span>Pause</span></button></nav></header>
 """
 
-    def foot(self, up, more=""):
-        return f"""<footer class="foot">
-<p><b>How it works.</b> We give one prompt to {NUMBER.get(len(self.models), len(self.models))} AIs, word for word, once each, and publish whatever comes back. We don&rsquo;t pick the best of several tries and we don&rsquo;t name a winner. Times and AI credits are the ones recorded for each run.</p>
-<p><a href="{REPO}/discussions/new?category=ideas">Suggest a prompt</a> &middot; <a href="{up or './'}#all">All prompts</a> &middot; <a href="{up}play.html">Full-screen player</a> &middot; <a href="{up}llms.txt">Data for AIs</a> &middot; <a href="{up}api/v1/episodes.atom">Feed</a> &middot; <a href="{REPO}">Code</a>{more}</p>
-</footer>
+    def foot(self, up):
+        home = up or "./"
+        return f"""<footer class="foot"><h2>How it works</h2>
+<ol><li><b class="d">Someone has an idea</b>Often from a post, always with a link back to it. Or we write one ourselves.</li>
+<li><b class="d">{self.n.capitalize()} AIs get the same words</b>{E(", ".join(self.names[x] for x in self.models[:-1]))} and {E(self.names[self.models[-1]])}. One try each, not picked from several.</li>
+<li><b class="d">Whatever comes back goes up</b>We never name a winner. You can, on each prompt&rsquo;s own page.</li></ol>
+<nav aria-label="More"><a href="{home}#all">All prompts</a>{"".join(f'<a href="{up}m/{E(x)}/">{E(self.names[x])}</a>' for x in self.models)}<a href="{up}play.html">Full-screen player</a><a href="{REPO}/discussions/new?category=ideas">Suggest a prompt</a><a href="{up}api/v1/episodes.atom">Feed</a><a href="{up}llms.txt">Data for AIs</a><a href="{REPO}">Everything on GitHub</a></nav></footer>
 <div id="toast" role="status" aria-live="polite"></div>
 <script src="{up}sdk.js?v={self.ver['sdk.js']}"></script>
 <script src="{up}site.js?v={self.ver['site.js']}"></script>
@@ -333,92 +355,89 @@ class Site:
 </html>
 """
 
-    # a prompt with no picture yet shows its own words, big, on its theme's colour
-    def words(self, r, text=None, n=110):
-        text = text or quote(r, n)
-        length = "s" if len(text) < 60 else "m" if len(text) < 95 else "l"
-        return f'<span class="words {length} t-{theme(r)}"><q>{E(text)}</q></span>'
+    # ------------------------------------------------------------ cards
 
     def card(self, r, up, eager=False):
         pic = self.still(r)
         if pic:
-            made = split_name(self.names.get(pic[1], pic[1]))[1]
+            who = split_name(self.names.get(pic[1], pic[1]))
             face = (f'<img src="{up}{E(pic[0])}" width="480" height="360" alt="" decoding="async"{"" if eager else " loading=lazy"}>'
-                    f'<span class="by {self.tone(pic[1])}">{E(made)}</span>')
-        else:
-            face = self.words(r)
+                    f'<span class="mark d {self.lane(pic[1])}">{E(who[0] or who[1])}</span>')
+        else:       # no picture yet: the prompt itself, as if just typed
+            text = quote(r, 105)
+            face = f'<span class="tile{" s" if len(text) < 62 else ""} L{r["ep"] % 3}"><q{lang(text)}>{E(text)}</q></span>'
         when = day(added(r), True) if added(r) else ""
         if when.endswith(self.year): when = when[:-5]     # this year goes without saying
-        return (f'<a href="{up}p/{r["id"]}/"><span class="pic">{face}</span><b>{E(r["title"])}</b>'
+        return (f'<a href="{up}p/{r["id"]}/"><span class="pic">{face}</span><b class="d">{E(r["title"])}</b>'
                 f'<small>{E(byline(r, self.pages, short=True))}{" &middot; " + when if when else ""}</small></a>')
 
-    # ------------------------------------------------------------ the live stage
+    # ------------------------------------------------------------ the lanes
 
     def build(self, r, b, up, label=None):
-        pic = self.still(r, b["model"])
+        """What site.js needs to run one build. label replaces the AI's name on the lane (an AI's page has one lane per prompt)."""
         a, z = label or split_name(b["name"])
-        return {"id": r["id"], "model": b["model"], "name": b["name"], "a": a, "z": z, "tone": self.tone(b["model"]),
-                "url": b["url"], "sha256": b["sha256"], "path": b["path"], "bytes": b["bytes"], "title": r["title"],
-                "look": b.get("look") or "", "line": facts(b) + (". " + one_try(b) if one_try(b) else "."),
-                "still": up + pic[0] if pic else "", "play": f"{up}play.html#{r['id']}/{b['model']}"}
+        wide, tall = self.still(r, b["model"]), self.still(r, b["model"], tall=True)
+        return {"id": r["id"], "model": b["model"], "name": b["name"], "a": a, "z": z, "lane": self.lane(b["model"]), "title": r["title"],
+                "url": b["url"], "sha256": b["sha256"], "path": b["path"], "bytes": b["bytes"], "look": b.get("look") or "",
+                "line": facts(b) + ("." if not one_try(b) else ". " + one_try(b)), "play": f"{up}play.html#{r['id']}/{b['model']}",
+                "wide": up + wide[0] if wide else "", "tall": up + tall[0] if tall else ""}
 
-    def poster(self, b, eager=True):
-        if b["still"]:
-            return (f'<img src="{E(b["still"])}" width="480" height="360" alt="{E("What " + b["name"] + " built: " + b["look"])}"'
-                    f' decoding="async"{" fetchpriority=high" if eager else ""}>')
-        return f'<span class="words m {b["tone"]}"><small>{E(b["name"])} made</small>{E(b["look"] or b["title"])}</span>'
-
-    def stage(self, b):
-        return f"""<div class="stage {b['tone']}" data-state="still">
-<div class="poster">{self.poster(b)}</div>
-<a class="over needs-js" href="{E(b['play'])}"><span class="chip">Play</span></a>
-<p class="say" role="status"></p>
+    def one_lane(self, b, i, on, eager):
+        name = f"{b['name']}: {b['title']}"
+        load_ = " fetchpriority=high" if eager else " loading=lazy"
+        if b["wide"]:
+            img = f'<img src="{E(b["wide"])}" width="480" height="360" alt="{E("What " + b["name"] + " built: " + b["look"])}" decoding="async"{load_}>'
+            if b["tall"]: img = f'<picture><source media="(max-width: 759px)" srcset="{E(b["tall"])}" width="360" height="640">{img}</picture>'
+        else:
+            img = f'<span class="said d{" long-look" if len(b["look"]) > 62 else ""}"><small>{E(b["name"])} made this</small>{E(b["look"])}</span>'
+        return f"""<div class="lane {b['lane']}{on}" data-i="{i}">
+<div class="head"><button type="button" class="who" aria-pressed="{'true' if 'open' in on else 'false'}" aria-label="{E(name)}">{PLAY}<span class="nm"><b class="d">{E(b['a'] or b['z'])}</b>{f"<small>{E(b['z'])}</small>" if b['a'] else ""}</span></button><button type="button" class="tool again needs-js" aria-label="Start again">{AGAIN}<span>Again</span></button><a class="tool full needs-js" href="{E(b['play'])}">{FULL}<span>Full screen</span></a><button type="button" class="tool free needs-js">{CLOSE}<span>Let go</span></button></div>
+<div class="box" data-state="still"><div class="poster">{img}</div><a class="over needs-js" href="{E(b['play'])}"><span class="tag">{PLAY}<span>Play</span></span></a><p class="say" role="status"></p></div>
 </div>"""
 
-    def switch(self, builds, first, short=False, name="Choose whose build to play"):
-        pics = all(b["still"] for b in builds) and (not short or short.get("poster"))
-        img = lambda src: f'<img src="{E(src)}" alt="" width="480" height="360" decoding="async">' if pics else ""
-        film = f'<button type="button" class="film" data-short aria-pressed="true">{img(short.get("poster"))}<small>Watch</small><b>Short</b></button>' if short else ""
-        return f'<div class="switch needs-js{" pics" if pics else ""}" role="group" aria-label="{name}">{film}' + "".join(
-            f'<button type="button" class="{b["tone"]}" data-i="{i}" aria-pressed="{"true" if i == first and not short else "false"}">{img(b["still"])}'
-            f'<small>{E(b["a"])}</small><b>{E(b["z"])}</b></button>' for i, b in enumerate(builds)) + "</div>"
-
-    def lab(self, sets, up, film="", short=None, says="", tools="", side_by_side=False, name="Choose whose build to play"):
-        """The switch, the stage and what is said about the build on it. site.js runs it; sets[0] is what it starts with."""
-        s = sets[0]; b = s["builds"][s["first"]]
-        return f"""<section class="lab{' has-short' if film else ''}" data-base="{up}" data-view="{'short' if film else 'live'}"{' data-together' if side_by_side else ''} aria-label="The results, playing">
-{says}{self.switch(s['builds'], s['first'], short, name)}
-{film}<div class="live">
-{self.stage(b)}
+    def lanes(self, builds, up, first=0, start="one", film="", eager=True, name="The results, one lane per AI"):
+        """start: "one" opens lane `first` and plays it once it is on screen; "all" plays every lane side by side where there is
+        room (big screens) and one after opening it elsewhere; "none" waits for a touch."""
+        some = start == "one"
+        cls = lambda i: (" shut" if film or i != first else " open") if some else ""
+        return f"""<div class="lab{' has-film' if film else ''}" data-up="{up}" data-start="{start}" data-first="{first}">
+<div class="lanes{' some' if some else ''}" role="group" aria-label="{E(name)}">
+{film}{"".join(self.one_lane(b, i, cls(i), eager and (start == "all" or i == first)) for i, b in enumerate(builds))}
 </div>
-<div class="under"><p class="made"><b>{E(b['name'])}</b> <span class="look">{E(b['look'])}</span> <span class="line">{E(b['line'])}</span></p>
-<p class="tools needs-js">{tools}<a data-full href="{E(b['play'])}">Full screen</a></p></div>
-<noscript><p class="note">The results are small programs, so they need JavaScript to play here. Everything else on this page works without it.</p></noscript>
-<script type="application/json">{J(sets)}</script>
-</section>
+<script type="application/json">{J(builds)}</script></div>
 """
 
-    def copy(self, target, label, done, event):
-        return f'<button type="button" class="btn needs-js" data-copy="{target}" data-done="{E(done)}" data-event="{E(event)}">{E(label)}</button>'
+    def copy(self, target, label, done, event, cls="btn"):
+        return f'<button type="button" class="{cls} needs-js" data-copy="{target}" data-done="{E(done)}" data-event="{E(event)}">{E(label)}</button>'
+
+    def fit(self, title):
+        """Type size for a headline: long titles get smaller letters so the results stay on the first screen."""
+        n = max(1, len(title))     # about two lines on a phone and one beside the byline on a laptop
+        return f'style="--fs:{min(17, 380 / n):.1f}vw;--fw:{min(8, 175 / n):.1f}vw"'
 
 
 # ---------------------------------------------------------------- one page per prompt
 
 def short_film(site, r, up):
-    """The vertical film, when shorts/shorts.json has one. A path instead of an https URL is for local testing:
-    the page keeps it hidden unless it is opened on this computer, because films are not in this repo."""
+    """(lane with the vertical film, address of the film or ""), when shorts/shorts.json has one. A path instead of an https
+    address is for local testing: the page keeps it hidden unless it is opened on this computer, because films are not in this repo."""
     s = site.shorts.get(r["id"])
-    if not s: return "", None
+    if not s: return "", ""
     web, poster = s["mp4"].startswith("https://"), s.get("poster") or ""
     if poster and not poster.startswith("https://"): poster = up + poster
-    sec = f"{float(s['seconds']):.0f} seconds" if s.get("seconds") else ""
-    html_ = f"""<figure class="short"{'' if web else ' data-local hidden'}>
-<video src="{E(s['mp4'] if web else up + s['mp4'])}"{f' poster="{E(poster)}"' if poster else ''} muted loop playsinline controls preload="{'metadata' if web else 'none'}" aria-label="{E('Short film: ' + (s.get('title') or r['title']))}"></video>
-<button type="button" class="sound needs-js">Tap for sound</button>
-<figcaption>{E(s.get('title') or r['title'])}{', ' + sec if sec else ''}</figcaption>
-</figure>
-"""
-    return html_, {"poster": poster, "url": s["mp4"] if web else ""}
+    sec = f", {float(s['seconds']):.0f} seconds" if s.get("seconds") else ""
+    label = f"Short film{sec}: {s.get('title') or r['title']}"
+    return f"""<div class="lane film open"{'' if web else ' data-local hidden'}>
+<div class="head"><button type="button" class="who" aria-pressed="true" aria-label="{E(label)}">{PLAY}<span class="nm"><b class="d">The short</b></span></button></div>
+<div class="box"><video src="{E(s['mp4'] if web else up + s['mp4'])}"{f' poster="{E(poster)}"' if poster else ''} width="1080" height="1920" muted loop playsinline controls preload="{'metadata' if web else 'none'}" aria-label="{E(label)}"></video><button type="button" class="tag sound needs-js">Tap for sound</button></div>
+</div>""", s["mp4"] if web else ""
+
+
+def marked(prompt, piece):
+    """The whole prompt, with the piece that says it in one line picked out. Nothing is added or changed."""
+    words = piece.strip("\u2026").split()
+    m = re.search(r"\s+".join(re.escape(w) for w in words), prompt) if len(words) > 3 else None
+    return E(prompt) if not m else E(prompt[:m.start()]) + "<mark>" + E(m.group(0)) + "</mark>" + E(prompt[m.end():])
 
 
 def prompt_page(site, r):
@@ -428,83 +447,84 @@ def prompt_page(site, r):
     pic, src, when = site.still(r), source(r, pages), added(r)
     builds = [site.build(r, b, up) for b in r["builds"]]
     first = next((i for i, b in enumerate(r["builds"]) if pic and b["model"] == pic[1]), 0)
-    desc = f"One prompt, {n} AIs, one try each: {', '.join(names[:-1])} and {names[-1]}. Play what each one built, right in your browser." if len(names) > 1 \
+    made = builds[first] if pic else None
+    desc = f"Same prompt, {n} AIs, one try each: {', '.join(names[:-1])} and {names[-1]}. Play what each one built, right in your browser." if len(names) > 1 \
         else f"One prompt, one try: play what {names[0]} built, right in your browser."
-    made = next((b for b in builds if pic and b["model"] == pic[1]), None)
+    film, film_url = short_film(site, r, up)
 
-    by = [f'<span>{E(byline(r, pages))}</span>']
-    if src: by.append(f'<a href="{E(src[1])}">{E(src[0])}</a>')
-    if when: by.append(f'<span>added {"here " if src else ""}{day(when, True)}</span>')
-
-    tools = '<button type="button" data-again>Start again</button>'
-    if len(builds) > 1: tools += f'<button type="button" data-all>All {n} at once</button>'
-    if r.get("video_id"): tools += f'<a href="{E(r["short_url"])}">Short on YouTube</a>'
-    rows = "".join(f"""<li class="{b['tone']}"><h3><a href="{up}m/{E(b['model'])}/">{E(b['name'])}</a></h3>
-<p>{E(b['look'])}</p>
-<p class="line">{E(b['line'])}</p>
-<p><a href="{E(b['play'])}">Open it full screen</a></p></li>
-""" for b in builds)
-
-    picks = "".join(f'<li class="{b["tone"]}"><span aria-hidden="true">{REACT[b["model"]]}</span> {E(b["name"])} <span class="votes" data-votes="{E(b["model"])}"></span></li>'
-                    for b in builds if REACT.get(b["model"]))
-    vote = f"""<section id="vote"><h2>Which one won?</h2>
-<p>You decide. We never pick a winner. This prompt has its own post on GitHub: open it and react with the emoji of the build you like best.</p>
-<ul class="picks" data-leader="{up}api/v1/leaderboard.json" data-id="{r['id']}">{picks}</ul>
-<p class="row"><a class="btn hot" href="{E(r['vote_url'])}">Vote on this prompt&rsquo;s post</a> <span class="fine" data-tally>You need a free GitHub account to react.</span></p></section>
-""" if r.get("vote_url") else ""
+    by = [f"<span>{E(byline(r, pages))}</span>"]
+    if src: by.append(f'<span><a href="{E(src[1])}">{E(src[0][0].upper() + src[0][1:])}</a></span>')
+    if when: by.append(f"<span>{'Added' if not src else 'Added here'} {day(when, True)}</span>")
 
     note = site.m.get("prompt_note", "")
-    cmds = "".join(f"""<div class="cmd {b['tone']}"><div class="row"><b>{E(b['name'])}</b>{site.copy(f'#cmd{i}', 'Copy the command', 'Command for ' + b['name'] + ' copied', 'copy-command/' + r['id'])}</div>
-<pre id="cmd{i}" tabindex="0" role="region" aria-label="Command for {E(b['name'])}">{E(run_command(b['model'], r['prompt'], note))}</pre></div>
-""" for i, b in enumerate(builds) if b["tone"] != "aix")
-
     long = len(r["prompt"]) > 900 or r["prompt"].count("\n") > 14
-    more = "".join(f"<li>{site.card(x, up)}</li>" for x in site.near[r["id"]])
-    turn = "".join(f'<a class="{c}" href="{up}p/{x["id"]}/"><small>{t}</small> {E(x["title"])}</a>'
+    cols = f' style="--n:{len(builds)}"'
+
+    def column(b, raw):
+        t = raw.get("time") or ""
+        big = f'<p class="time d{" t2" if len(t) > 8 else ""}">{E(t)}</p>' if t else '<p class="time t0 d">Time not recorded</p>'
+        rest = [f"<b>{E(raw['credits'])}</b> AI credits" if raw.get("credits") else "Credits not recorded"]
+        rest += [f"{E(raw[k])} {k}" for k in ("context", "effort") if raw.get(k)]
+        name = " ".join(f"<span>{E(x)}</span>" for x in split_name(b["name"]) if x)
+        name = f"<h3><a href=\"{up}m/{E(b['model'])}/\">{name}</a></h3>" if b["lane"] != "Lx" else f"<h3>{name}</h3>"
+        return (f'<li class="fact {b["lane"]}">{name}{big}<p>{"<br>".join(rest)}</p>' + (f"<p>{one_try(raw)}</p>" if one_try(raw) else "")
+                + f'<p>{E(b["look"])}</p><a class="full" href="{E(b["play"])}">Full screen<span class="sr">: {E(b["name"])}</span></a></li>\n')
+
+    votes = "".join(f'<li class="{b["lane"]}"><a href="{E(r["vote_url"])}"><i aria-hidden="true">{REACT[b["model"]]}</i><b class="d">{E(b["name"])}</b><small data-votes="{E(b["model"])}"></small></a></li>\n'
+                    for b in builds if REACT.get(b["model"])) if r.get("vote_url") else ""
+    vote = f"""<section class="vote" id="vote"><div class="strip"><h2>Which one won?</h2></div>
+<ul class="cols"{cols} data-leader="{up}api/v1/leaderboard.json" data-id="{r['id']}">
+{votes}</ul>
+<p class="plain">We never say. You can: each of these opens <a href="{E(r['vote_url'])}">this prompt&rsquo;s own discussion on GitHub</a>. React there with {' or '.join(filter(None, [", ".join(REACT[b["model"]] for b in builds[:-1] if REACT.get(b["model"])), REACT.get(builds[-1]["model"], "")]))} for the one you liked. <span data-tally></span></p></section>
+""" if votes else ""
+
+    cmds = "".join(f"""<div class="cmd {b['lane']}"><div class="top"><b class="d">{E(b['name'])}</b>{site.copy(f'#cmd{i}', 'Copy the command', 'Command for ' + b['name'] + ' copied', 'copy-command/' + r['id'], '')}</div>
+<details><summary>copilot --model {E(b['model'])} &hellip;</summary><pre id="cmd{i}">{E(run_command(b['model'], r['prompt'], note))}</pre></details></div>
+""" for i, b in enumerate(builds) if b["lane"] != "Lx")
+
+    more = "".join(f"<li>{site.card(x, up)}</li>\n" for x in site.near[r["id"]])
+    turn = "".join(f'<a class="{c}" href="{up}p/{x["id"]}/"><small>{t}</small><b class="d">{E(x["title"])}</b></a>'
                    for c, t, x in (("newer", "Newer", site.by.get(r.get("next"))), ("older", "Older", site.by.get(r.get("prev")))) if x)
-    film, short = short_film(site, r, up)
+    tube = f'<a href="{E(r["short_url"])}">Watch the Short on YouTube</a>' if r.get("video_id") else ""
+    b = builds[first]
 
     return site.head(f"{r['title']}: one prompt, {n} AIs", desc, f"p/{r['id']}/", up, pic and pic[0],
                      f"What {made['name']} built: {made['look']}" if made else "", "article",
                      f'\n<link rel="alternate" type="application/json" href="{up}api/v1/episodes/{r["id"]}.json">'
                      f'\n<link rel="alternate" type="text/markdown" href="{up}guide/{r["id"]}.md">'
-                     + (f'\n<meta property="og:video" content="{E(short["url"])}">' if short and short["url"] else "")
-                     ) + f"""<body class="prompt-page">
-{site.top(up)}<main id="main">
-<header class="intro">
-<h1>{E(r['title'])}</h1>
-<p class="sum">Same prompt, {n} AIs, one try each.</p>
-<p class="byline">{' &middot; '.join(by)}</p>
-</header>
-{site.lab([{"id": r["id"], "title": r["title"], "first": first, "builds": builds}], up, film, short, tools=tools)}
-<section id="prompt"><h2>The exact prompt</h2>
-<div class="said{' long' if long else ''}"><pre id="prompt-text" dir="auto">{E(r['prompt'])}</pre></div>
-<p class="row">{site.copy('#prompt-text', 'Copy the prompt', 'Prompt copied', 'copy-prompt/' + r['id'])}{'<button type="button" class="btn quiet needs-js" data-unfold>Show all of it</button>' if long else ''}</p>
-<p class="fine">Every AI also got this same short note at the end: &ldquo;{E(note)}&rdquo;</p></section>
-<section id="facts"><h2>What each AI made of it</h2>
-<ul class="facts">
-{rows}</ul></section>
-{vote}<section id="run"><h2>Run it yourself</h2>
-<ol class="steps">
-<li>Install <a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a>, type <code>copilot</code> in a terminal and sign in once.</li>
-<li>Make one empty folder per AI, open a terminal in it and paste that AI&rsquo;s command. The prompt and our note are already inside.</li>
-<li>Open the <code>index.html</code> it writes, and put yours next to ours.</li>
-</ol>
-{cmds}<p class="fine">The same steps on a page you can print: <a href="{up}guide/{r['id']}.html">step-by-step guide</a>. For your own AI: <a href="{up}guide/{r['id']}.md">plain text version</a>.</p></section>
-<section id="more"><h2>More like this</h2>
-<ul class="grid">{more}</ul></section>
+                     + (f'\n<meta property="og:video" content="{E(film_url)}">' if film_url else "")) + f"""<body class="prompt-page">
+{site.top(up)}<main>
+<div class="intro"><h1 {site.fit(r['title'])}>{E(r['title'])}</h1>
+<p class="by">{" ".join(by)}</p></div>
+<div class="strip same d">Same prompt, {n} AIs, one try each <small>{NUMBER.get(len(builds), str(len(builds))).capitalize()} real web pages came back. {CLICK} one to run it.</small></div>
+<section id="play" aria-label="The results">
+{site.lanes(builds, up, first, "one", film)}<div class="under"><p class="made" aria-live="polite"><b data-name>{E(b['name'])}</b> made this: <span data-look>{E(b['look'])}</span>. <span class="line" data-line>{E(b['line'])}</span></p>
+{'<p class="made" data-filmed hidden>The short cuts between all ' + n + '. Touch a name to run the real thing.</p>' if film else ''}<p class="row"><button type="button" class="btn needs-js" data-all>All {n} at once</button>{tube}</p></div>
+<noscript><p class="plain"><b>The results are made of JavaScript, so they need it to run.</b> Everything else on this page works without it.</p></noscript></section>
+<section class="band" id="prompt"><h2>The exact prompt</h2>
+<div class="words-box{' long' if long else ''}"><pre id="prompt-text"{lang(r['prompt'])}>{marked(r['prompt'], quote(r))}</pre></div>
+<p class="row">{site.copy('#prompt-text', 'Copy the prompt', 'Prompt copied', 'copy-prompt/' + r['id'], 'btn big')}{'<button type="button" class="btn needs-js" data-unfold>Show all of it</button>' if long else ''}</p>
+<p class="fine">All {n} AIs got these words. At the end we add one short note, the same for all of them: &ldquo;{E(note)}&rdquo;</p></section>
+<section id="facts"><h2 class="sr">What each run took</h2><ul class="cols"{cols}>
+{"".join(column(b, raw) for b, raw in zip(builds, r["builds"]))}</ul></section>
+{vote}<section class="run" id="run"><h2>Run it yourself</h2>
+<ol><li>Install <a href="https://github.com/github/copilot-cli">GitHub Copilot CLI</a>, type <code>copilot</code> in a terminal and sign in once.</li>
+<li>Make an empty folder for each AI and open a terminal in it.</li>
+<li>Paste that AI&rsquo;s command. The prompt is already inside.</li>
+<li>When it is done, open <code>index.html</code>. Yours will come out different.</li></ol>
+<div class="cmds"{cols}>
+{cmds}</div>
+<p class="fine" style="margin-top:14px">The same steps on one page you can print: <a href="{up}guide/{r['id']}.html">step-by-step guide</a>. To hand to your own AI: <a href="{up}guide/{r['id']}.md">plain text</a>.</p></section>
+<section class="wrap" id="more"><h2>More to play</h2>
+<ul class="grid">
+{more}</ul>
+<p class="row"><a class="btn" href="{up}?theme={theme(r)}#all">Everything in &ldquo;{E(THEME_NAME[theme(r)])}&rdquo;</a><button type="button" class="btn needs-js" data-random="{up}">Surprise me</button></p></section>
 <nav class="turn" aria-label="Next prompts">{turn}</nav>
 </main>
 {site.foot(up)}"""
 
 
 # ---------------------------------------------------------------- the front page
-
-def featured(site):
-    """The prompts to show first: the ids in the manifest's "featured" list, else the newest that have a picture."""
-    picked = [site.by[i] for i in site.m.get("featured", []) if i in site.by]
-    return picked or [r for r in reversed(site.recs) if site.still(r)][:4] or list(reversed(site.recs))[:4]
-
 
 def more_words(r, shown):
     """What the search box should find besides the words already on the card: each word of the prompt once, fillers left out."""
@@ -514,16 +534,16 @@ def more_words(r, shown):
                                   if w not in have and w not in STOP and (len(w) > 2 or re.search(r"\d", w))))
 
 
-def filters(site, recs, model=None):
+def filters(site, recs, model=None, up=""):
     count = collections.Counter(theme(r) for r in recs)
-    chips = f'<button type="button" data-theme="" aria-pressed="true">All <i>{len(recs)}</i></button>' + "".join(
+    chips = f'<button type="button" data-theme="" aria-pressed="true">Everything <i>{len(recs)}</i></button>' + "".join(
         f'<button type="button" data-theme="{k}" aria-pressed="false">{E(n)} <i>{count[k]}</i></button>' for k, n, _ in THEMES if count[k])
-    ai = "" if model else ('<label class="pick"><span>AI</span><select data-ai><option value="">Any AI</option>' + "".join(
+    ai = "" if model else ('<label class="pick"><span class="sr">What one AI made</span><select data-ai><option value="">Any AI</option>' + "".join(
         f'<option value="{E(x)}">{E(site.names[x])}</option>' for x in site.models) + "</select></label>")
     return f"""<form class="find needs-js" role="search" onsubmit="return false">
-<div class="row"><label class="seek"><span class="sr">Search the prompts</span><input type="search" name="q" placeholder="Search: train, ocean, game&hellip;" autocomplete="off" enterkeyhint="search"></label>{ai}</div>
+<div class="row"><label class="seek"><span class="sr">Search the prompts</span><input type="search" name="q" placeholder="Search: goat, rain, rocket" autocomplete="off" spellcheck="false" enterkeyhint="search"></label>{ai}<button type="button" class="btn" data-random="{up}">Surprise me</button></div>
 <div class="chips" role="group" aria-label="Theme">{chips}</div>
-<p class="fine" data-found role="status"></p>
+<output data-found></output>
 </form>"""
 
 
@@ -533,41 +553,39 @@ FORWARD = ("\n<script>(function(){function go(){if(/^#ep\\d/.test(location.hash)
 
 def front_page(site):
     recs = list(reversed(site.recs)); up = ""
-    n = NUMBER.get(len(site.models), str(len(site.models)))
-    best = featured(site)
-    sets = []
-    for r in best:
+
+    def lab(r, start, eager=False):
         pic = site.still(r)
-        sets.append({"id": r["id"], "title": r["title"], "words": quote(r, 160), "page": f"p/{r['id']}/",
-                     "first": next((i for i, b in enumerate(r["builds"]) if pic and b["model"] == pic[1]), 0),
-                     "builds": [site.build(r, b, up) for b in r["builds"]]})
-    says = f"""<div class="ask"><small>The prompt</small><q data-words>{E(sets[0]['words'])}</q></div>
-"""
-    tools = ('<button type="button" class="hot" data-next>Show me another</button>' if len(sets) > 1 else "") \
-        + f'<a data-page href="{E(sets[0]["page"])}">This prompt&rsquo;s page</a><button type="button" data-all>All {n} at once</button>'
+        first = next((i for i, b in enumerate(r["builds"]) if pic and b["model"] == pic[1]), 0)
+        return site.lanes([site.build(r, b, up) for b in r["builds"]], up, first, start, eager=eager, name=f"{r['title']}, one lane per AI")
+
+    top, say = site.best[0]
+    if say and say not in re.sub(r"\s+", " ", top["prompt"]): say = ""    # only words that are really in the prompt
+    typed = "\u2026" + say if say else quote(top)
+    rows = "".join(f"""<section class="pickrow"><h2 class="strip"><a href="p/{r['id']}/"><span>{E(r['title'])}</span>{ARROW}</a></h2>
+{lab(r, "none")}</section>
+""" for r, _ in site.best[1:])
+
     # what each AI made, in the order of site.models: search looks through it, and the AI filter shows it on the cards
     made = {r["id"]: [next((b.get("look") or "" for b in r["builds"] if b["model"] == x), None) for x in site.models] for r in recs}
     shown = lambda r: " ".join([r["title"], r["author"]] + [x or "" for x in made[r["id"]]])
-    cards = "".join(f'<li data-id="{r["id"]}" data-theme="{theme(r)}" data-words="{E(more_words(r, shown(r)))}">{site.card(r, up, i < 4)}</li>\n'
-                    for i, r in enumerate(recs))
-    ais = "".join(f'<li class="{site.tone(x)}"><a href="m/{E(x)}/"><b>{E(site.names[x])}</b> <small>{sum(any(b["model"] == x for b in r["builds"]) for r in recs)} prompts answered</small></a></li>' for x in site.models)
-    builds = sum(len(r["builds"]) for r in recs)
-    return site.head(f"Prompt Lab: same prompt, {n} AIs, one try each",
-                     f"We give one prompt to {n} AIs, word for word, once each. Play what every one of them built, right in your browser: {len(recs)} prompts so far.",
+    cards = "".join(f'<li data-id="{r["id"]}" data-theme="{theme(r)}" data-words="{E(more_words(r, shown(r)))}">{site.card(r, up)}</li>\n' for r in recs)
+    return site.head(f"Prompt Lab: same prompt, {site.n} AIs, one try each",
+                     f"One prompt goes to {site.n} AIs, word for word, one try each. Every answer is a real web page you can play right here. {len(recs)} prompts so far.",
                      "", up, first=FORWARD) + f"""<body class="front">
-{site.top(up)}<main id="main">
-<header class="intro">
-<h1><span>Same prompt,</span> <span>{n} AIs,</span> <span>one try each</span></h1>
-<p class="sum">We type one prompt into {n} AIs, once each. What they build runs right here. Play with it.</p>
-</header>
-{site.lab(sets, up, says=says, tools=tools, side_by_side=True)}
-<section id="all"><h2>All {len(recs)} prompts, newest first</h2>
+{site.top(up)}<main>
+<div class="intro"><h1><span>Same prompt, </span><span>{site.n} AIs, </span><span>one try each</span></h1>
+<p class="sum">What comes back is a real web page, and it runs right here. {CLICK} one.</p>
+<noscript><p class="sum"><b>The results are made of JavaScript, so they need it to run.</b> The prompts and pictures below work without it.</p></noscript></div>
+<section class="hero" id="play" aria-label="{E(top['title'])}">
+<p class="strip typed"><a href="p/{top['id']}/"><small>We typed</small> <span class="txt" data-typed><span class="in">{E(typed)}</span><span class="to"></span></span>{ARROW}</a></p>
+{lab(top, "all", True)}</section>
+{rows}<section class="wrap" id="all"><h2>{len(recs)} prompts, newest first</h2>
 {filters(site, recs)}
 <ul class="grid" data-grid>
 {cards}</ul>
 <p class="row needs-js"><button type="button" class="btn" data-more hidden>Show all {len(recs)}</button></p>
 <script type="application/json" id="made">{J({"ais": site.models, "made": made})}</script></section>
-<section id="ais"><h2>The {n} AIs</h2><ul class="ais">{ais}</ul></section>
 </main>
 {site.foot(up)}"""
 
@@ -575,32 +593,29 @@ def front_page(site):
 # ---------------------------------------------------------------- one page per AI
 
 def model_page(site, model):
-    up = "../../"; name = site.names[model]; tone = site.tone(model)
+    up = "../../"; name = site.names[model]; lane = site.lane(model)
     mine = [(r, b) for r in reversed(site.recs) for b in r["builds"] if b["model"] == model]
     times = sorted(seconds(b) for _, b in mine if seconds(b))
-    mid = times[len(times) // 2] if times else 0
-    best = [(r, b) for r in featured(site) for b in r["builds"] if b["model"] == model]
-    sets = [{"id": model, "title": name, "first": 0, "builds": [site.build(r, b, up, ("", r["title"])) for r, b in best]}]
+    best = [(r, b) for r, _ in site.best for b in r["builds"] if b["model"] == model]
     rows = []
     for r, b in mine:
-        pic = site.still(r, model)
-        face = f'<img src="{up}{E(pic[0])}" width="480" height="360" alt="" loading=lazy decoding="async">' if pic else f'<span class="words tile t-{theme(r)}" aria-hidden="true">{E(THEME_NAME[theme(r)])}</span>'
+        pic = site.still(r, model)      # only a picture of this AI's own build
+        face = f'<span class="pic"><img src="{up}{E(pic[0])}" width="480" height="360" alt="" loading=lazy decoding="async"></span>' if pic else ""
         rows.append(f'<li data-id="{r["id"]}" data-theme="{theme(r)}" data-words="{E(more_words(r, r["title"] + " " + (b.get("look") or "")))}">'
-                    f'<a href="{up}p/{r["id"]}/#{E(model)}"><span class="pic">{face}</span><span class="txt"><b>{E(r["title"])}</b><span>{E(b.get("look") or "")}</span><small>{E(facts(b))}</small></span></a></li>\n')
-    others = " &middot; ".join(f'<a href="{up}m/{E(x)}/">{E(site.names[x])}</a>' for x in site.models if x != model)
-    half = f" Half of its timed runs took under {max(1, math.ceil(mid / 60))} minutes ({len(times)} of {len(mine)} runs have a recorded time)." if times else ""
-    return site.head(f"{name}: {len(mine)} prompts, one try each", f"Every prompt {name} answered in Prompt Lab, {len(mine)} so far, one try each. Play what it built in your browser.",
-                     f"m/{model}/", up, best and site.still(best[0][0], model) and site.still(best[0][0], model)[0],
-                     f"What {name} built: {best[0][1].get('look')}" if best else "") + f"""<body class="model-page {tone}">
-{site.top(up, model)}<main id="main">
-<header class="intro">
-<h1>{E(name)}</h1>
-<p class="sum">{len(mine)} prompts, one try each, not picked from several.{half}</p>
-<p class="byline">The same prompts by {others}</p>
-</header>
-{site.lab(sets, up, tools='<button type="button" data-again>Start again</button>', name="Choose a build to play")}
-<section id="all"><h2>Every prompt it answered, newest first</h2>
-{filters(site, [r for r, _ in mine], model)}
+                    f'<a href="{up}p/{r["id"]}/#{E(model)}">{face}<span class="txt"><b class="d">{E(r["title"])}</b><span>{E(b.get("look") or "")}</span><small>{E(facts(b))}</small></span></a></li>\n')
+    others = " and ".join(f'<a href="{up}m/{E(x)}/">{E(site.names[x])}</a>' for x in site.models if x != model)
+    half = f" Half of its timed runs took under {times[len(times) // 2] // 60 + 1} minutes ({len(times)} of {len(mine)} runs have a recorded time)." if times else ""
+    pic = site.still(best[0][0], model) if best else None
+    return site.head(f"{name}: {len(mine)} prompts, one try each", f"Every prompt {name} answered in Prompt Lab, {len(mine)} so far, one try each. Play what it built, right in your browser.",
+                     f"m/{model}/", up, pic and pic[0], f"What {name} built: {best[0][1].get('look')}" if pic else "") + f"""<body class="model-page {lane}">
+{site.top(up, model)}<main>
+<div class="intro"><h1 {site.fit(name)}>{E(name)}</h1>
+<p class="by">The same prompts, by {others}</p></div>
+<div class="strip same d">{len(mine)} prompts, one try each <small>Not picked from several.{half}</small></div>
+<section id="play" aria-label="A few of its builds">
+{site.lanes([site.build(r, b, up, ("", r["title"])) for r, b in best], up, 0, "one", name="A few of its builds, one lane per prompt") if best else ""}</section>
+<section class="wrap" id="all"><h2>All {len(mine)}, newest first</h2>
+{filters(site, [r for r, _ in mine], model, up)}
 <ul class="list" data-grid>
 {"".join(rows)}</ul>
 <p class="row needs-js"><button type="button" class="btn" data-more hidden>Show all {len(mine)}</button></p></section>
