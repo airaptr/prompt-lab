@@ -1,10 +1,10 @@
 {
  "schema": "prompt-lab-stats/1.0",
- "generated": "2026-12-28T06:16:48Z",
+ "generated": "2026-12-28T16:47:04Z",
  "episodes": {
   "ep17": {
    "upvotes": 0,
-   "views": 12,
+   "views": 14,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/1"
   },
   "ep18": {
@@ -204,7 +204,7 @@
   },
   "ep70": {
    "upvotes": 0,
-   "views": 385,
+   "views": 386,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/87"
   },
   "ep71": {
@@ -279,7 +279,7 @@
   },
   "ep91": {
    "upvotes": 0,
-   "views": 71,
+   "views": 70,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/52"
   },
   "ep93": {
@@ -684,7 +684,7 @@
   },
   "ep212": {
    "upvotes": 0,
-   "views": 7,
+   "views": 6,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/136"
   },
   "ep213": {
@@ -714,7 +714,7 @@
   },
   "ep218": {
    "upvotes": 0,
-   "views": 4,
+   "views": 3,
    "vote_url": "https://github.com/airaptr/prompt-lab/discussions/143"
   },
   "ep219": {
