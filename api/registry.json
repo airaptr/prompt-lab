@@ -42,9 +42,9 @@
   {
    "name": "stats",
    "path": "api/v1/stats.json",
-   "sha256": "92167eae63a8991479001f062e0d9ba87dfe4adc8d9efebf9c896dffe500b6ff",
-   "sha8": "92167eae63a8",
-   "version": "api/versions/stats/92167eae63a8.json"
+   "sha256": "0f38aedf7d4e2883de6bcab79b563f9ddb37786405c663feb98703261cd45f2f",
+   "sha8": "0f38aedf7d4e",
+   "version": "api/versions/stats/0f38aedf7d4e.json"
   },
   {
    "name": "status",
